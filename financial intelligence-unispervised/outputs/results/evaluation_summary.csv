@@ -1,0 +1,6 @@
+Measure,Value
+Silhouette,0.101
+Davies-Bouldin,2.405
+Calinski-Harabasz,137.63
+Stability ARI (mean),0.627
+ARI K-Means vs Hierarchical,0.551

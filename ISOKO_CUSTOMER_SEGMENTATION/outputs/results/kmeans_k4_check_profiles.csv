@@ -1,0 +1,5 @@
+KMeans4_Cluster,Age,MonthlyIncome_RWF,VisitsPerMonth,AvgBasket_RWF,MoMoPayment_Percent,Distance_km,Membership_Months,Customer_Count
+0,45.84,929007.94,5.17,52526.98,68.81,6.54,35.98,63
+1,37.76,376936.78,5.77,18670.11,55.17,3.63,28.76,87
+2,50.53,225675.0,15.77,6176.67,22.75,1.0,51.65,60
+3,23.43,118027.78,4.02,4606.67,79.58,2.02,9.36,90

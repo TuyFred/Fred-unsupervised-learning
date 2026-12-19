@@ -1,0 +1,1506 @@
+respondent_id,age,gender,province,residence,education_level,employment_status,business_owner,monthly_income_rwf,income_sources_count,uses_budget,tracks_expenses,savings_channels_count,has_formal_savings,has_emergency_fund,experienced_financial_shock,has_financial_goal,business_finance_need,uses_mobile_money,has_bank_account,uses_sacco,uses_mfi,has_insurance,has_pension,literacy_q1,literacy_q2,literacy_q3,literacy_q4,literacy_q5,formal_financial_service_access
+SYN00001,48,Male,Northern Province,Rural,Primary,Private/Government employee,1,227152.0,3,0,0,1,0,1,1,1,1,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00002,27,Male,Western Province,Rural,No formal education,Piece work,0,51034.0,1,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00003,55,Male,Western Province,Urban,Primary,Other,0,63711.0,2,1,1,2,1,0,0,1,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN00004,51,Female,Southern Province,Rural,Primary,Self-employed,1,50096.0,4,1,0,1,0,0,1,1,0,1,1,0,0,0,0,0,0,0.0,1,1,1
+SYN00005,24,Male,Kigali City,Rural,No formal education,Farmer,1,111013.0,3,0,1,1,1,0,1,1,1,1,0,0,0,1,0,0,1,0.0,0,0,1
+SYN00006,39,Male,Western Province,Rural,No formal education,Farmer,1,188164.0,1,1,1,0,1,1,1,1,1,1,1,0,0,1,0,1,1,1.0,0,0,1
+SYN00007,24,Male,Eastern Province,Rural,No formal education,Self-employed,1,61508.0,3,1,0,3,0,0,1,1,1,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN00008,29,Male,Kigali City,Urban,TVET,Farmer,1,85091.0,3,1,0,1,1,1,1,1,1,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00009,42,Female,Eastern Province,Rural,Primary,Self-employed,1,60646.0,1,0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1.0,1,0,0
+SYN00010,52,Male,Eastern Province,Rural,Secondary,Piece work,0,27943.0,2,0,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00011,32,Female,Kigali City,Urban,Primary,Farmer,1,383294.0,2,0,0,3,1,1,1,0,1,1,0,0,0,0,0,1,0,1.0,1,0,1
+SYN00012,21,Female,Southern Province,Rural,Secondary,Private/Government employee,0,56595.0,2,0,0,2,0,0,1,1,0,1,1,1,0,0,0,0,0,0.0,0,0,1
+SYN00013,45,Female,Southern Province,Rural,Secondary,Piece work,0,164051.0,4,0,0,2,0,1,1,0,0,1,1,0,1,0,0,1,0,1.0,0,1,1
+SYN00014,47,Male,Western Province,Urban,Primary,Private/Government employee,0,58624.0,2,0,0,2,1,0,0,1,0,0,0,1,0,0,0,0,0,1.0,1,0,1
+SYN00015,37,Male,Southern Province,Urban,Secondary,Other,0,28828.0,2,0,1,1,0,0,1,0,0,0,0,0,0,0,0,1,1,0.0,1,1,1
+SYN00016,21,Male,Kigali City,Rural,No formal education,Piece work,0,175205.0,3,1,0,0,1,1,0,0,0,1,0,1,0,0,1,0,0,0.0,1,0,1
+SYN00017,35,Female,Western Province,Rural,TVET,Self-employed,1,131726.0,1,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0,1,1.0,1,0,0
+SYN00018,46,Female,Western Province,Rural,Primary,Farmer,1,129324.0,3,1,1,2,1,0,0,1,1,1,0,1,0,1,0,0,0,0.0,0,0,1
+SYN00019,37,Female,Northern Province,Urban,TVET,Piece work,0,152679.0,3,1,1,0,1,1,1,1,0,1,0,0,1,0,0,1,0,0.0,0,1,1
+SYN00020,37,Male,Southern Province,Urban,Primary,Other,0,362265.0,1,1,0,2,0,0,1,0,0,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN00021,29,Female,Northern Province,Rural,Primary,Unemployed,0,171506.0,3,0,0,1,1,0,1,0,0,1,1,0,0,1,0,0,1,0.0,0,1,1
+SYN00022,35,Female,Western Province,Rural,Secondary,Other,0,81628.0,1,0,0,0,1,0,0,1,0,1,0,1,0,0,1,0,0,0.0,1,0,1
+SYN00023,31,Female,Eastern Province,Rural,Secondary,Unemployed,0,353088.0,3,0,1,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00024,16,Male,Kigali City,Urban,Secondary,Self-employed,1,213890.0,3,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00025,34,Male,Southern Province,Rural,Primary,Unemployed,0,205331.0,4,1,0,1,1,0,0,0,1,1,1,0,0,0,1,0,0,0.0,0,0,1
+SYN00026,34,Male,Eastern Province, urban ,TVET,Piece work,0,20154.0,1,1,1,2,1,1,1,0,0,0,0,1,0,1,0,0,0,1.0,1,0,1
+SYN00027,22,Male,Kigali City,Rural,Primary,Self-employed,1,76160.0,4,0,0,0,1,0,0,1,0,1,0,1,0,1,1,1,1,0.0,0,1,1
+SYN00028,44,Male,Southern Province,Rural,Secondary,Farmer,1,46894.0,5,1,1,0,1,1,1,0,0,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00029,24,Female,Southern Province,Rural,TVET,Piece work,1,51354.0,3,0,0,1,1,0,1,1,1,0,0,1,0,1,1,0,0,1.0,0,1,1
+SYN00030,16,Female,Northern Province,Rural,Primary,Private/Government employee,0,56614.0,5,1,0,2,1,0,1,1,0,0,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00031,31,Male,Kigali City,Urban,Primary,Unemployed,0,62384.0,1,1,1,0,0,0,1,1,0,0,0,1,0,0,0,1,1,0.0,1,1,1
+SYN00032,27,Female,Southern Province,Urban,Primary,Piece work,0,66040.0,2,0,1,3,1,1,1,1,0,1,1,1,0,0,0,0,0,0.0,1,0,1
+SYN00033,26,Male,Southern Province,Rural,No formal education,Piece work,0,52031.0,2,0,0,0,0,0,1,1,0,1,1,1,0,0,0,0,1,0.0,1,0,0
+SYN00034,21,Male,Southern Province,Rural,No formal education,Self-employed,1,415247.0,2,1,1,1,1,1,1,0,1,1,1,0,0,1,1,1,1,0.0,1,0,1
+SYN00035,49,Female,Western Province,Rural,Secondary,Unemployed,1,96662.0,1,0,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,0.0,0,1,1
+SYN00036,34,Female,Kigali City,Rural,Primary,Farmer,1,49702.0,4,1,1,1,1,0,1,1,1,1,0,0,1,0,0,0,0,0.0,1,0,1
+SYN00037,16,Female,Kigali City,Rural,Primary,Other,0,75941.0,2,0,1,0,0,1,1,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00038,72,Male,Northern Province,Rural,Primary,Self-employed,1,86765.0,2,1,0,1,1,0,1,1,1,1,1,0,1,0,0,1,1,0.0,0,0,1
+SYN00039,38,Female,Northern Province,Urban,No formal education,Farmer,1,39231.0,3,0,0,1,1,1,1,1,0,1,1,1,0,0,1,0,0,1.0,0,1,1
+SYN00040,29,Female,,Rural,Secondary,Farmer,1,43905.0,1,1,0,1,1,1,1,1,1,0,0,0,0,0,0,0,1,0.0,1,1,1
+SYN00041,23,Female,Northern Province,Rural,TVET,Unemployed,0,124078.0,2,1,1,0,1,1,1,1,1,0,0,1,0,0,0,1,0,0.0,0,0,1
+SYN00042,37,Male,Southern Province,Rural,University,Farmer,1,179315.0,1,1,1,1,0,0,1,1,0,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN00043,53,Female,Southern Province,Rural,Primary,Piece work,0,93496.0,1,1,0,3,0,1,1,1,0,1,0,0,0,1,0,1,1,0.0,1,0,1
+SYN00044,39,Male,Northern Province,Rural,Secondary,Piece work,0,124338.0,1,0,0,0,1,0,1,1,0,1,1,1,0,0,1,0,1,0.0,1,0,1
+SYN00045,47,Female,Southern Province,Rural,Primary,Farmer,1,84531.0,3,1,0,2,0,1,1,0,0,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN00046,36,Male,Kigali City,Rural,Primary,Other,0,54583.0,3,1,1,2,1,0,0,1,1,1,0,1,0,0,1,0,0,1.0,0,0,1
+SYN00047,30,Female,Southern Province,Urban,University,Self-employed,1,142811.0,2,0,0,0,1,0,0,1,0,1,0,0,0,0,1,1,0,1.0,0,0,1
+SYN00048,16,Male,Eastern Province,Rural,Primary,Piece work,0,61213.0,3,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00049,39,Male,Southern Province,Rural,TVET,Unemployed,0,661947.0,2,1,0,1,0,0,1,0,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00050,27,Male,Eastern Province,Rural,Secondary,Self-employed,1,89393.0,2,1,1,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0.0,0,1,1
+SYN00051,45,Male,Western Province,Rural,Primary,Piece work,0,56037.0,1,1,1,0,1,0,1,1,0,1,0,1,0,0,0,1,1,0.0,0,0,1
+SYN00052,55,Male,Western Province,Rural,Secondary,Other,0,127281.0,4,0,0,1,1,1,0,1,0,1,0,1,0,0,1,1,0,1.0,0,0,1
+SYN00053,30,Male,,Rural,Secondary,Farmer,1,101443.0,2,0,0,2,0,0,0,0,1,1,1,1,0,1,0,1,0,1.0,1,1,1
+SYN00054,16,Female,Eastern Province,Rural,No formal education,Farmer,1,171598.0,3,1,1,2,0,0,1,1,0,1,0,0,0,0,0,0,1,,0,0,1
+SYN00055,53,Male,Kigali City,Rural,Secondary,Private/Government employee,0,140573.0,5,0,0,2,0,0,1,0,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00056,34,Female,Kigali City,Rural,Primary,Self-employed,1,68031.0,2,1,1,0,1,1,1,1,1,1,0,0,0,1,0,1,1,0.0,0,1,1
+SYN00057,24,Female,Southern Province,Rural,Primary,Self-employed,1,86283.0,3,0,0,3,1,1,1,1,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00058,46,Female,Western Province,Rural,Primary,Piece work,0,110992.0,1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00059,21,Female,Western Province,Rural,Primary,Unemployed,0,64755.0,1,0,0,1,0,0,1,1,1,1,1,0,0,0,0,0,0,1.0,1,0,0
+SYN00060,47,Male,Southern Province,Rural,Primary,Unemployed,0,58747.0,2,1,1,1,0,0,1,1,0,1,0,0,1,0,1,0,0,0.0,0,0,1
+SYN00061,36,Female,Northern Province,Urban,Primary,Farmer,1,387675.0,2,0,1,0,1,1,0,1,0,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN00062,40,Female,Western Province,Urban,University,Farmer,1,253300.0,1,1,0,2,0,0,1,1,0,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00063,50,Female,Kigali City,Rural,Secondary,Other,0,39002.0,2,1,1,0,1,0,0,1,1,0,0,0,0,0,1,1,1,1.0,0,0,1
+SYN00064,42,Female,Western Province,Rural,Secondary,Other,0,21683.0,1,1,1,1,1,0,1,1,0,1,0,0,0,0,0,1,1,0.0,1,1,1
+SYN00065,34,Female,Eastern Province,Urban,Primary,Piece work,0,92522.0,2,0,1,1,1,0,0,1,0,1,0,0,0,0,1,1,1,1.0,0,0,1
+SYN00066,49,Male,Kigali City,Rural,Primary,Private/Government employee,1,77368.0,2,1,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00067,57,Male,Southern Province,Urban,Primary,Piece work,0,230736.0,1,1,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,0.0,1,0,1
+SYN00068,30,Female,Northern Province,Rural,Secondary,Farmer,1,238170.0,2,0,1,0,1,0,0,1,0,1,1,0,0,1,1,1,1,0.0,1,1,1
+SYN00069,32,Male,Western Province,Rural,Primary,Self-employed,1,298706.0,2,0,1,1,1,0,1,0,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00070,40,Male,Western Province,Urban,Primary,Farmer,1,70871.0,1,0,1,3,1,0,1,1,1,1,0,1,0,1,0,0,0,0.0,1,0,0
+SYN00071,52,Male,Western Province,Urban,Primary,Piece work,0,149836.0,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,1,1.0,0,0,1
+SYN00072,24,Male,Southern Province,Urban,Primary,Private/Government employee,0,468575.0,2,0,0,0,1,0,0,1,0,1,1,1,0,1,0,0,1,0.0,1,0,1
+SYN00073,20,Female,Northern Province,Urban,Secondary,Other,0,269830.0,2,1,1,1,1,1,1,1,0,1,0,0,0,0,1,0,1,1.0,1,0,1
+SYN00074,27,Female,Western Province,Rural,Secondary,Other,0,140217.0,1,0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00075,33,Female,Northern Province,Urban,No formal education,Self-employed,1,77413.0,3,0,0,2,0,0,1,1,1,1,0,0,0,0,1,0,1,0.0,1,0,1
+SYN00076,52,Female,Kigali City,Rural,Secondary,Farmer,1,57000.0,4,0,0,1,1,1,1,1,1,1,0,0,1,0,0,0,0,0.0,0,1,1
+SYN00077,45,Male,Kigali City,Rural,Primary,Farmer,1,57351.0,1,0,0,1,1,1,1,1,0,0,0,0,0,1,0,0,1,0.0,0,0,1
+SYN00078,16,Female,Northern Province,Rural,Primary,Farmer,1,80170.0,2,1,1,0,1,0,1,0,0,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN00079,27,Female,Eastern Province,Rural,Primary,Piece work,0,124649.0,3,0,0,2,0,0,1,1,0,1,0,0,0,0,1,0,1,0.0,1,1,0
+SYN00080,36,Female,Western Province,Rural,Primary,Piece work,0,100193.0,3,1,1,2,1,0,1,1,0,0,0,0,0,0,1,0,0,1.0,0,1,1
+SYN00081,38,Female,Southern Province,Urban,No formal education,Unemployed,1,116578.0,1,1,1,0,1,0,1,1,0,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00082,24,Male,Western Province,Urban,Primary,Piece work,0,47654.0,3,1,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00083,32,Male,Southern Province,Rural,Primary,Farmer,1,81136.0,5,0,0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN00084,56,Female,Kigali City,Rural,Secondary,Private/Government employee,0,101432.0,4,0,0,1,1,0,1,1,0,1,0,0,1,1,0,1,1,0.0,1,0,1
+SYN00085,45,Female,Northern Province,Urban,Primary,Private/Government employee,0,75880.0,2,1,1,0,1,1,1,1,0,1,0,1,0,0,0,1,0,0.0,0,1,1
+SYN00086,34,Male,Eastern Province,Rural,Primary,Other,0,240045.0,2,0,0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,1.0,1,1,1
+SYN00087,44,Female,Kigali City,Rural,Secondary,Piece work,0,,2,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,1,1.0,0,0,1
+SYN00088,53,Male,Western Province,Rural,Primary,Private/Government employee,1,224328.0,1,0,0,1,1,0,1,0,1,1,0,1,0,0,0,0,1,0.0,0,1,0
+SYN00089,34,Male,Eastern Province,Rural,Primary,Piece work,0,189057.0,1,1,1,3,1,1,0,1,0,0,0,0,1,0,0,0,0,0.0,0,0,1
+SYN00090,24,Male,Eastern Province,Rural,University,Private/Government employee,0,,1,1,1,0,1,0,1,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00091,46,Male,Eastern Province,Rural,University,Self-employed,1,267754.0,1,1,1,0,1,0,0,0,1,1,1,0,0,1,0,0,1,0.0,1,0,1
+SYN00092,41,Female,Western Province,Rural,Secondary,Piece work,0,118446.0,4,1,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0.0,0,1,1
+SYN00093,33,Female,Northern Province,Rural,Secondary,Other,0,94564.0,2,0,1,0,1,0,1,1,0,1,0,1,0,0,0,1,0,0.0,1,0,1
+SYN00094,28,Female,Southern Province,Rural,Primary,Self-employed,1,101578.0,3,0,1,0,1,1,1,0,0,1,1,0,0,0,1,1,1,1.0,1,0,1
+SYN00095,35,Female,Eastern Province,Urban,Secondary,Private/Government employee,0,55940.0,2,0,1,1,1,1,1,1,0,1,0,1,1,0,0,1,0,0.0,0,0,1
+SYN00096,16,Female,Southern Province,Rural,Secondary,Self-employed,1,108318.0,4,1,0,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00097,39,Female,Western Province,Rural,Secondary,Piece work,1,35719.0,2,0,1,2,1,0,1,0,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00098,50,Male,Northern Province,Rural,Primary,Farmer,1,95728.0,3,0,0,0,0,0,1,1,1,0,1,1,0,0,1,0,1,0.0,1,0,0
+SYN00099,46,Male,Eastern Province,Rural,Primary,Farmer,1,329670.0,4,1,1,0,1,0,1,1,1,1,1,1,0,1,0,0,0,1.0,0,0,1
+SYN00100,46,Female,Kigali City, urban ,University,Piece work,0,128682.0,3,1,1,1,1,0,1,1,0,1,0,0,0,1,0,0,1,1.0,1,1,1
+SYN00101,26,Female,Southern Province,Urban,Primary,Self-employed,1,,3,1,1,1,1,0,1,1,1,1,0,1,0,1,0,1,0,0.0,0,0,1
+SYN00102,16,Female,Eastern Province,Rural,Secondary,Farmer,1,84189.0,3,1,1,1,1,1,0,1,0,1,0,1,0,1,1,0,1,0.0,0,0,1
+SYN00103,17,Male,Southern Province,Urban,Primary,Farmer,1,191009.0,3,1,1,0,1,1,0,1,1,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN00104,16,Male,Eastern Province,Rural,Primary,Farmer,1,43800.0,2,1,0,2,0,0,0,0,1,1,1,0,0,1,0,1,0,0.0,1,0,1
+SYN00105,42,Female,Northern Province,Urban,University,Self-employed,1,161359.0,3,1,0,1,1,0,1,1,1,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00106,33,Female,Kigali City,Rural,Secondary,Unemployed,0,224500.0,1,0,1,1,0,0,1,1,0,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN00107,39,Male,Eastern Province,Rural,Primary,Farmer,1,49497.0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00108,18,Male,Northern Province,Rural,TVET,Farmer,1,55252.0,1,0,1,0,1,0,0,1,1,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00109,31,Female,Northern Province,Urban,Primary,Piece work,0,59923.0,4,1,1,1,0,1,1,1,0,1,0,0,0,0,0,1,1,0.0,0,1,1
+SYN00110,26,Male,Eastern Province,Urban,Secondary,Farmer,1,83715.0,2,1,1,0,1,0,1,1,1,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN00111,17,Male,Northern Province,Urban,Secondary,Other,0,50179.0,2,0,1,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00112,64,Female,Eastern Province,Urban,Secondary,Piece work,0,360682.0,2,0,1,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0.0,1,0,1
+SYN00113,67,Male,Southern Province,Rural,Primary,Private/Government employee,0,94125.0,3,1,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0,0.0,0,1,1
+SYN00114,37,Male,Southern Province,Rural,Secondary,Farmer,1,68123.0,1,0,0,0,1,0,0,1,1,1,1,0,0,0,0,1,1,1.0,1,0,1
+SYN00115,51,Male,Eastern Province,Rural,Primary,Self-employed,1,38960.0,3,0,0,2,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00116,33,Female,Eastern Province,Urban,Primary,Piece work,0,126683.0,2,0,0,1,0,0,1,1,0,1,0,1,0,0,0,0,1,0.0,1,1,1
+SYN00117,28,Female,Southern Province,Rural,Primary,Piece work,0,331880.0,4,1,1,1,1,1,1,1,0,1,0,0,0,1,0,0,1,1.0,0,1,1
+SYN00118,29,Male,Northern Province,Urban,Primary,Farmer,1,51525.0,2,0,1,2,1,1,1,0,1,0,0,1,0,0,0,0,0,1.0,1,1,1
+SYN00119,36,Male,Eastern Province,Urban,University,Farmer,1,245913.0,2,1,0,1,1,0,1,1,1,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00120,52,Female,Kigali City,Rural,No formal education,Private/Government employee,0,83030.0,1,0,1,2,0,1,1,1,0,1,0,0,0,0,1,1,1,0.0,1,1,1
+SYN00121,32,Male,Eastern Province,Urban,Primary,Farmer,1,129570.0,2,1,1,3,1,1,1,1,1,0,1,0,0,0,0,0,0,0.0,1,0,1
+SYN00122,46,Male,Western Province,Rural,No formal education,Farmer,1,0.0,2,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00123,33,Male,Eastern Province,Rural,No formal education,Farmer,1,402111.0,2,1,1,1,0,0,1,0,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00124,35,Female,Southern Province,Urban,Secondary,Self-employed,1,88787.0,1,0,1,2,0,0,0,1,1,0,0,1,0,0,0,1,1,1.0,0,0,1
+SYN00125,56,Female,Northern Province,Rural,Primary,Piece work,0,98788.0,3,0,0,0,1,0,0,1,0,1,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00126,29,Female,Southern Province,Rural,Primary,Piece work,0,30162.0,2,0,1,1,1,1,1,1,0,1,1,0,1,1,0,0,0,0.0,0,1,1
+SYN00127,22,Male,Kigali City,Rural,Primary,Farmer,1,65496.0,4,0,1,1,1,0,1,1,1,1,0,0,0,0,0,1,0,,0,0,1
+SYN00128,34,Female,Kigali City,Urban,Primary,Piece work,0,68673.0,2,0,0,0,1,0,1,1,0,1,0,0,1,0,0,0,0,0.0,1,1,1
+SYN00129,42,Female,Northern Province,Rural,TVET,Piece work,0,56035.0,1,1,1,1,1,1,0,1,0,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN00130,50,Male,Kigali City,Rural,Secondary,Farmer,1,56870.0,4,0,0,0,1,0,1,1,0,1,0,0,0,1,1,0,1,0.0,1,0,1
+SYN00131,20,Male,Northern Province,Rural,Primary,Self-employed,1,55835.0,2,1,1,2,0,1,1,1,1,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00132,29,Female,Western Province, urban ,Secondary,Other,0,47665.0,3,0,1,1,0,1,1,1,0,1,0,0,1,1,0,0,1,1.0,1,0,1
+SYN00133,16,Male,Western Province,Urban,Secondary,Unemployed,0,41755.0,4,0,1,0,1,0,1,1,0,0,0,0,0,0,1,1,0,0.0,1,0,1
+SYN00134,36,Male,Kigali City,Rural,No formal education,Farmer,1,196076.0,2,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,1.0,1,1,1
+SYN00135,25,Male,Southern Province,Rural,Secondary,Self-employed,1,82045.0,3,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,1.0,0,0,0
+SYN00136,37,Female,Western Province,Rural,Primary,Private/Government employee,0,153429.0,3,0,0,1,1,0,1,1,0,0,0,0,1,1,0,0,0,0.0,1,0,1
+SYN00137,32,Female,Eastern Province,Urban,Primary,Piece work,0,495087.0,3,0,1,2,1,1,1,1,0,0,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00138,46,Female,Kigali City,Urban,Primary,Other,0,139372.0,2,1,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,0.0,1,0,1
+SYN00139,38,Male,Southern Province,Rural,No formal education,Self-employed,1,233575.0,1,0,0,1,1,0,1,1,1,1,1,1,0,0,0,0,1,0.0,0,1,1
+SYN00140,25,Female,Western Province,Rural,Primary,Other,0,78953.0,3,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00141,33,Female,Northern Province,Urban,Secondary,Self-employed,1,98161.0,3,0,1,1,0,0,0,1,1,1,0,0,1,0,0,0,1,1.0,0,1,1
+SYN00142,16,Male,Eastern Province,Rural,Secondary,Private/Government employee,0,135314.0,2,0,1,0,1,0,0,1,0,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN00143,57,Female,Kigali City,Rural,No formal education,Other,1,556377.0,2,0,1,2,1,1,0,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00144,31,Female,Western Province,Urban,Secondary,Farmer,1,104948.0,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN00145,37,Female,Western Province,Urban,Primary,Farmer,1,108723.0,3,0,0,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0.0,0,0,0
+SYN00146,61,Female,Southern Province,Rural,Secondary,Piece work,0,317609.0,1,1,1,0,1,0,1,1,0,1,1,1,0,0,1,0,1,0.0,1,0,1
+SYN00147,43,Female,Kigali City,Rural,Primary,Self-employed,1,68812.0,1,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00148,56,Male,Western Province,Rural,No formal education,Piece work,0,54476.0,3,1,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00149,28,Male,Eastern Province,Rural,No formal education,Other,0,39461.0,2,1,1,1,1,1,1,0,0,0,0,0,1,0,0,1,1,0.0,0,1,1
+SYN00150,44,Female,Northern Province,Urban,No formal education,Other,0,63141.0,2,1,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00151,22,Male,Kigali City,Rural,No formal education,Piece work,1,191875.0,2,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00152,16,Male,Eastern Province,Urban,University,Farmer,1,99177.0,2,1,0,1,1,1,1,0,0,1,1,0,0,0,1,1,0,0.0,0,0,1
+SYN00153,48,Male,Eastern Province,Rural,Primary,Other,0,99792.0,1,0,1,3,0,0,0,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00154,26,Male,Kigali City,Urban,No formal education,Piece work,0,93833.0,1,1,1,0,0,0,1,1,0,1,1,0,0,0,0,0,1,1.0,0,0,1
+SYN00155,34,Male,Eastern Province,Urban,Primary,Self-employed,1,147455.0,1,1,1,1,0,1,1,1,1,0,1,0,0,0,0,0,0,1.0,0,0,1
+SYN00156,26,Male,Southern Province,Rural,Primary,Self-employed,1,80753.0,1,0,0,0,1,1,1,1,0,1,0,0,0,1,1,0,1,0.0,1,1,1
+SYN00157,32,Female,Kigali City,Rural,TVET,Other,0,165607.0,2,0,1,0,1,0,1,1,0,0,0,1,0,0,0,1,0,0.0,0,1,1
+SYN00158,20,Female,Southern Province,Rural,Primary,Other,0,213128.0,1,1,1,0,1,0,0,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00159,50,Female,Southern Province,Urban,No formal education,Piece work,0,878982.0,4,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00160,34,Female,Northern Province,Urban,Primary,Farmer,1,118277.0,1,1,0,2,0,1,0,1,1,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN00161,30,Female,Southern Province,Rural,Secondary,Self-employed,1,319919.0,2,1,0,0,1,0,1,1,0,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00162,31,Female,Southern Province,Rural,No formal education,Piece work,1,266097.0,2,0,1,1,1,0,1,0,1,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00163,40,Male,Eastern Province,Urban,TVET,Other,0,322593.0,1,1,1,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0.0,1,1,1
+SYN00164,27,Male,Southern Province,Rural,Primary,Self-employed,1,190355.0,1,1,1,1,1,1,1,1,1,1,0,1,0,0,0,0,0,1.0,1,1,1
+SYN00165,48,Female,Western Province,Urban,Secondary,Unemployed,0,110347.0,1,0,1,1,1,1,1,1,0,0,1,1,0,0,1,0,1,0.0,0,0,0
+SYN00166,32,Female,Kigali City,Rural,Primary,Other,0,88623.0,3,0,1,2,1,0,0,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00167,27,Female,Kigali City,Urban,No formal education,Farmer,1,344358.0,5,0,0,2,1,0,0,0,1,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00168,37,Female,Eastern Province,Rural,Primary,Farmer,1,31390.0,3,0,0,1,1,1,1,1,1,1,0,0,0,0,1,0,1,0.0,0,1,1
+SYN00169,25,Male,Southern Province,Rural,Secondary,Self-employed,1,48019.0,2,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00170,32,Male,Western Province,Rural,Primary,Unemployed,0,61300.0,2,0,0,0,1,0,1,1,0,1,0,0,0,0,0,1,1,1.0,1,0,1
+SYN00171,55,Male,Kigali City,Rural,Primary,Farmer,1,301881.0,2,0,1,3,1,0,1,0,1,1,0,0,0,0,0,1,0,,1,1,1
+SYN00172,18,Female,Western Province,Rural,Primary,Other,0,172361.0,2,1,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00173,16,Male,Eastern Province,Urban,Primary,Private/Government employee,0,151740.0,3,0,0,2,1,0,1,0,0,0,0,0,1,0,0,0,0,1.0,0,0,0
+SYN00174,22,Male,Northern Province,Urban,Primary,Piece work,0,132163.0,1,1,1,1,1,0,1,1,0,0,1,1,0,0,0,0,0,1.0,0,1,1
+SYN00175,36,Male,Kigali City,Rural,Primary,Farmer,1,,1,1,0,4,0,0,0,1,0,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN00176,35,Male,Northern Province,Rural,Primary,Piece work,0,79534.0,4,0,0,1,0,0,1,0,0,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00177,36,Female,Eastern Province,Urban,No formal education,Unemployed,0,104332.0,4,1,1,0,0,0,0,1,0,1,0,0,0,1,0,0,0,1.0,1,0,1
+SYN00178,16,Female,Southern Province,Rural,No formal education,Unemployed,0,149997.0,4,1,1,1,1,0,1,1,0,1,1,0,0,0,0,0,1,0.0,0,0,1
+SYN00179,23,Male,Kigali City,Urban,No formal education,Piece work,0,69592.0,2,0,1,0,1,1,1,1,0,1,0,1,0,0,1,1,0,1.0,1,1,1
+SYN00180,25,Female,Southern Province,Rural,Primary,Self-employed,1,87682.0,3,0,0,0,0,1,1,1,0,0,0,1,0,0,0,1,0,1.0,0,1,1
+SYN00181,26,Female,Southern Province,Urban,Primary,Other,0,93883.0,2,0,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00182,52,Female,Western Province,Urban,Primary,Piece work,0,32233.0,1,0,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1.0,0,0,0
+SYN00183,39,Female,Eastern Province,Rural,,Other,0,484472.0,5,0,1,5,0,0,0,0,0,1,0,0,0,0,1,1,0,0.0,0,1,1
+SYN00184,36,Male,Southern Province,Rural,Secondary,Self-employed,1,211692.0,4,1,1,0,0,1,0,1,1,1,0,0,0,1,1,1,0,0.0,1,1,1
+SYN00185,26,Male,Eastern Province,Urban,Secondary,Piece work,0,161183.0,4,0,0,2,1,1,0,1,0,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00186,35,Female,Southern Province,Urban,Primary,Self-employed,1,97783.0,1,1,1,1,1,0,1,1,1,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00187,43,Male,Southern Province,Rural,Secondary,Farmer,1,552400.0,1,0,1,2,1,0,1,1,1,1,1,1,0,1,0,1,0,1.0,0,0,1
+SYN00188,26,Male,Eastern Province,Urban,Primary,Farmer,1,569456.0,3,1,0,2,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00189,51,Female,Southern Province,Rural,Primary,Farmer,1,214468.0,5,0,0,0,0,1,0,1,0,1,0,1,1,1,0,0,0,0.0,1,1,1
+SYN00190,16,Female,Western Province,Rural,Secondary,Piece work,0,154623.0,2,0,1,2,1,0,1,1,0,1,1,1,0,0,1,1,0,1.0,0,0,1
+SYN00191,35,Female,Eastern Province,Rural,TVET,Self-employed,1,134300.0,2,1,0,0,1,0,1,1,1,0,0,1,0,1,1,0,0,1.0,1,0,1
+SYN00192,19,Female,Western Province,Rural,Primary,Piece work,0,65123.0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00193,25,Male,Northern Province,Rural,Primary,Farmer,1,74305.0,3,1,1,1,0,1,1,1,0,1,0,0,0,1,0,1,0,0.0,0,0,1
+SYN00194,60,Female,Eastern Province,Urban,Primary,Unemployed,0,306561.0,4,0,1,0,1,0,1,1,1,1,0,1,0,0,0,0,1,0.0,1,0,1
+SYN00195,16,Female,Kigali City,Rural,Secondary,Farmer,1,215272.0,1,0,0,0,0,1,1,1,1,1,0,0,0,0,0,1,0,1.0,1,0,1
+SYN00196,49,Female,Northern Province,Rural,Primary,Private/Government employee,0,267103.0,2,1,0,2,1,0,0,1,0,0,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00197,49,Female,Northern Province,Urban,Secondary,Piece work,0,133381.0,3,1,1,1,1,0,1,0,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN00198,19,Male,Kigali City,Rural,Primary,Unemployed,0,89711.0,2,0,0,1,0,1,0,1,0,1,1,0,0,1,0,0,1,1.0,0,0,1
+SYN00199,38,Male,Northern Province,Rural,No formal education,Unemployed,0,86143.0,1,0,0,0,1,0,0,1,1,1,0,0,0,1,0,1,0,0.0,0,0,0
+SYN00200,32,Male,Northern Province,Rural,Primary,Private/Government employee,0,163164.0,3,0,0,3,0,1,0,1,0,1,0,1,0,0,0,0,0,1.0,0,0,1
+SYN00201,44,Female,Southern Province,Rural,TVET,Farmer,1,202656.0,2,0,1,1,1,0,1,1,1,0,0,1,1,1,1,0,0,1.0,1,1,1
+SYN00202,33,Female,Southern Province,Rural,Primary,Piece work,0,99020.0,3,1,1,0,0,0,0,1,0,0,1,1,0,0,1,0,0,0.0,0,0,1
+SYN00203,27,Male,Western Province,Urban,Primary,Private/Government employee,0,96152.0,3,0,0,1,0,0,0,1,0,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN00204,35,Female,Southern Province,Urban,Primary,Other,0,65934.0,4,1,0,1,0,0,0,1,0,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00205,26,Female,Kigali City,Rural,Primary,Farmer,1,31157.0,1,1,0,2,1,0,1,0,0,0,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00206,44,Male,Eastern Province,Rural,Primary,Unemployed,0,67196.0,3,1,0,4,0,0,0,1,1,1,0,0,0,0,1,0,0,1.0,0,1,1
+SYN00207,21,Female,Western Province,Rural,Primary,Piece work,0,382991.0,4,1,1,0,0,1,1,1,0,1,0,0,0,1,1,1,0,0.0,0,0,1
+SYN00208,33,Female,Northern Province,Rural,No formal education,Piece work,0,82404.0,4,0,1,3,1,1,0,1,0,0,1,1,0,0,0,1,0,1.0,0,0,1
+SYN00209,38,Female,Eastern Province,Urban,Primary,Self-employed,1,371261.0,3,1,1,2,1,1,1,0,0,0,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00210,34,Male,Eastern Province,Urban,TVET,Private/Government employee,0,1284460.0,2,1,0,0,1,1,1,0,0,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN00211,51,Female,Western Province,Rural,University,Private/Government employee,0,93328.0,1,1,1,0,1,0,0,1,0,1,0,0,0,1,0,1,1,0.0,0,1,1
+SYN00212,35,Female,Kigali City,Rural,TVET,Private/Government employee,0,35528.0,1,1,1,1,1,0,1,1,0,0,0,0,0,1,1,0,0,0.0,0,1,1
+SYN00213,16,Male,Kigali City,Urban,Primary,Farmer,1,305594.0,1,0,0,3,1,0,1,0,1,1,1,1,0,0,1,1,0,0.0,1,0,0
+SYN00214,26,Female,Eastern Province,Urban,Primary,Unemployed,0,175039.0,1,0,0,1,1,0,1,0,0,1,0,1,1,0,1,0,1,0.0,0,1,1
+SYN00215,37,Female,Eastern Province,Urban,Primary,Farmer,1,208454.0,2,0,0,2,1,0,0,0,1,0,0,0,0,0,1,0,0,0.0,1,0,0
+SYN00216,39,Female,Northern Province,Urban,Primary,Unemployed,0,145650.0,2,1,1,1,0,0,1,1,0,1,0,0,0,1,0,1,1,1.0,0,1,1
+SYN00217,16,Female,Northern Province,Urban,No formal education,Unemployed,0,178983.0,2,1,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00218,34,Male,Southern Province,Rural,Primary,Unemployed,0,82861.0,1,1,0,0,0,0,1,1,0,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN00219,49,Male,Kigali City,Rural,No formal education,Other,0,71994.0,4,1,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00220,24,Male,Southern Province,Rural,Primary,Self-employed,1,50974.0,3,1,0,1,0,0,1,1,0,1,0,0,0,0,1,1,0,0.0,0,0,1
+SYN00221,33,Female,Western Province,Urban,Primary,Other,0,127002.0,2,1,1,3,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00222,40,Female,Eastern Province,Urban,TVET,Farmer,1,146912.0,1,0,0,1,0,1,0,1,0,1,0,0,0,0,1,1,0,0.0,0,1,0
+SYN00223,27,Female,Western Province,Rural,Secondary,Self-employed,1,88835.0,3,1,1,1,0,1,0,0,1,1,0,0,0,0,0,1,1,0.0,0,1,1
+SYN00224,36,Female,Kigali City,Rural,Secondary,Farmer,1,85323.0,3,0,0,2,1,0,0,0,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00225,30,Female,Northern Province,Rural,University,Self-employed,1,133094.0,3,1,0,2,0,0,1,1,1,1,0,0,0,1,0,0,0,0.0,0,1,1
+SYN00226,48,Male,Northern Province,Urban,Primary,Self-employed,1,231010.0,4,0,0,3,1,0,1,1,0,0,0,0,0,0,1,1,0,0.0,0,1,1
+SYN00227,33,Male,Kigali City,Urban,Primary,Farmer,1,72738.0,4,1,1,1,0,1,1,1,1,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00228,35,Female,Kigali City,Rural,TVET,Private/Government employee,0,96941.0,1,0,0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,1.0,0,1,1
+SYN00229,46,Male,Kigali City,Rural,Primary,Self-employed,1,217350.0,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00230,31,Male,Kigali City,Urban,Primary,Other,0,161507.0,1,0,0,3,0,1,0,1,0,0,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00231,50,Male,Northern Province,Rural,Secondary,Piece work,0,76066.0,4,0,1,1,0,1,1,1,0,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN00232,30,Female,Eastern Province,Urban,No formal education,Piece work,0,117961.0,2,0,1,0,0,0,1,0,0,1,1,0,0,1,0,0,0,0.0,0,1,1
+SYN00233,20,Female,Western Province,Rural,Primary,Other,0,119986.0,4,0,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN00234,41,Male,Southern Province,Urban,Primary,Piece work,0,486777.0,2,1,0,2,0,1,1,0,1,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00235,58,Male,Kigali City,Urban,Primary,Other,0,99533.0,3,1,0,0,1,1,0,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00236,27,Female,Southern Province,Urban,Secondary,Unemployed,0,273626.0,2,0,0,4,1,0,1,1,0,1,0,1,0,0,0,1,1,1.0,1,1,1
+SYN00237,16,Male,Southern Province,Rural,Primary,Piece work,0,1147800.0,3,1,1,2,1,0,0,1,0,1,0,0,0,1,0,0,1,1.0,0,0,1
+SYN00238,39,Male,Kigali City, urban ,TVET,Private/Government employee,0,77990.0,2,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00239,26,Female,Western Province,Rural,Primary,Piece work,0,48507.0,2,1,1,1,0,0,0,0,0,1,0,0,0,1,1,1,0,1.0,0,1,1
+SYN00240,34,Male,Northern Province,Rural,No formal education,Self-employed,1,254072.0,1,1,1,0,1,0,1,1,1,0,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00241,43,Female,Southern Province,Rural,Secondary,Piece work,0,187220.0,2,1,0,0,1,0,1,0,0,1,0,0,0,0,1,1,0,1.0,0,1,1
+SYN00242,21,Male,Southern Province,Rural,Secondary,Piece work,0,109866.0,2,0,0,2,0,1,1,1,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00243,19,Male,Northern Province,Rural,Primary,Piece work,0,105284.0,2,1,1,1,0,1,1,1,0,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN00244,36,Male,Eastern Province,Urban,Primary,Piece work,0,221473.0,1,1,1,1,1,0,0,1,0,0,0,0,0,0,1,0,1,0.0,0,1,1
+SYN00245,45,Male,Northern Province,Rural,Primary,Other,0,148398.0,2,1,1,0,1,0,1,0,1,0,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00246,43,Male,Southern Province,Rural,Primary,Farmer,1,163168.0,2,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00247,35,Male,Northern Province,Urban,Primary,Farmer,1,303601.0,1,1,1,1,1,0,0,1,1,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00248,27,Male,Eastern Province,Urban,Primary,Piece work,1,119682.0,1,0,0,1,1,0,0,0,1,1,0,1,0,0,0,0,0,1.0,1,1,1
+SYN00249,27,Female,Eastern Province,Urban,Primary,Other,0,34756.0,1,1,1,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00250,45,Male,Eastern Province,Rural,Primary,Farmer,1,171450.0,4,0,0,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00251,16,Male,Southern Province,Urban,Primary,Piece work,0,18081.0,2,1,1,0,0,0,1,1,1,1,0,1,0,0,0,0,1,1.0,1,0,1
+SYN00252,50,Male,Northern Province,Rural,Primary,Piece work,0,226238.0,2,0,1,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,0,1,1
+SYN00253,24,Female,Kigali City,Rural,No formal education,Piece work,0,170657.0,3,0,0,1,0,1,1,1,0,0,0,0,0,1,0,1,0,0.0,1,0,1
+SYN00254,21,Female,Kigali City,Urban,Primary,Unemployed,0,163408.0,1,0,1,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0.0,0,0,0
+SYN00255,17,Male,Eastern Province,Rural,TVET,Other,0,593609.0,2,0,1,0,0,0,1,1,0,1,0,0,0,1,0,1,0,0.0,0,0,1
+SYN00256,25,Female,Kigali City,Urban,Primary,Self-employed,1,59054.0,3,1,1,3,1,0,1,1,1,1,1,0,0,0,0,1,0,0.0,0,1,1
+SYN00257,16,Male,Northern Province,Rural,Primary,Private/Government employee,0,121436.0,2,1,1,1,1,0,1,0,0,1,0,0,1,0,0,0,0,0.0,0,0,1
+SYN00258,20,Female,Northern Province,Rural,Primary,Other,0,231302.0,3,0,0,0,0,1,1,0,0,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00259,48,Female,Western Province,Rural,Secondary,Piece work,0,309321.0,2,1,1,1,0,0,0,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00260,50,Male,Western Province,Urban,No formal education,Farmer,1,121430.0,3,1,1,1,0,0,0,1,0,1,0,0,0,0,1,1,0,0.0,0,0,1
+SYN00261,49,Female,Kigali City,Urban,Secondary,Farmer,1,76908.0,1,1,0,2,0,1,1,1,1,1,0,0,0,1,0,0,1,1.0,0,1,1
+SYN00262,35,Female,Eastern Province,Rural,No formal education,Farmer,1,,2,1,1,0,0,1,1,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00263,55,Male,Northern Province,Rural,Secondary,Farmer,1,206540.0,4,1,1,1,0,1,1,1,1,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00264,39,Male,Southern Province,Urban,Primary,Farmer,1,111239.0,3,0,1,1,1,1,0,1,0,1,1,0,0,1,1,0,1,0.0,1,1,1
+SYN00265,56,Female,Southern Province,Rural,No formal education,Private/Government employee,0,159334.0,1,1,1,0,1,1,0,1,0,1,0,0,0,1,0,0,1,1.0,0,0,1
+SYN00266,52,Female,Kigali City,Rural,Primary,Piece work,1,130408.0,3,1,1,1,1,0,1,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00267,32,Male,Eastern Province,Urban,University,Unemployed,0,85026.0,2,1,1,2,0,1,0,1,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00268,16,Female,Eastern Province,Rural,Secondary,Farmer,1,72032.0,3,0,1,2,1,0,1,1,0,1,1,0,1,0,0,0,1,1.0,1,1,1
+SYN00269,17,Female,Southern Province,Rural,Primary,Self-employed,1,149198.0,5,0,0,2,1,0,1,0,1,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN00270,39,Female,Southern Province,Rural,Primary,Self-employed,1,64051.0,3,0,0,0,0,1,0,0,1,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00271,38,Female,Western Province,Urban,Primary,Other,0,115686.0,3,1,1,2,1,1,0,1,0,1,0,0,0,0,1,1,0,0.0,0,1,1
+SYN00272,25,Female,Eastern Province,Rural,Primary,Farmer,1,79863.0,3,1,0,1,0,0,0,1,1,0,1,0,0,0,0,0,1,0.0,1,0,1
+SYN00273,22,Female,Western Province,Urban,Secondary,Other,0,147894.0,2,1,1,0,1,1,0,1,0,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00274,33,Male,Kigali City,Rural,University,Self-employed,1,80604.0,3,1,0,2,0,0,1,1,0,1,0,1,0,1,0,1,1,1.0,0,1,1
+SYN00275,25,Female,Northern Province,Rural,Secondary,Piece work,0,68708.0,1,0,0,1,1,1,1,1,0,1,0,0,0,0,1,1,1,0.0,0,1,1
+SYN00276,16,Female,Western Province,Rural,Primary,Farmer,1,254493.0,1,1,0,4,1,1,0,1,0,0,0,1,0,1,0,1,0,0.0,0,0,1
+SYN00277,32,Male,Southern Province,Urban,Primary,Farmer,1,56190.0,1,1,0,2,1,0,1,0,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00278,17,Male,Southern Province,Rural,Primary,Farmer,1,384355.0,2,1,0,1,0,1,0,1,0,1,1,1,0,1,1,0,1,1.0,0,0,1
+SYN00279,43,Female,Eastern Province,Rural,No formal education,Other,0,201284.0,2,1,1,0,1,0,1,0,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00280,37,Male,Western Province,Urban,No formal education,Private/Government employee,0,200058.0,4,0,1,1,0,0,1,1,0,1,1,1,0,0,0,0,0,1.0,0,1,1
+SYN00281,33,Female,Kigali City,Rural,,Unemployed,0,36493.0,2,1,1,2,1,0,1,1,1,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00282,46,Male,Kigali City,Urban,Primary,Piece work,0,110097.0,4,0,0,0,1,0,1,1,0,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00283,19,Female,Southern Province,Rural,No formal education,Farmer,1,297219.0,2,1,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00284,25,Female,Western Province,Rural,No formal education,Unemployed,0,112479.0,4,0,0,0,0,1,0,1,0,0,0,1,0,1,1,1,0,0.0,1,0,1
+SYN00285,46,Female,Kigali City,Urban,Primary,Self-employed,1,195141.0,4,1,0,1,1,0,0,1,1,1,1,0,0,0,0,0,1,1.0,0,0,1
+SYN00286,42,Female,Northern Province,Rural,Primary,Self-employed,1,370614.0,3,1,0,1,1,0,0,1,0,1,0,1,0,1,0,0,0,0.0,0,0,0
+SYN00287,41,Female,Kigali City,Rural,Secondary,Farmer,1,313273.0,2,0,1,2,1,1,1,1,1,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00288,39,Male,Eastern Province,Rural,Primary,Piece work,0,138780.0,3,0,0,2,0,0,0,1,0,0,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00289,44,Female,Kigali City,Urban,Secondary,Piece work,0,239738.0,3,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00290,16,Female,Western Province,Rural,Primary,Farmer,1,765495.0,1,1,1,2,0,0,1,0,0,0,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00291,57,Female,Kigali City,Rural,Primary,Self-employed,1,,2,0,0,0,0,0,1,1,0,1,1,0,0,0,0,0,1,0.0,0,0,1
+SYN00292,19,Female,Eastern Province,Urban,Secondary,Farmer,1,414770.0,3,1,1,0,1,0,1,1,1,0,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00293,30,Female,Kigali City,Rural,Primary,Piece work,0,116936.0,3,1,0,0,0,0,1,1,0,1,1,1,0,1,0,0,0,0.0,0,0,1
+SYN00294,33,Male,Eastern Province,Rural,Primary,Piece work,0,274951.0,1,1,0,0,1,0,1,0,0,1,0,1,0,0,0,1,1,0.0,1,0,0
+SYN00295,39,Male,Southern Province,Rural,Primary,Farmer,1,122148.0,2,1,1,0,0,0,1,0,0,0,0,0,0,0,1,1,0,1.0,0,0,1
+SYN00296,25,Male,Kigali City,Rural,Primary,Unemployed,0,112884.0,1,0,0,1,1,1,0,1,0,1,1,0,0,0,0,0,0,0.0,0,1,1
+SYN00297,32,Male,Kigali City,Rural,Primary,Private/Government employee,0,255403.0,1,0,0,2,0,0,1,1,1,1,0,1,0,1,0,1,0,0.0,0,1,1
+SYN00298,20,Male,Southern Province,Rural,Primary,Self-employed,1,55302.0,2,1,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00299,16,Female,Southern Province,Rural,Secondary,Self-employed,1,62163.0,2,1,1,0,0,1,1,1,1,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN00300,24,Male,Southern Province,Rural,Secondary,Self-employed,1,27490.0,3,1,0,2,0,0,0,0,0,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00301,32,Male,Southern Province,Rural,TVET,Farmer,1,93943.0,1,0,1,3,0,1,0,1,1,1,0,1,0,0,0,1,1,1.0,1,0,1
+SYN00302,21,Female,Northern Province,Rural,Primary,Piece work,0,41727.0,1,1,0,1,0,0,1,0,0,1,0,1,0,0,0,1,1,0.0,1,0,0
+SYN00303,29,Female,Southern Province,Rural,Primary,Private/Government employee,0,41230.0,3,0,1,2,1,0,1,0,0,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00304,39,Female,Southern Province,Rural,Primary,Farmer,1,292829.0,2,0,0,0,0,0,0,1,1,1,0,0,0,1,0,1,0,0.0,1,1,1
+SYN00305,28,Female,Eastern Province,Urban,Primary,Self-employed,1,65672.0,1,0,1,2,1,1,1,1,0,1,0,1,0,0,1,0,0,0.0,0,1,1
+SYN00306,44,Female,Northern Province,Urban,Primary,Other,0,208775.0,1,0,1,0,1,0,1,1,0,1,0,1,0,0,0,0,0,1.0,1,0,1
+SYN00307,46,Female,Eastern Province,Rural,Secondary,Piece work,0,150179.0,1,1,1,2,0,0,1,0,1,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00308,36,Male,Western Province,Rural,Secondary,Piece work,0,48871.0,2,0,1,2,1,0,1,0,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00309,21,Male,Western Province,Urban,University,Piece work,0,40214.0,3,0,1,0,0,0,1,1,0,0,1,1,0,0,1,1,0,1.0,0,1,1
+SYN00310,51,Female,Kigali City,Rural,Secondary,Farmer,1,301424.0,2,0,1,2,0,0,1,0,1,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00311,25,Female,Northern Province,Rural,Secondary,Private/Government employee,0,65079.0,1,0,0,1,0,1,1,1,1,1,1,0,0,1,0,0,0,0.0,0,0,0
+SYN00312,38,Male,Western Province,Rural,Primary,Private/Government employee,0,120061.0,3,0,0,2,1,1,1,0,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00313,29,Male,Northern Province,Rural,Secondary,Unemployed,0,72530.0,2,0,1,4,1,1,1,1,0,1,0,1,0,1,0,0,0,1.0,0,0,0
+SYN00314,23,Female,Kigali City,Rural,Primary,Piece work,0,78657.0,1,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0.0,1,0,1
+SYN00315,46,Male,Northern Province,Urban,Primary,Private/Government employee,0,111731.0,1,1,1,2,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00316,43,Male,Eastern Province,Rural,Primary,Piece work,0,351692.0,1,0,0,3,0,1,0,1,0,1,0,0,0,0,1,1,1,1.0,1,1,1
+SYN00317,38,Male,Eastern Province, urban ,No formal education,Piece work,0,160450.0,5,0,1,1,0,0,1,1,0,1,0,1,0,0,0,1,1,0.0,0,0,1
+SYN00318,39,Female,Eastern Province,Urban,Primary,Farmer,1,103137.0,3,0,1,3,1,0,1,0,1,1,1,0,0,0,1,0,0,1.0,1,1,1
+SYN00319,39,Female,Eastern Province,Rural,Primary,Unemployed,0,337594.0,5,1,1,2,1,0,1,1,0,1,0,0,0,0,1,0,0,1.0,1,1,1
+SYN00320,29,Female,Eastern Province,Rural,Primary,Farmer,1,269664.0,3,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00321,34,Male,Northern Province,Urban,Primary,Unemployed,0,172566.0,2,0,0,1,0,0,0,1,0,1,0,0,0,1,1,1,0,1.0,1,0,1
+SYN00322,35,Female,Southern Province,Rural,Secondary,Other,0,123983.0,2,0,0,1,0,0,1,0,1,1,0,1,0,0,0,1,1,0.0,0,1,0
+SYN00323,19,Male,Southern Province,Rural,University,Piece work,0,363078.0,1,0,0,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0.0,1,0,0
+SYN00324,41,Male,Eastern Province,Rural,Primary,Other,0,60156.0,4,1,1,1,0,0,1,1,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00325,48,Male,Southern Province,Rural,University,Other,0,167912.0,4,1,1,1,0,0,1,0,1,1,0,0,0,1,1,0,1,0.0,0,1,1
+SYN00326,39,Male,Eastern Province,Urban,Secondary,Self-employed,1,77899.0,1,0,0,2,1,1,1,1,0,0,0,0,0,1,0,0,0,0.0,0,1,0
+SYN00327,32,Male,Western Province,Rural,Primary,Unemployed,0,,2,0,1,2,1,0,0,1,0,0,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00328,39,Male,Western Province,Rural,No formal education,Piece work,1,96260.0,2,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,1,0.0,0,1,0
+SYN00329,24,Female,Kigali City,Urban,Secondary,Other,0,96270.0,4,1,1,0,1,0,0,1,0,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00330,38,Female,Southern Province,Rural,Primary,Farmer,1,33461.0,1,1,1,2,1,0,0,1,1,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00331,31,Female,Northern Province,Rural,University,Piece work,0,84878.0,5,0,0,0,1,1,1,1,1,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00332,40,Female,Kigali City,Urban,No formal education,Piece work,0,76530.0,2,0,0,0,0,1,1,1,0,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00333,26,Female,Northern Province,Urban,Secondary,Farmer,1,115551.0,1,1,1,1,1,0,1,1,1,1,0,0,0,1,1,1,1,0.0,0,0,1
+SYN00334,63,Female,Southern Province,Urban,Primary,Farmer,1,33033.0,1,0,0,1,1,0,1,1,0,1,0,1,0,0,1,0,1,1.0,0,0,1
+SYN00335,27,Male,Western Province,Rural,Primary,Other,0,110641.0,4,1,1,3,1,0,1,1,0,1,0,0,0,1,1,0,0,1.0,0,1,1
+SYN00336,36,Male,Southern Province,Rural,Primary,Private/Government employee,0,130093.0,3,0,0,1,0,1,1,1,0,1,0,0,1,0,0,1,1,1.0,0,0,1
+SYN00337,26,Male,Southern Province,Rural,No formal education,Piece work,0,264365.0,2,1,1,0,0,0,1,0,0,1,0,0,0,1,0,0,1,,0,0,1
+SYN00338,22,Male,Kigali City,Rural,Secondary,Piece work,0,50513.0,1,1,1,0,1,1,0,1,0,0,0,0,0,1,0,0,1,1.0,0,0,1
+SYN00339,16,Female,Eastern Province,Rural,Primary,Farmer,1,158164.0,1,1,1,1,0,0,0,0,1,1,1,0,0,1,0,0,0,0.0,0,0,1
+SYN00340,16,Male,Southern Province,Urban,Primary,Self-employed,1,310218.0,2,0,0,2,0,0,1,1,1,0,0,1,0,0,1,0,0,0.0,1,1,1
+SYN00341,24,Male,Western Province,Rural,Primary,Other,1,172692.0,2,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1.0,1,0,0
+SYN00342,25,Female,Eastern Province,Urban,Secondary,Self-employed,1,135721.0,5,0,0,2,1,0,0,0,0,1,0,1,0,0,0,0,1,1.0,0,0,1
+SYN00343,33,Male,Eastern Province,Rural,Primary,Private/Government employee,0,78874.0,2,0,1,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0.0,1,1,1
+SYN00344,48,Female,Southern Province,Rural,Primary,Unemployed,0,211820.0,1,1,1,0,0,0,1,1,0,1,0,0,0,0,1,0,1,1.0,0,1,1
+SYN00345,25,Male,Kigali City,Rural,Secondary,Piece work,0,133244.0,2,0,1,1,1,1,0,1,0,1,1,1,0,0,0,1,0,1.0,0,1,1
+SYN00346,24,Female,Northern Province,Urban,Primary,Farmer,1,,4,1,1,1,0,0,1,1,0,1,1,0,1,1,0,0,0,1.0,1,1,1
+SYN00347,16,Male,Kigali City,Rural,TVET,Piece work,0,41815.0,3,0,0,1,1,0,1,1,0,1,1,0,0,0,0,1,0,1.0,0,0,1
+SYN00348,17,Female,Southern Province,Urban,Secondary,Farmer,1,83848.0,3,0,0,2,1,0,1,1,1,0,1,0,0,1,1,0,0,1.0,1,1,0
+SYN00349,36,Female,Southern Province,Rural,Secondary,Piece work,0,50110.0,3,1,0,1,0,0,1,0,0,1,0,0,0,0,1,1,0,1.0,1,0,1
+SYN00350,41,Male,Southern Province,Rural,Primary,Piece work,0,108780.0,2,0,0,1,1,0,1,1,1,1,0,0,0,1,0,0,1,1.0,1,0,1
+SYN00351,45,Male,Western Province,Urban,TVET,Farmer,1,30268.0,1,0,1,0,1,0,1,1,0,1,0,1,0,0,1,1,1,0.0,0,0,1
+SYN00352,48,Female,Eastern Province,Rural,Primary,Farmer,1,79983.0,1,1,1,1,1,0,0,1,1,0,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00353,37,Male,,Urban,Primary,Farmer,1,127288.0,1,1,1,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00354,49,Male,Kigali City,Urban,TVET,Unemployed,0,104952.0,1,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,0,1.0,1,1,1
+SYN00355,32,Female,Eastern Province,Rural,Secondary,Farmer,1,136300.0,3,0,0,0,0,0,1,1,1,1,0,0,0,0,1,1,1,1.0,0,0,1
+SYN00356,44,Male,Kigali City,Urban,Primary,Piece work,0,65254.0,2,1,1,0,1,0,1,1,0,0,0,1,0,0,1,1,0,1.0,1,1,1
+SYN00357,32,Female,Western Province,Rural,Primary,Piece work,0,218453.0,2,0,1,0,1,0,0,1,1,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN00358,27,Male,Kigali City,Rural,Primary,Unemployed,0,86895.0,3,0,1,1,1,1,1,0,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00359,25,Male,Western Province,Urban,Primary,Other,0,163655.0,1,1,1,2,0,0,0,1,1,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN00360,24,Male,Kigali City,Rural,Primary,Other,0,104385.0,3,1,1,1,0,0,1,1,0,0,0,0,0,1,0,1,0,0.0,0,0,1
+SYN00361,40,Male,Eastern Province,Urban,Primary,Unemployed,0,68376.0,2,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,1.0,1,0,1
+SYN00362,29,Female,Eastern Province,Rural,Primary,Unemployed,0,38628.0,5,1,1,1,0,0,0,1,0,1,0,0,0,1,1,1,1,1.0,0,1,1
+SYN00363,37,Female,Southern Province,Urban,Primary,Other,0,138896.0,3,1,0,1,0,0,1,1,0,1,0,0,0,1,0,0,1,1.0,0,1,1
+SYN00364,34,Male,Kigali City,Rural,Primary,Piece work,0,141350.0,2,0,1,2,0,0,0,0,0,1,1,1,0,0,0,0,1,1.0,0,0,1
+SYN00365,16,Male,Western Province,Urban,Secondary,Self-employed,1,92160.0,1,1,1,1,1,1,1,1,0,1,0,0,0,0,0,1,0,1.0,1,0,1
+SYN00366,41,Male,Southern Province,Urban,Secondary,Piece work,0,225532.0,1,1,0,2,0,0,0,1,0,1,1,1,0,0,0,1,1,1.0,0,0,1
+SYN00367,28,Female,Southern Province,Rural,University,Piece work,1,101697.0,1,1,0,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00368,27,Male,Western Province,Rural,Secondary,Farmer,1,104211.0,4,1,0,0,1,1,1,1,0,1,1,0,0,0,0,0,0,1.0,0,1,1
+SYN00369,35,Female,Eastern Province,Urban,University,Self-employed,1,66160.0,1,1,1,1,0,1,0,1,1,1,1,0,0,0,0,1,0,1.0,1,0,1
+SYN00370,30,Male,Kigali City,Rural,Primary,Self-employed,1,195219.0,1,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00371,33,Male,Southern Province,Rural,No formal education,Self-employed,1,66934.0,2,0,1,0,1,0,1,1,1,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00372,29,Female,Eastern Province,Rural,TVET,Self-employed,1,45986.0,3,1,1,0,0,0,0,1,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00373,29,Female,Northern Province,Rural,Primary,Private/Government employee,0,42984.0,1,0,0,1,1,0,1,1,1,0,0,1,0,0,0,0,0,0.0,1,1,0
+SYN00374,40,Male,Western Province,Rural,Primary,Other,0,58541.0,1,0,1,1,1,0,0,1,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00375,24,Male,Southern Province,Rural,Primary,Piece work,0,173951.0,3,1,0,0,1,1,0,0,0,0,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00376,22,Male,Western Province,Rural,Secondary,Farmer,1,119033.0,2,0,0,3,1,1,0,1,0,1,0,0,1,0,0,1,1,1.0,1,1,1
+SYN00377,22,Male,Eastern Province,Rural,Primary,Farmer,1,128626.0,3,0,0,0,0,1,1,1,0,1,0,1,0,0,0,1,1,0.0,0,0,1
+SYN00378,24,Male,Eastern Province,Urban,Secondary,Piece work,0,42562.0,1,1,0,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,0,0,0
+SYN00379,35,Female,Western Province,Rural,Primary,Other,0,163173.0,1,1,1,2,1,0,0,1,0,0,1,0,0,0,0,1,1,0.0,0,1,1
+SYN00380,36,Male,Eastern Province,Urban,Secondary,Piece work,0,136816.0,2,1,1,2,1,0,1,1,0,1,1,0,0,0,1,1,0,0.0,0,0,1
+SYN00381,33,Female,Southern Province,Rural,Primary,Unemployed,0,47308.0,3,0,1,2,0,0,1,1,0,0,1,0,0,0,0,1,0,0.0,1,0,1
+SYN00382,41,Male,Eastern Province,Rural,Primary,Unemployed,0,74207.0,2,0,0,1,1,1,1,1,0,1,0,0,1,1,0,0,0,0.0,0,0,1
+SYN00383,45,Male,Northern Province,Rural,Primary,Piece work,0,78579.0,3,1,1,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0.0,1,1,1
+SYN00384,56,Female,Northern Province,Rural,Primary,Farmer,1,141263.0,1,0,0,2,1,0,1,1,0,0,0,0,0,1,0,1,1,0.0,0,1,1
+SYN00385,32,Male,Kigali City,Rural,Primary,Piece work,0,148108.0,2,0,1,1,0,1,0,1,0,0,1,0,0,1,0,0,0,1.0,0,0,1
+SYN00386,29,Female,Southern Province,Rural,Primary,Self-employed,1,37615.0,4,0,1,0,0,0,1,1,1,1,1,1,0,1,0,0,0,1.0,0,0,1
+SYN00387,23,Female,Kigali City,Rural,Primary,Piece work,0,55857.0,5,1,1,0,0,1,1,1,1,1,1,0,0,1,1,1,1,,0,0,1
+SYN00388,43,Male,Eastern Province,Urban,Primary,Self-employed,1,55016.0,3,1,1,1,1,1,1,1,1,1,1,0,0,1,0,0,0,0.0,0,1,1
+SYN00389,47,Male,Southern Province,Urban,Secondary,Piece work,0,,1,0,0,1,0,1,1,1,0,1,1,0,0,0,0,1,0,0.0,0,1,0
+SYN00390,39,Male,Southern Province,Rural,No formal education,Other,0,60396.0,2,0,1,0,1,1,1,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00391,34,Male,Northern Province,Rural,Primary,Piece work,0,70764.0,1,0,0,1,1,0,1,1,0,1,0,1,0,1,1,1,0,1.0,0,0,1
+SYN00392,42,Male,Western Province,Urban,,Piece work,0,99434.0,4,0,0,0,0,1,1,0,0,1,1,0,0,1,0,1,1,1.0,0,0,1
+SYN00393,47,Male,Northern Province,Rural,University,Self-employed,1,129504.0,2,1,1,0,1,0,1,1,1,1,0,1,0,1,0,0,0,0.0,0,0,1
+SYN00394,34,Male,Kigali City,Rural,No formal education,Unemployed,0,204611.0,1,0,0,2,1,1,1,1,0,1,1,0,0,1,0,0,1,1.0,0,0,1
+SYN00395,52,Male,Southern Province,Rural,Primary,Other,0,355455.0,1,1,1,1,0,1,1,0,0,1,0,0,0,0,1,0,0,0.0,0,1,1
+SYN00396,38,Female,Eastern Province,Rural,No formal education,Self-employed,1,64202.0,3,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00397,16,Female,Northern Province,Urban,University,Farmer,1,49526.0,2,0,0,1,0,0,0,1,0,1,0,0,0,1,1,1,1,1.0,0,1,1
+SYN00398,16,Female,Eastern Province,Rural,Secondary,Piece work,0,206148.0,2,0,1,0,0,0,0,1,0,1,0,1,0,1,1,0,0,1.0,1,1,1
+SYN00399,45,Male,Southern Province,Urban,Primary,Farmer,1,67630.0,1,0,1,0,0,1,0,1,0,0,0,0,0,1,0,1,0,0.0,0,0,0
+SYN00400,16,Male,Northern Province,Rural,Primary,Unemployed,0,393637.0,1,0,1,0,0,0,0,1,0,1,1,1,0,0,0,0,0,1.0,1,0,1
+SYN00401,37,Female,Western Province,Rural,Primary,Other,0,51771.0,2,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0,0,0.0,1,0,0
+SYN00402,23,Male,Southern Province,Urban,Primary,Piece work,0,68754.0,3,0,1,0,1,1,1,0,0,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN00403,31,Male,Kigali City,Urban,Primary,Self-employed,1,55765.0,1,1,1,0,1,0,1,1,1,0,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00404,33,Male,Southern Province,Rural,Primary,Farmer,1,64589.0,2,0,1,0,1,1,1,1,1,0,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00405,40,Female,Western Province,Urban,Secondary,Farmer,1,52892.0,3,0,0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00406,19,Female,Northern Province,Rural,Primary,Other,0,127438.0,2,1,1,1,0,0,1,1,0,1,0,1,0,0,1,0,0,1.0,0,1,1
+SYN00407,30,Female,Southern Province,Urban,Secondary,Piece work,1,59455.0,2,1,1,2,1,0,0,1,0,0,0,0,0,0,0,0,1,0.0,1,1,1
+SYN00408,25,Female,Eastern Province,Rural,TVET,Farmer,1,106671.0,1,1,1,1,1,0,1,1,0,1,0,0,0,1,0,0,1,0.0,0,1,1
+SYN00409,16,Male,Southern Province,Rural,Primary,Farmer,1,46784.0,3,1,0,1,0,1,1,0,1,1,0,0,1,1,0,0,0,0.0,0,0,1
+SYN00410,43,Female,Southern Province,Rural,No formal education,Self-employed,1,129581.0,2,1,0,0,1,1,0,0,0,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN00411,54,Male,Southern Province,Urban,Primary,Farmer,1,39540.0,2,1,0,3,1,0,1,1,1,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN00412,47,Female,Western Province,Rural,Secondary,Self-employed,1,75550.0,3,1,1,3,1,0,0,1,0,1,1,1,0,0,0,1,1,0.0,0,1,1
+SYN00413,41,Female,Eastern Province,Rural,Primary,Farmer,1,164069.0,5,1,0,2,1,0,1,0,1,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN00414,22,Female,Western Province,Urban,Primary,Piece work,0,,3,0,0,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00415,32,Male,,Urban,TVET,Unemployed,0,116030.0,2,1,1,0,1,0,1,0,0,1,0,1,0,0,0,0,0,0.0,1,0,1
+SYN00416,34,Male,Western Province,Rural,Primary,Farmer,1,253816.0,1,1,1,1,0,1,0,1,1,0,0,0,0,0,0,1,1,0.0,0,1,1
+SYN00417,44,Female,Western Province,Rural,Primary,Self-employed,1,-50.0,1,0,1,2,1,0,0,1,1,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00418,40,Male,Southern Province,Rural,Primary,Self-employed,1,147464.0,3,1,0,1,0,0,1,1,1,1,0,0,0,0,1,1,1,0.0,1,1,1
+SYN00419,45,Female,Northern Province,Urban,Primary,Farmer,1,454332.0,1,1,0,1,1,1,1,1,1,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00420,17,Male,Eastern Province,Rural,Primary,Piece work,0,244675.0,3,0,1,0,0,0,1,1,0,1,1,1,0,0,0,0,0,1.0,0,0,1
+SYN00421,50,Female,Eastern Province,Urban,Secondary,Unemployed,0,28089.0,2,0,1,0,0,0,1,1,0,1,1,0,0,0,1,1,0,1.0,0,1,1
+SYN00422,29,Female,Southern Province,Rural,Primary,Piece work,0,364915.0,2,1,0,1,1,0,1,1,0,0,0,0,0,0,1,0,0,1.0,0,1,1
+SYN00423,23,Male,Northern Province,Urban,No formal education,Piece work,0,192980.0,3,1,0,2,0,1,1,1,0,1,1,0,0,1,0,0,0,0.0,0,0,1
+SYN00424,16,Male,Western Province,Rural,Primary,Other,1,62255.0,3,1,1,1,1,1,0,1,0,1,0,0,0,1,1,1,0,1.0,0,1,1
+SYN00425,43,Male,Eastern Province,Rural,Primary,Farmer,1,212455.0,3,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0,0,0.0,1,0,1
+SYN00426,39,Male,Southern Province,Urban,No formal education,Piece work,0,243597.0,4,0,0,1,0,1,0,1,0,1,0,1,0,1,0,0,0,0.0,0,1,1
+SYN00427,55,Female,Kigali City,Rural,Secondary,Unemployed,0,76479.0,1,0,0,1,0,0,0,1,0,1,0,1,0,1,0,1,1,1.0,1,0,1
+SYN00428,38,Female,Eastern Province,Urban,No formal education,Farmer,1,113721.0,2,0,0,3,1,1,1,1,1,1,1,0,0,0,1,0,1,1.0,1,1,1
+SYN00429,43,Female,Southern Province,Rural,Primary,Unemployed,0,51382.0,1,1,1,0,1,0,1,1,0,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN00430,53,Female,Western Province,Rural,Primary,Piece work,0,422038.0,3,1,1,2,0,1,1,1,1,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00431,16,Female,Western Province,Urban,Primary,Farmer,1,85282.0,2,0,1,1,1,1,1,1,1,1,0,1,0,0,1,0,1,0.0,0,1,1
+SYN00432,25,Male,Kigali City,Rural,Secondary,Unemployed,0,222221.0,3,1,0,0,0,0,1,1,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00433,44,Female,Eastern Province,Urban,Primary,Farmer,1,57766.0,2,0,1,2,1,1,1,1,0,1,0,1,0,0,1,0,1,1.0,0,0,1
+SYN00434,19,Female,Northern Province,Rural,Primary,Other,0,307491.0,3,1,1,1,0,0,1,1,0,1,0,1,0,0,0,0,0,0.0,1,0,1
+SYN00435,41,Male,Northern Province,Rural,Secondary,Piece work,0,362095.0,4,0,0,1,0,0,1,1,1,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00436,46,Female,Northern Province,Rural,TVET,Self-employed,1,80889.0,1,0,0,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,1,1,1
+SYN00437,30,Female,Northern Province,Rural,TVET,Farmer,1,121166.0,1,1,1,0,1,1,0,1,1,1,0,0,1,0,0,0,0,1.0,1,1,1
+SYN00438,60,Female,Eastern Province,Urban,Primary,Piece work,0,50099.0,2,0,1,2,1,0,1,0,1,1,0,0,0,1,1,0,0,1.0,1,0,1
+SYN00439,37,Male,Southern Province,Rural,Secondary,Farmer,1,32477.0,5,1,0,2,0,1,0,1,0,1,0,0,0,1,0,1,0,0.0,0,1,1
+SYN00440,39,Male,Eastern Province,Urban,Primary,Farmer,1,117031.0,1,0,0,0,1,0,0,1,1,0,0,0,0,1,0,1,0,0.0,1,1,1
+SYN00441,34,Male,Kigali City,Urban,Primary,Self-employed,1,66380.0,2,1,1,1,1,0,1,1,0,1,0,0,0,0,0,0,1,,0,1,1
+SYN00442,38,Male,Southern Province,Urban,Primary,Farmer,1,46255.0,4,1,1,2,0,0,1,0,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00443,26,Male,Kigali City,Rural,Primary,Farmer,1,400819.0,1,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00444,47,Male,Western Province,Rural,TVET,Unemployed,0,29542.0,1,0,0,2,1,0,1,1,0,1,0,0,0,0,1,1,0,1.0,1,0,1
+SYN00445,34,Female,Eastern Province,Urban,Secondary,Private/Government employee,0,121172.0,1,0,0,5,1,1,1,1,0,1,0,0,0,0,0,1,1,0.0,0,1,1
+SYN00446,27,Female,Western Province,Rural,University,Farmer,1,28789.0,1,0,1,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0.0,0,1,1
+SYN00447,43,Female,Southern Province,Rural,Primary,Piece work,0,206978.0,2,0,1,2,0,0,1,0,0,0,0,0,0,1,0,0,1,0.0,1,0,1
+SYN00448,64,Female,Northern Province,Rural,Primary,Self-employed,1,175961.0,1,0,0,2,0,1,0,1,1,1,0,0,1,0,0,0,0,0.0,1,1,1
+SYN00449,16,Male,Northern Province,Urban,Primary,Farmer,1,152912.0,2,1,1,0,1,1,1,1,0,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00450,33,Male,Eastern Province,Urban,Primary,Farmer,1,109750.0,2,1,1,1,0,0,1,1,0,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN00451,38,Female,Northern Province,Urban,Secondary,Piece work,0,70031.0,2,1,1,1,1,0,1,1,0,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN00452,32,Female,Southern Province,Urban,Primary,Piece work,1,421767.0,2,0,0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00453,32,Male,Eastern Province,Urban,Primary,Piece work,0,119231.0,1,0,1,0,0,1,1,1,0,0,0,1,0,0,0,1,0,1.0,0,0,1
+SYN00454,20,Male,Western Province,Rural,Primary,Piece work,0,89644.0,2,1,1,0,0,0,1,1,0,1,1,1,0,1,0,1,1,0.0,0,1,1
+SYN00455,45,Male,Kigali City,Urban,Primary,Farmer,1,62106.0,4,0,0,3,1,1,1,0,1,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN00456,50,Male,Kigali City,Rural,Secondary,Unemployed,0,137561.0,1,1,1,1,1,0,1,1,0,0,0,0,0,0,1,1,1,0.0,1,0,1
+SYN00457,33,Female,Northern Province,Urban,TVET,Piece work,0,158121.0,1,1,1,1,1,0,0,0,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00458,47,Male,Eastern Province,Rural,Primary,Farmer,1,216075.0,2,0,0,0,1,0,1,1,1,1,0,0,1,0,0,1,1,1.0,0,1,1
+SYN00459,16,Female,Southern Province,Rural,No formal education,Self-employed,1,165097.0,2,1,0,0,0,1,1,1,0,1,0,0,0,1,1,1,0,0.0,1,0,1
+SYN00460,18,Female,Western Province,Rural,Secondary,Farmer,1,127265.0,2,0,0,0,0,1,1,1,0,1,0,0,0,1,0,0,1,0.0,1,1,0
+SYN00461,34,Male,Eastern Province,Rural,Primary,Farmer,1,161853.0,1,1,1,2,1,1,1,1,1,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN00462,34,Male,Western Province,Urban,Primary,Private/Government employee,0,103904.0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00463,21,Male,Northern Province,Urban,Primary,Self-employed,1,340568.0,5,1,1,3,1,0,1,1,1,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN00464,27,Female,,Rural,Primary,Self-employed,1,184275.0,3,1,1,0,1,0,0,1,1,1,1,0,0,0,1,1,0,0.0,1,0,1
+SYN00465,25,Female,Southern Province,Rural,Secondary,Piece work,0,,3,0,1,2,1,1,1,1,0,0,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00466,16,Male,Eastern Province,Rural,No formal education,Piece work,0,208233.0,2,1,1,0,0,1,0,1,1,0,0,1,0,0,0,0,0,1.0,1,1,1
+SYN00467,34,Female,Eastern Province,Rural,University,Farmer,1,151109.0,2,1,1,0,1,0,1,1,0,0,1,0,0,1,0,1,1,0.0,0,0,1
+SYN00468,33,Male,Southern Province,Rural,Primary,Farmer,1,53057.0,3,0,0,0,0,0,0,1,1,1,0,0,0,1,0,1,0,0.0,0,0,1
+SYN00469,41,Female,Eastern Province,Rural,Primary,Private/Government employee,0,130873.0,4,0,1,0,1,1,0,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00470,16,Female,Northern Province,Rural,Primary,Piece work,0,84822.0,4,1,0,2,1,1,1,1,0,1,1,0,0,0,0,0,0,0.0,0,1,1
+SYN00471,29,Male,Northern Province,Rural,Secondary,Unemployed,0,103853.0,4,0,0,0,1,0,1,0,0,0,0,1,0,1,0,1,0,0.0,1,1,1
+SYN00472,23,Male,Western Province,Rural,Secondary,Unemployed,0,117859.0,4,1,1,2,1,0,1,0,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00473,19,Female,Northern Province,Urban,Secondary,Piece work,0,212330.0,1,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00474,27,Male,Western Province,Rural,Secondary,Piece work,0,100920.0,4,1,0,1,0,0,1,1,0,1,0,0,0,0,1,1,0,1.0,1,1,1
+SYN00475,36,Female,Western Province,Urban,Primary,Piece work,0,188603.0,3,1,1,2,0,1,1,1,0,1,0,1,0,0,1,1,0,0.0,0,0,1
+SYN00476,27,Male,Western Province,Rural,Primary,Farmer,1,93034.0,1,1,0,1,1,0,1,1,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00477,19,Male,Kigali City,Rural,Secondary,Farmer,1,56171.0,2,0,0,1,1,0,1,1,1,1,0,0,0,1,0,1,1,0.0,1,1,1
+SYN00478,33,Male,Kigali City,Rural,Primary,Piece work,0,110484.0,2,1,0,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0.0,1,0,1
+SYN00479,37,Male,Northern Province,Urban,Secondary,Private/Government employee,0,130884.0,3,0,0,4,1,1,1,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00480,37,Male,Northern Province,Rural,Secondary,Piece work,0,83851.0,2,0,0,0,1,0,1,0,0,0,0,1,0,1,0,0,0,0.0,0,0,1
+SYN00481,42,Female,Southern Province,Urban,Primary,Self-employed,1,256007.0,2,0,0,0,0,0,1,1,1,0,0,1,0,1,0,0,1,0.0,1,1,0
+SYN00482,57,Male,Southern Province,Urban,University,Piece work,0,,1,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00483,27,Male,Eastern Province,Urban,Primary,Piece work,0,194394.0,2,1,0,1,0,0,0,1,1,0,0,0,0,0,0,1,0,1.0,0,0,0
+SYN00484,39,Female,Western Province,Urban,Secondary,Self-employed,1,238108.0,5,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00485,36,Female,Northern Province,Rural,Primary,Piece work,0,106439.0,2,1,1,1,1,0,1,1,0,1,0,0,0,1,0,1,1,1.0,1,0,1
+SYN00486,49,Female,Eastern Province,Rural,Secondary,Piece work,0,216146.0,2,1,1,0,1,0,0,1,0,1,0,1,0,0,1,1,0,1.0,1,0,1
+SYN00487,42,Female,Kigali City,Rural,,Unemployed,0,113945.0,4,0,0,2,1,1,1,1,0,0,0,1,0,1,0,0,1,,1,1,1
+SYN00488,21,Male,Kigali City,Urban,University,Farmer,1,79827.0,2,1,1,0,1,0,1,1,0,1,0,1,0,0,1,0,1,1.0,0,1,1
+SYN00489,30,Female,Southern Province,Rural,Primary,Farmer,1,96124.0,1,0,0,0,0,1,1,1,1,1,0,0,0,1,1,0,0,0.0,0,0,1
+SYN00490,47,Male,Western Province,Rural,Primary,Piece work,0,220830.0,1,0,0,2,1,1,1,0,0,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN00491,40,Male,Southern Province,Rural,Secondary,Farmer,1,544447.0,3,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00492,16,Male,Northern Province,Rural,Primary,Farmer,1,34549.0,2,0,1,2,1,1,0,1,1,1,0,0,0,0,0,0,1,0.0,0,0,0
+SYN00493,28,Female,Western Province,Urban,Primary,Farmer,1,43128.0,2,0,1,0,1,0,1,1,0,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN00494,42,Female,Western Province,Rural,Primary,Piece work,0,83540.0,1,0,0,1,0,1,1,0,0,0,1,0,1,0,0,0,1,0.0,0,1,0
+SYN00495,39,Female,Southern Province,Urban,Primary,Piece work,0,84342.0,1,1,0,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00496,48,Male,Eastern Province,Rural,Secondary,Farmer,1,288047.0,1,1,1,3,1,0,0,1,1,1,0,1,1,0,0,1,0,1.0,0,1,1
+SYN00497,41,Female,Kigali City,Rural,Secondary,Other,0,137292.0,1,0,0,1,0,0,1,1,0,1,0,0,0,1,0,1,0,0.0,0,1,1
+SYN00498,37,Male,Eastern Province,Rural,Primary,Self-employed,1,89240.0,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,0.0,0,0,0
+SYN00499,44,Male,Western Province,Rural,No formal education,Piece work,0,73265.0,1,0,1,0,0,0,0,1,0,1,1,0,0,0,0,1,0,0.0,1,1,1
+SYN00500,19,Female,Northern Province,Rural,Secondary,Farmer,1,113619.0,3,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00501,27,Female,Eastern Province,Rural,Primary,Piece work,0,56106.0,1,0,1,2,1,0,1,1,0,0,0,0,0,1,0,0,0,0.0,0,1,0
+SYN00502,23,Female,Western Province,Rural,Primary,Self-employed,1,385655.0,2,0,1,0,0,0,0,1,1,1,0,0,0,1,1,0,0,0.0,0,1,1
+SYN00503,36,Female,Northern Province,Urban,Primary,Farmer,1,75503.0,3,1,0,2,0,0,1,1,0,1,0,0,0,1,0,0,0,1.0,1,0,1
+SYN00504,22,Male,Northern Province,Rural,Primary,Unemployed,0,-100.0,1,0,1,2,1,0,1,1,0,1,1,1,0,0,0,0,0,0.0,1,1,1
+SYN00505,25,Male,Western Province,Rural,Primary,Self-employed,1,,2,1,1,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00506,27,Female,Eastern Province,Rural,No formal education,Farmer,1,64169.0,1,0,1,2,1,0,0,1,0,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN00507,48,Female,Kigali City,Rural,No formal education,Private/Government employee,0,149215.0,5,0,0,0,0,0,1,1,0,1,0,0,0,1,0,0,0,1.0,0,1,1
+SYN00508,16,Male,Northern Province,Rural,No formal education,Other,0,83925.0,2,1,1,0,1,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00509,33,Female,Southern Province,Rural,Primary,Other,0,127165.0,1,0,1,0,1,0,1,0,0,1,0,0,0,1,0,0,1,0.0,0,1,1
+SYN00510,45,Female,Northern Province,Rural,No formal education,Piece work,0,330725.0,1,1,1,3,0,0,0,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00511,38,Female,Western Province,Rural,Primary,Other,0,90927.0,3,0,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN00512,16,Female,Northern Province,Rural,Secondary,Farmer,1,64218.0,2,1,0,0,0,0,0,1,1,1,1,0,0,0,1,0,1,1.0,0,0,1
+SYN00513,33,Male,Southern Province,Rural,Primary,Farmer,1,50368.0,1,0,0,1,1,1,1,0,1,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN00514,25,Female,Southern Province,Rural,Primary,Private/Government employee,0,12000000.0,2,0,0,2,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00515,42,Male,Southern Province,Urban,Primary,Private/Government employee,0,47902.0,2,0,1,0,1,1,1,1,0,1,0,1,0,0,0,0,0,1.0,0,0,1
+SYN00516,20,Male,Kigali City,Rural,Primary,Private/Government employee,0,134470.0,2,1,0,0,1,0,1,1,0,1,0,0,0,1,1,0,0,0.0,0,1,1
+SYN00517,33,Female,Southern Province,Rural,University,Unemployed,0,208041.0,1,1,0,0,1,0,0,1,0,1,0,0,1,0,0,0,1,0.0,1,1,1
+SYN00518,27,Female,Northern Province,Rural,Primary,Private/Government employee,0,46891.0,3,0,0,0,1,1,1,1,0,1,0,0,0,0,1,0,1,1.0,0,1,1
+SYN00519,43,Male,Western Province,Rural,Secondary,Other,0,279820.0,2,0,0,1,1,0,1,1,1,1,1,0,0,0,0,1,0,1.0,1,1,1
+SYN00520,32,Female,Southern Province,Rural,Primary,Farmer,1,141839.0,1,1,0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00521,42,Male,Eastern Province,Urban,Secondary,Self-employed,1,249659.0,4,0,1,3,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00522,48,Male,Northern Province,Rural,Primary,Private/Government employee,0,90812.0,2,1,0,2,1,0,1,0,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN00523,28,Female,Northern Province,Rural,Secondary,Farmer,1,128152.0,2,1,0,2,1,0,1,1,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00524,16,Male,Southern Province,Rural,Secondary,Piece work,0,86390.0,2,0,1,0,1,1,1,0,0,1,0,1,0,1,1,1,1,0.0,0,0,1
+SYN00525,29,Male,Northern Province,Urban,Primary,Piece work,0,70505.0,2,1,1,1,1,1,1,1,0,0,1,1,0,0,0,0,1,0.0,1,0,1
+SYN00526,21,Female,Eastern Province,Urban,Primary,Self-employed,1,97216.0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,1,0,1,0.0,1,1,0
+SYN00527,41,Male,Eastern Province,Rural,No formal education,Unemployed,0,51358.0,1,1,0,1,1,1,1,0,0,1,0,0,1,0,0,1,0,1.0,0,1,1
+SYN00528,46,Female,Western Province,Rural,Primary,Farmer,1,229619.0,5,1,1,2,0,0,1,1,1,1,0,1,0,1,0,0,0,1.0,0,1,1
+SYN00529,32,Male,Kigali City,Urban,Primary,Self-employed,1,378692.0,2,1,1,0,0,0,0,0,0,1,1,0,1,1,0,0,1,0.0,0,0,1
+SYN00530,16,Female,Western Province,Urban,No formal education,Unemployed,0,72923.0,1,0,1,2,0,0,0,1,0,1,0,0,0,1,0,0,1,0.0,1,0,1
+SYN00531,46,Male,Northern Province,Rural,Secondary,Self-employed,1,220895.0,2,1,0,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00532,19,Female,Western Province,Rural,Secondary,Unemployed,0,445491.0,1,1,1,0,1,0,1,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00533,29,Male,Southern Province,Rural,Primary,Farmer,1,243786.0,1,1,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00534,30,Male,Northern Province,Rural,Primary,Other,0,64412.0,3,0,0,1,1,0,1,1,0,1,0,0,0,1,0,0,0,0.0,0,1,1
+SYN00535,29,Male,Northern Province,Urban,Primary,Piece work,0,,1,0,0,2,0,0,1,1,0,0,1,0,0,0,0,0,1,1.0,0,0,0
+SYN00536,48,Male,Eastern Province,Urban,Secondary,Private/Government employee,0,161498.0,4,0,0,2,1,0,1,1,1,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00537,33,Male,Eastern Province,Rural,Secondary,Other,0,215411.0,1,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00538,31,Male,Southern Province,Rural,Primary,Farmer,1,67222.0,4,0,1,1,0,0,1,1,0,0,0,1,0,0,0,1,1,0.0,0,0,1
+SYN00539,35,Male,Northern Province,Urban,Primary,Piece work,0,137560.0,2,0,1,0,0,1,0,1,0,1,1,0,0,0,0,1,0,1.0,0,0,1
+SYN00540,37,Male,Eastern Province,Rural,Primary,Other,0,76080.0,3,1,0,1,1,0,0,1,0,1,0,0,0,1,0,1,0,0.0,0,0,1
+SYN00541,38,Male,Southern Province,Rural,No formal education,Farmer,1,32512.0,1,1,0,2,1,0,0,1,0,0,1,0,1,1,0,0,1,1.0,1,0,1
+SYN00542,31,Male,Northern Province,Rural,University,Private/Government employee,0,127259.0,1,1,1,1,1,1,0,1,0,0,0,0,0,1,0,1,1,1.0,0,1,1
+SYN00543,16,Female,Western Province,Rural,Primary,Self-employed,1,342505.0,2,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00544,54,Male,Kigali City,Urban,Primary,Self-employed,1,202428.0,2,0,1,1,0,0,1,1,1,1,1,0,0,0,0,1,0,0.0,0,1,1
+SYN00545,53,Male,Southern Province,Rural,Secondary,Piece work,1,216981.0,2,0,1,2,1,1,1,1,1,1,0,0,0,1,0,0,1,0.0,1,1,1
+SYN00546,41,Female,Southern Province,Rural,Secondary,Piece work,0,53428.0,2,1,0,0,0,1,1,1,0,0,0,0,0,1,0,1,1,1.0,0,0,1
+SYN00547,38,Female,Kigali City,Rural,Primary,Farmer,1,277450.0,2,0,0,2,0,1,1,1,1,1,0,0,0,0,0,1,0,,0,0,0
+SYN00548,33,Male,Southern Province,Rural,Secondary,Unemployed,1,184255.0,1,1,1,1,0,1,1,1,1,1,1,0,0,0,1,0,1,0.0,0,0,1
+SYN00549,23,Female,Eastern Province,Urban,University,Self-employed,1,304512.0,2,1,1,1,1,1,0,1,0,1,0,0,0,0,1,0,1,1.0,1,0,1
+SYN00550,16,Female,Eastern Province,Rural,Primary,Farmer,1,180162.0,3,0,0,1,1,1,0,1,0,1,0,0,0,1,0,0,0,0.0,1,0,1
+SYN00551,30,Female,Eastern Province,Rural,Primary,Unemployed,0,285551.0,1,0,0,2,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00552,21,Male,Southern Province,Rural,Secondary,Farmer,1,170936.0,4,0,0,1,0,0,0,1,1,1,0,1,0,0,1,1,0,1.0,1,0,1
+SYN00553,36,Female,Kigali City,Rural,Secondary,Farmer,1,52959.0,2,1,1,1,1,0,1,0,1,1,0,0,0,0,1,1,0,0.0,1,0,1
+SYN00554,37,Male,Western Province,Urban,Primary,Private/Government employee,0,310842.0,1,1,1,1,0,0,1,1,1,1,0,0,1,1,0,0,1,0.0,0,1,1
+SYN00555,22,Male,Southern Province,Rural,TVET,Self-employed,1,79669.0,2,1,0,0,1,0,1,1,1,0,0,0,1,1,0,1,1,0.0,0,1,1
+SYN00556,38,Male,Southern Province,Urban,Primary,Other,0,148761.0,2,0,0,0,1,1,0,1,0,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00557,54,Male,Southern Province,Urban,No formal education,Piece work,0,136973.0,2,0,0,0,1,1,0,1,0,1,1,0,0,0,0,1,0,1.0,0,0,1
+SYN00558,29,Male,Northern Province,Rural,Primary,Piece work,0,48680.0,1,0,1,3,0,0,1,1,0,1,0,1,0,0,0,1,0,1.0,1,1,1
+SYN00559,20,Male,Western Province,Rural,Primary,Other,0,28297.0,2,1,1,0,1,0,1,1,0,1,0,0,0,1,0,0,0,0.0,1,0,1
+SYN00560,38,Male,Southern Province,Rural,Primary,Self-employed,1,55595.0,2,0,1,2,1,0,0,1,1,1,1,0,0,0,0,0,0,0.0,1,0,1
+SYN00561,38,Male,Southern Province,Urban,TVET,Unemployed,0,85888.0,3,1,1,2,1,0,1,0,0,1,1,0,0,0,0,0,0,0.0,0,1,1
+SYN00562,29,Male,Northern Province,Rural,Primary,Private/Government employee,0,487854.0,3,0,0,0,0,0,1,0,0,1,0,1,0,0,1,0,1,0.0,1,1,1
+SYN00563,44,Male,Southern Province,Rural,Primary,Self-employed,1,153123.0,1,1,0,2,0,1,1,1,1,1,1,0,1,0,0,0,1,0.0,1,0,1
+SYN00564,31,Female,Western Province,Rural,Secondary,Farmer,1,95047.0,1,0,0,2,0,0,1,1,1,0,0,0,0,0,1,1,0,,0,1,0
+SYN00565,24,Male,Southern Province,Rural,No formal education,Private/Government employee,0,276707.0,4,0,1,0,1,1,1,1,0,1,0,0,1,0,0,1,1,1.0,0,0,1
+SYN00566,41,Male,Eastern Province,Urban,Primary,Self-employed,1,76980.0,4,1,0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00567,16,Female,Kigali City,Rural,Primary,Piece work,0,199322.0,2,1,0,3,1,0,1,1,0,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN00568,38,Male,Southern Province,Rural,Primary,Unemployed,0,57428.0,2,0,1,1,1,0,0,1,1,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00569,39,Female,Western Province,Rural,Primary,Self-employed,1,144236.0,3,0,0,2,0,0,1,1,0,1,0,0,0,1,1,0,1,1.0,1,1,1
+SYN00570,27,Female,Kigali City,Rural,University,Other,0,271919.0,4,1,0,2,1,1,1,0,0,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN00571,44,Female,Eastern Province,Urban,Secondary,Self-employed,1,115231.0,1,1,1,4,1,1,0,0,1,1,1,0,0,0,0,0,1,1.0,1,1,1
+SYN00572,26,Female,Southern Province,Urban,Primary,Private/Government employee,0,203797.0,1,1,1,0,0,1,0,1,0,0,1,0,0,0,1,1,0,1.0,1,1,1
+SYN00573,37,Male,Western Province,Urban,Secondary,Piece work,0,85438.0,3,0,1,2,1,0,1,1,0,1,1,0,0,0,1,0,0,0.0,0,0,1
+SYN00574,17,Male,Northern Province,Rural,Primary,Farmer,1,90545.0,2,1,1,2,1,0,1,1,0,1,1,0,0,0,1,0,0,0.0,0,0,1
+SYN00575,38,Female,Southern Province,Urban,Secondary,Other,0,146178.0,2,1,1,2,0,0,1,1,0,1,0,0,0,0,1,1,1,,0,0,1
+SYN00576,54,Male,Western Province,Rural,No formal education,Piece work,0,64440.0,2,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00577,16,Female,Southern Province,Rural,Secondary,Piece work,0,179832.0,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,1.0,0,0,0
+SYN00578,23,Female,Kigali City,Rural,No formal education,Piece work,0,52243.0,1,1,0,1,1,1,1,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00579,37,Male,Kigali City,Rural,Primary,Piece work,0,167315.0,2,0,0,5,0,0,1,1,0,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN00580,52,Male,Kigali City,Urban,No formal education,Farmer,1,231025.0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0.0,0,0,0
+SYN00581,16,Female,Kigali City,Rural,University,Piece work,0,133100.0,3,0,0,2,1,0,0,1,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN00582,44,Male,Southern Province,Rural,Primary,Private/Government employee,0,76144.0,5,0,0,0,1,1,1,1,0,1,0,0,0,0,1,0,0,,0,0,1
+SYN00583,45,Female,Eastern Province,Urban,Primary,Self-employed,1,248333.0,4,0,0,0,1,1,1,1,0,1,1,1,0,0,1,0,1,0.0,1,0,1
+SYN00584,38,Female,Southern Province,Rural,TVET,Other,0,96866.0,2,0,1,2,1,1,1,1,1,1,0,0,0,1,0,0,0,1.0,1,1,1
+SYN00585,33,Female,Eastern Province,Rural,Primary,Private/Government employee,0,60126.0,3,0,0,0,1,1,0,1,0,1,0,1,0,1,0,1,0,0.0,0,0,1
+SYN00586,16,Male,Northern Province,Urban,University,Unemployed,0,166864.0,2,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00587,28,Female,Western Province,Rural,Secondary,Other,0,45211.0,1,1,1,3,1,1,1,1,1,1,0,0,0,0,1,1,1,0.0,0,0,1
+SYN00588,55,Female,Western Province,Rural,Primary,Private/Government employee,0,70073.0,3,1,0,2,0,0,1,1,0,1,1,0,0,0,1,0,0,0.0,1,0,1
+SYN00589,32,Male,Northern Province,Urban,No formal education,Farmer,1,101048.0,2,1,1,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00590,36,Male,Kigali City,Rural,Secondary,Private/Government employee,0,248420.0,1,0,1,1,1,1,0,1,0,1,0,0,0,1,0,0,0,1.0,0,1,1
+SYN00591,36,Male,Eastern Province,Urban,Secondary,Other,0,55113.0,4,1,0,0,1,0,1,1,0,1,0,0,0,0,0,1,1,1.0,0,1,1
+SYN00592,25,Male,Southern Province,Rural,Secondary,Other,1,242575.0,4,1,1,2,0,0,0,1,1,1,1,0,0,0,1,0,0,0.0,0,0,1
+SYN00593,16,Male,Kigali City,Rural,Secondary,Piece work,0,507059.0,2,1,1,0,1,1,0,1,0,0,0,0,0,0,1,1,1,1.0,1,0,1
+SYN00594,33,Female,Eastern Province,Rural,Primary,Private/Government employee,0,778958.0,1,0,1,1,1,1,1,1,0,1,0,0,0,0,0,0,0,1.0,0,1,0
+SYN00595,29,Male,Kigali City,Rural,Secondary,Unemployed,0,155262.0,1,1,0,0,0,1,0,0,0,1,0,1,0,1,0,0,0,0.0,1,0,1
+SYN00596,16,Male,Eastern Province,Rural,Primary,Private/Government employee,0,80008.0,2,1,1,1,1,1,0,1,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00597,42,Female,Eastern Province,Urban,Primary,Other,0,473537.0,1,1,1,1,1,1,1,0,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00598,40,Female,Northern Province,Rural,Primary,Other,0,,2,0,0,1,0,0,1,1,0,1,0,1,0,0,0,0,1,1.0,1,0,1
+SYN00599,17,Male,Southern Province,Rural,Secondary,Unemployed,0,193704.0,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00600,36,Female,Kigali City,Rural,Primary,Farmer,1,112402.0,2,1,1,0,1,1,1,1,1,1,0,1,0,0,0,1,1,1.0,0,0,1
+SYN00601,48,Female,Western Province,Rural,Primary,Farmer,1,164076.0,5,1,1,0,1,1,1,1,1,0,1,0,1,0,0,1,1,1.0,0,1,1
+SYN00602,48,Male,Eastern Province,Rural,Primary,Private/Government employee,0,109934.0,1,0,1,2,1,1,0,0,0,0,0,1,0,0,1,1,0,0.0,1,0,1
+SYN00603,16,Female,Kigali City,Urban,Secondary,Other,0,163658.0,1,1,1,1,0,0,1,1,0,0,0,0,0,0,0,1,1,0.0,1,1,1
+SYN00604,47,Male,Southern Province,Rural,Primary,Private/Government employee,0,199433.0,3,1,1,1,1,1,1,1,0,1,0,1,0,0,0,1,0,1.0,0,0,1
+SYN00605,40,Female,Kigali City,Rural,No formal education,Unemployed,0,61682.0,2,0,1,3,1,0,1,1,0,0,0,0,0,1,1,0,0,1.0,0,0,1
+SYN00606,26,Female,Kigali City,Rural,No formal education,Self-employed,1,150456.0,2,1,1,1,1,0,1,0,0,1,0,1,0,1,0,0,0,0.0,1,1,1
+SYN00607,16,Male,Western Province,Urban,Primary,Private/Government employee,0,109245.0,1,0,1,2,1,0,1,1,0,1,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00608,25,Female,Northern Province,Urban,Secondary,Self-employed,1,35283.0,2,0,0,0,0,0,1,1,1,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN00609,40,Male,Southern Province,Rural,Primary,Unemployed,0,72308.0,2,1,1,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00610,44,Male,Western Province,Rural,Primary,Self-employed,1,255630.0,3,1,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0,,0,1,1
+SYN00611,29,Female,Kigali City,Rural,No formal education,Other,0,260484.0,2,1,0,0,0,1,1,0,0,1,0,1,1,0,0,0,0,0.0,1,1,1
+SYN00612,21,Male,Southern Province,Urban,Primary,Piece work,0,57028.0,1,1,1,0,0,0,0,1,0,1,0,0,0,0,0,1,1,0.0,1,1,1
+SYN00613,38,Female,Eastern Province,Rural,No formal education,Private/Government employee,0,31194.0,2,1,1,1,0,0,1,1,1,1,0,0,0,0,0,1,1,1.0,0,0,0
+SYN00614,40,Female,Eastern Province,Urban,Primary,Piece work,0,417408.0,2,0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00615,36,Female,Southern Province,Rural,No formal education,Private/Government employee,0,120830.0,2,1,1,1,0,0,1,1,0,0,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00616,27,Female,Kigali City,Rural,Primary,Piece work,0,168470.0,2,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00617,32,Female,Western Province,Urban,Secondary,Self-employed,1,63175.0,2,0,0,2,0,0,1,1,0,1,0,0,1,0,0,0,0,1.0,0,0,0
+SYN00618,32,Female,Southern Province,Rural,Secondary,Farmer,1,56276.0,2,1,0,1,0,0,1,1,1,1,0,0,0,1,0,1,1,0.0,1,0,1
+SYN00619,21,Male,Western Province,Rural,,Private/Government employee,0,48896.0,3,0,0,0,1,0,0,1,0,1,0,0,1,0,0,1,1,0.0,1,0,1
+SYN00620,16,Female,Northern Province,Rural,Primary,Self-employed,1,17767.0,3,0,1,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00621,31,Male,Western Province,Urban,TVET,Farmer,1,226274.0,2,1,1,1,0,0,1,1,1,1,0,0,0,1,0,0,0,1.0,0,1,1
+SYN00622,42,Female,Western Province,Urban,Primary,Unemployed,0,188686.0,1,0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN00623,38,Male,Kigali City,Urban,Secondary,Farmer,1,77459.0,3,0,1,0,1,0,1,1,0,1,0,0,0,0,0,1,1,0.0,0,1,1
+SYN00624,41,Male,Western Province,Rural,Secondary,Piece work,0,226434.0,2,0,1,0,0,0,1,1,0,1,0,0,0,0,0,1,1,1.0,0,1,1
+SYN00625,43,Female,Southern Province,Rural,Primary,Unemployed,0,189546.0,2,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00626,30,Female,Southern Province,Rural,Secondary,Other,1,257060.0,4,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00627,61,Female,Eastern Province,Urban,Primary,Piece work,0,719483.0,5,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00628,37,Male,Kigali City,Urban,Primary,Private/Government employee,0,95998.0,3,1,1,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00629,16,Female,Northern Province,Rural,Secondary,Farmer,1,94438.0,3,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00630,41,Female,Eastern Province,Rural,Secondary,Piece work,1,181991.0,3,0,0,3,1,0,1,1,1,0,0,0,0,1,1,1,1,0.0,0,0,1
+SYN00631,53,Female,Western Province,Rural,Primary,Unemployed,1,99650.0,4,0,0,0,1,0,1,1,1,1,0,1,0,0,0,1,1,0.0,1,0,1
+SYN00632,38,Male,Eastern Province,Rural,TVET,Self-employed,1,232395.0,3,1,0,1,1,0,1,1,0,0,0,1,0,0,0,0,1,0.0,1,0,1
+SYN00633,40,Male,Kigali City,Rural,Primary,Other,0,56261.0,1,0,0,1,0,0,0,1,0,1,0,0,0,1,1,1,0,1.0,0,1,1
+SYN00634,44,Female,Southern Province,Urban,Primary,Unemployed,0,348790.0,2,0,0,2,1,0,0,1,0,1,0,0,0,0,0,1,0,0.0,0,1,0
+SYN00635,23,Male,Northern Province,Rural,TVET,Farmer,1,261639.0,4,0,1,2,0,0,1,1,1,1,1,0,0,1,0,1,0,1.0,0,0,1
+SYN00636,30,Male,Kigali City,Urban,,Unemployed,0,141177.0,1,1,1,2,1,0,1,1,0,0,1,1,0,0,1,1,0,0.0,0,1,1
+SYN00637,41,Male,Southern Province,Rural,Primary,Unemployed,0,260980.0,3,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00638,42,Female,Southern Province,Urban,Primary,Unemployed,0,145898.0,5,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00639,35,Male,Kigali City,Urban,Secondary,Self-employed,1,265275.0,3,0,0,3,1,1,1,0,0,1,0,1,0,1,1,0,1,0.0,0,0,1
+SYN00640,38,Female,Western Province,Urban,Primary,Other,0,33835.0,2,0,1,2,0,0,0,1,0,1,1,1,0,1,0,0,1,0.0,0,0,1
+SYN00641,17,Male,Eastern Province,Rural,Secondary,Self-employed,1,163863.0,1,1,0,0,0,0,1,1,1,0,1,1,0,1,0,0,1,0.0,0,0,0
+SYN00642,34,Female,Kigali City,Rural,,Piece work,0,279370.0,1,1,1,2,1,0,0,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00643,23,Male,Western Province,Urban,TVET,Private/Government employee,0,78752.0,2,1,1,0,1,0,1,1,0,1,1,0,0,0,1,1,0,1.0,1,1,1
+SYN00644,38,Female,Western Province,Urban,TVET,Farmer,1,81466.0,2,1,1,0,1,1,0,1,0,0,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00645,16,Female,Eastern Province,Rural,Secondary,Piece work,0,73935.0,1,0,1,1,1,0,0,1,0,1,1,1,0,1,0,1,0,0.0,1,0,0
+SYN00646,22,Female,Eastern Province,Urban,Primary,Piece work,0,158099.0,2,0,1,0,0,1,0,1,0,1,1,1,0,0,0,1,1,0.0,1,1,0
+SYN00647,16,Female,Eastern Province,Rural,Secondary,Farmer,1,258117.0,4,0,1,1,1,0,1,1,1,1,1,0,0,0,1,0,0,1.0,0,1,1
+SYN00648,38,Female,Northern Province,Urban,Primary,Farmer,1,45771.0,2,0,0,3,1,0,1,1,1,1,0,0,0,0,0,0,0,1.0,1,1,0
+SYN00649,20,Female,Kigali City,Rural,Primary,Self-employed,1,105130.0,3,0,0,2,1,0,1,1,0,0,0,0,0,0,1,1,0,0.0,0,0,1
+SYN00650,32,Male,Kigali City,Rural,University,Farmer,1,36161.0,2,0,0,0,1,0,1,1,1,1,0,0,0,1,0,0,1,1.0,0,0,1
+SYN00651,29,Male,Kigali City,Rural,Secondary,Farmer,1,110284.0,4,0,1,1,1,0,1,1,1,1,0,0,1,1,0,0,1,0.0,0,0,1
+SYN00652,41,Male,Eastern Province,Urban,Primary,Piece work,0,119300.0,5,0,0,1,1,0,0,1,0,1,0,0,0,1,0,0,1,0.0,0,0,1
+SYN00653,47,Male,,Rural,Primary,Private/Government employee,1,107778.0,2,1,1,0,1,1,1,0,1,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00654,44,Male,Northern Province,Rural,No formal education,Farmer,1,107037.0,4,1,1,0,1,0,1,1,0,1,0,0,0,0,1,0,1,0.0,0,1,1
+SYN00655,35,Male,Kigali City,Urban,Primary,Self-employed,1,46150.0,2,0,0,1,1,0,1,1,1,1,1,0,0,0,0,1,0,0.0,0,1,1
+SYN00656,34,Male,Eastern Province,Rural,No formal education,Unemployed,0,124634.0,4,1,0,3,1,0,0,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00657,47,Male,Southern Province,Rural,Primary,Piece work,0,219634.0,2,0,1,0,1,1,0,1,0,1,0,0,0,1,1,0,0,0.0,1,0,1
+SYN00658,25,Female,Western Province,Urban,Secondary,Unemployed,0,92390.0,1,1,1,1,1,1,1,1,0,1,0,1,0,0,0,1,0,1.0,0,0,1
+SYN00659,60,Female,Southern Province,Urban,Primary,Piece work,1,185247.0,4,0,0,0,1,0,1,1,1,1,1,0,0,0,1,0,1,0.0,0,0,1
+SYN00660,48,Male,Northern Province,Rural,Secondary,Piece work,1,58281.0,1,0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,1,0.0,0,0,1
+SYN00661,39,Male,Northern Province,Rural,Primary,Piece work,0,68026.0,1,1,0,2,0,0,1,0,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00662,66,Male,Western Province,Urban,No formal education,Private/Government employee,0,125301.0,1,0,0,2,1,0,1,0,1,0,1,1,0,0,0,0,1,0.0,0,1,1
+SYN00663,44,Female,Western Province,Urban,TVET,Farmer,1,109675.0,3,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,1,1.0,1,0,1
+SYN00664,47,Female,Kigali City,Rural,Secondary,Farmer,1,105499.0,4,1,1,3,0,1,0,0,0,0,0,1,0,1,1,0,1,0.0,0,0,1
+SYN00665,21,Female,Eastern Province,Rural,Primary,Piece work,0,73624.0,2,1,0,0,0,1,1,0,0,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN00666,16,Female,Eastern Province,Rural,,Farmer,1,72729.0,5,1,1,0,1,0,0,1,1,1,0,0,0,1,1,0,1,1.0,0,0,1
+SYN00667,25,Female,Eastern Province,Rural,Secondary,Piece work,0,350486.0,1,1,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0.0,0,1,0
+SYN00668,16,Female,Southern Province,Rural,No formal education,Private/Government employee,0,98637.0,2,1,0,2,1,0,0,1,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN00669,16,Female,Western Province,Urban,Secondary,Farmer,1,25843.0,5,0,1,1,0,0,1,1,1,1,0,0,0,1,0,0,1,0.0,0,0,1
+SYN00670,43,Female,Kigali City,Rural,Primary,Farmer,1,238350.0,2,1,1,0,1,0,1,1,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00671,16,Male,Kigali City,Urban,TVET,Farmer,1,92344.0,2,0,0,0,1,1,1,0,1,0,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00672,31,Female,Northern Province,Rural,Primary,Other,0,133646.0,1,1,0,1,0,1,1,0,1,1,0,1,0,0,1,0,0,1.0,0,1,1
+SYN00673,16,Male,Southern Province,Urban,No formal education,Piece work,0,107966.0,1,1,1,0,1,0,1,1,1,0,0,0,1,0,0,1,0,1.0,1,0,1
+SYN00674,35,Female,Western Province,Rural,No formal education,Farmer,1,136503.0,4,1,1,0,1,1,1,1,1,1,1,1,0,1,1,1,0,0.0,0,1,1
+SYN00675,54,Male,Southern Province,Rural,Primary,Piece work,0,57826.0,1,0,0,0,1,1,0,1,0,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN00676,30,Male,Eastern Province,Rural,Primary,Unemployed,0,164888.0,2,1,0,3,0,1,0,0,0,1,1,1,0,0,0,0,1,0.0,0,1,1
+SYN00677,43,Female,Northern Province,Urban,TVET,Piece work,0,54251.0,2,1,1,3,0,1,0,0,1,1,0,0,0,0,0,1,1,1.0,0,1,1
+SYN00678,32,Female,Northern Province,Urban,Primary,Self-employed,1,260123.0,2,0,0,3,0,0,0,1,1,1,0,1,0,0,1,0,1,0.0,0,0,0
+SYN00679,47,Female,Northern Province,Rural,Secondary,Farmer,1,147125.0,2,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00680,23,Male,Eastern Province,Rural,Secondary,Farmer,1,,2,0,0,2,0,0,0,1,1,1,0,1,0,0,0,1,0,1.0,1,0,1
+SYN00681,44,Female,Western Province,Rural,University,Other,0,83697.0,2,0,1,1,1,1,1,1,0,0,0,0,0,1,1,0,0,1.0,1,1,1
+SYN00682,40,Female,Northern Province,Rural,TVET,Unemployed,1,170215.0,2,1,0,0,0,0,1,0,0,0,0,1,0,0,1,0,1,1.0,1,1,1
+SYN00683,30,Female,Eastern Province,Urban,Primary,Self-employed,1,267318.0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00684,36,Male,Northern Province,Rural,University,Piece work,0,222392.0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,1,1,1.0,1,0,0
+SYN00685,36,Male,Southern Province,Rural,Secondary,Farmer,1,19881.0,4,0,0,2,1,0,0,1,1,0,0,1,0,0,0,1,0,0.0,1,1,1
+SYN00686,38,Female,Eastern Province,Rural,No formal education,Piece work,0,187144.0,2,1,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00687,45,Male,Kigali City,Rural,Secondary,Unemployed,0,191450.0,4,1,0,0,0,0,0,1,0,0,0,1,0,0,0,1,0,1.0,0,0,1
+SYN00688,18,Female,Eastern Province,Rural,University,Piece work,0,149431.0,4,1,0,1,1,1,1,0,0,1,0,1,1,0,0,1,0,1.0,0,0,1
+SYN00689,16,Male,Western Province,Rural,No formal education,Farmer,1,206004.0,2,1,1,0,1,0,1,1,1,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00690,33,Female,Northern Province,Rural,Primary,Farmer,1,60679.0,2,0,0,1,1,1,1,1,1,1,1,0,0,1,0,1,0,0.0,0,1,1
+SYN00691,37,Female,Northern Province,Rural,Primary,Private/Government employee,0,155292.0,1,0,0,2,0,1,1,0,0,1,0,1,0,1,0,0,1,1.0,1,1,0
+SYN00692,35,Male,Northern Province,Rural,Secondary,Other,0,96227.0,4,1,1,2,1,0,1,0,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00693,30,Male,Western Province,Rural,Primary,Other,0,657943.0,5,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00694,25,Male,Southern Province,Rural,Primary,Private/Government employee,0,36585.0,1,1,0,2,1,1,1,1,0,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN00695,44,Female,Western Province,Rural,No formal education,Unemployed,0,,2,0,1,0,1,1,1,0,1,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00696,45,Female,Kigali City,Rural,Primary,Unemployed,0,100206.0,2,0,1,0,1,1,1,1,0,1,1,1,0,1,0,0,0,0.0,0,0,1
+SYN00697,25,Female,Kigali City,Rural,Primary,Private/Government employee,0,41402.0,4,0,0,0,1,0,0,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00698,21,Male,Kigali City,Urban,Primary,Other,0,120857.0,5,0,1,0,1,0,1,0,0,1,0,1,0,0,0,1,0,0.0,0,1,1
+SYN00699,37,Male,Kigali City,Rural,Primary,Self-employed,1,207297.0,3,0,1,4,0,0,0,1,1,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00700,63,Female,Southern Province,Rural,Primary,Piece work,0,50157.0,3,1,1,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00701,22,Male,Western Province,Urban,Primary,Piece work,0,157886.0,4,1,1,1,0,0,1,1,0,1,0,0,0,0,1,1,1,0.0,1,1,1
+SYN00702,39,Female,Kigali City,Rural,Primary,Farmer,1,117853.0,2,0,0,0,1,1,1,1,1,1,0,0,0,1,1,0,0,0.0,0,1,1
+SYN00703,16,Male,Northern Province,Urban,Secondary,Unemployed,0,59762.0,4,0,0,2,1,1,1,0,1,0,0,0,0,0,0,0,1,0.0,1,1,1
+SYN00704,40,Male,Kigali City,Rural,Secondary,Unemployed,0,37211.0,3,1,0,0,1,1,1,0,1,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00705,67,Male,Western Province,Rural,Secondary,Other,0,,1,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,0
+SYN00706,23,Female,Eastern Province,Rural,Primary,Piece work,0,35987.0,2,0,1,1,1,1,1,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00707,43,Male,Eastern Province,Urban,Primary,Unemployed,0,118884.0,1,1,0,2,1,0,1,0,0,0,0,1,0,0,0,1,0,0.0,0,1,1
+SYN00708,40,Male,Eastern Province,Rural,Primary,Farmer,1,318360.0,1,1,1,2,1,0,0,1,1,1,0,1,0,0,0,0,1,1.0,0,1,1
+SYN00709,35,Female,Northern Province,Urban,Primary,Farmer,1,171012.0,1,0,1,0,1,0,1,1,1,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN00710,31,Male,Kigali City,Rural,Primary,Self-employed,1,321574.0,3,0,0,3,1,1,1,0,1,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN00711,31,Male,Eastern Province,Rural,Primary,Farmer,1,71136.0,1,0,1,0,1,0,1,0,1,0,0,1,0,0,0,1,0,1.0,0,1,1
+SYN00712,16,Male,,Rural,University,Private/Government employee,0,92916.0,4,1,1,2,1,1,1,1,0,0,0,0,0,1,0,0,1,0.0,1,0,1
+SYN00713,33,Male,Northern Province,Rural,Primary,Self-employed,1,121789.0,2,1,0,2,0,1,1,1,1,1,0,0,0,0,1,0,0,1.0,1,1,1
+SYN00714,33,Female,Kigali City,Rural,Primary,Piece work,1,206064.0,3,1,1,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0.0,0,1,1
+SYN00715,43,Male,Southern Province,Rural,Primary,Unemployed,0,67141.0,3,1,0,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00716,46,Female,,Rural,Primary,Private/Government employee,0,27590.0,4,1,0,1,0,0,0,1,0,1,0,0,0,1,0,0,1,0.0,0,0,1
+SYN00717,20,Male,Northern Province,Rural,Secondary,Piece work,0,84440.0,2,1,1,0,0,0,1,1,1,1,0,1,0,0,0,0,1,0.0,1,1,1
+SYN00718,44,Female,Kigali City,Rural,Primary,Self-employed,1,114477.0,2,1,1,2,1,0,1,1,1,1,0,0,0,1,0,1,0,1.0,1,0,1
+SYN00719,40,Male,Southern Province,Rural,Primary,Piece work,0,170493.0,2,0,0,1,0,1,1,1,0,0,0,0,0,0,0,1,0,0.0,1,1,0
+SYN00720,32,Male,Western Province,Rural,Primary,Piece work,0,,1,1,1,1,1,0,1,1,0,1,1,1,0,0,1,1,0,1.0,0,1,1
+SYN00721,43,Female,Northern Province,Rural,University,Self-employed,1,153435.0,1,0,0,2,0,1,0,1,1,0,0,0,0,0,0,1,0,1.0,0,0,0
+SYN00722,29,Male,Southern Province,Rural,University,Piece work,0,72954.0,1,1,1,2,1,0,1,1,0,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN00723,52,Female,Southern Province,Rural,Primary,Piece work,0,199839.0,1,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0,0,1.0,0,0,1
+SYN00724,44,Female,Southern Province,Rural,Primary,Self-employed,1,192723.0,2,0,1,1,0,1,0,1,1,1,0,1,0,0,1,0,0,0.0,0,1,1
+SYN00725,49,Female,Eastern Province,Rural,TVET,Private/Government employee,0,92125.0,2,0,1,1,1,1,1,1,0,1,0,1,1,0,0,0,1,0.0,0,1,1
+SYN00726,40,Male,Kigali City,Rural,Secondary,Piece work,0,232348.0,2,0,0,0,0,1,1,1,0,1,0,1,0,0,0,1,0,1.0,0,0,1
+SYN00727,34,Female,Southern Province,Urban,Primary,Farmer,1,97545.0,5,1,1,0,0,0,1,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00728,35,Female,Eastern Province,Rural,Primary,Private/Government employee,0,60723.0,1,0,1,0,0,1,1,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00729,29,Male,Southern Province,Rural,Primary,Private/Government employee,0,61703.0,2,0,0,2,1,0,1,1,0,0,0,1,0,1,0,0,1,1.0,0,0,1
+SYN00730,43,Female,Western Province,Urban,Primary,Piece work,0,17007.0,2,1,1,0,1,1,1,1,0,1,1,1,0,0,0,1,0,0.0,0,1,1
+SYN00731,39,Male,Northern Province,Rural,Secondary,Private/Government employee,0,128417.0,1,1,1,2,1,1,0,1,0,0,0,0,0,0,0,1,0,1.0,1,0,1
+SYN00732,38,Female,Eastern Province,Urban,Secondary,Unemployed,0,261903.0,2,1,0,1,1,0,0,1,0,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00733,51,Male,Western Province,Urban,Primary,Piece work,0,19792.0,4,1,1,1,1,1,1,1,0,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN00734,44,Female,Northern Province,Rural,University,Farmer,1,161004.0,3,1,0,2,1,0,0,1,1,0,0,1,0,0,0,1,0,1.0,1,1,1
+SYN00735,46,Female,Western Province,Urban,No formal education,Farmer,1,149774.0,2,1,0,1,1,0,1,0,1,1,1,0,0,0,1,0,0,0.0,1,0,1
+SYN00736,17,Female,Kigali City,Rural,Primary,Unemployed,0,111057.0,3,0,0,0,1,0,1,1,0,0,0,1,0,0,0,0,0,1.0,0,1,1
+SYN00737,36,Female,Northern Province,Rural,Primary,Other,1,174775.0,1,0,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0.0,0,0,0
+SYN00738,22,Male,Western Province,Rural,Primary,Piece work,0,54654.0,2,1,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00739,26,Female,Southern Province,Rural,Primary,Other,0,87198.0,2,0,1,0,1,0,1,1,0,0,0,0,1,1,1,1,0,0.0,0,0,1
+SYN00740,22,Female,Northern Province,Rural,Primary,Farmer,1,86425.0,1,0,0,0,0,0,1,1,0,1,1,1,0,1,0,0,1,0.0,0,1,1
+SYN00741,32,Female,Kigali City,Urban,Primary,Other,0,20460.0,3,1,1,1,1,1,1,1,0,1,1,0,0,0,1,0,0,0.0,1,0,1
+SYN00742,18,Male,Northern Province,Urban,Primary,Piece work,0,52093.0,1,0,1,2,1,0,0,1,0,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN00743,24,Male,Northern Province,Rural,Primary,Piece work,0,66621.0,3,0,0,2,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00744,27,Female,Western Province,Rural,University,Piece work,0,86251.0,2,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,1,1.0,0,0,1
+SYN00745,16,Male,Western Province,Rural,Primary,Piece work,0,43116.0,1,1,1,2,0,1,1,0,0,1,0,0,0,1,0,1,0,0.0,1,0,1
+SYN00746,46,Female,Northern Province,Rural,TVET,Piece work,0,39001.0,1,0,0,2,0,0,0,0,1,1,1,1,0,1,0,1,0,0.0,0,0,1
+SYN00747,43,Female,Western Province,Urban,Primary,Unemployed,0,127977.0,2,0,1,2,1,0,0,1,0,1,0,1,0,1,0,1,0,0.0,0,0,1
+SYN00748,35,Female,Northern Province,Urban,Secondary,Unemployed,0,45649.0,2,1,0,2,1,1,1,1,0,0,0,0,0,0,0,0,1,1.0,1,0,1
+SYN00749,28,Female,Kigali City,Rural,Secondary,Other,0,72938.0,2,1,1,2,1,0,1,1,0,1,1,1,0,0,0,0,0,1.0,0,1,1
+SYN00750,28,Female,Eastern Province,Rural,No formal education,Farmer,1,90872.0,1,1,1,1,1,0,1,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00751,23,Male,Eastern Province,Rural,Primary,Other,0,162171.0,3,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,0,0.0,1,0,1
+SYN00752,72,Female,Northern Province,Rural,Secondary,Farmer,1,136678.0,1,1,1,1,1,1,1,1,0,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN00753,19,Male,Western Province,Urban,Secondary,Farmer,1,55466.0,2,0,0,1,0,0,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,0
+SYN00754,38,Male,Southern Province,Urban,Primary,Other,0,97326.0,2,1,1,2,1,0,0,1,0,1,0,0,0,0,1,0,0,0.0,0,1,1
+SYN00755,57,Female,Western Province,Rural,Primary,Piece work,0,130515.0,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00756,19,Female,Western Province,Rural,Primary,Piece work,0,100308.0,2,1,0,2,0,0,0,1,0,1,1,1,0,0,0,0,0,0.0,1,0,1
+SYN00757,57,Male,Southern Province,Rural,Primary,Piece work,0,112299.0,3,0,1,2,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00758,33,Male,Eastern Province,Urban,No formal education,Piece work,0,94427.0,4,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0.0,0,0,0
+SYN00759,16,Male,Western Province,Urban,Primary,Piece work,0,167014.0,1,0,1,1,1,1,1,0,0,1,1,0,0,1,0,0,1,1.0,0,0,1
+SYN00760,20,Female,Southern Province,Urban,Secondary,Piece work,0,55364.0,2,1,1,0,0,0,0,1,0,0,1,0,1,1,1,1,1,0.0,0,0,1
+SYN00761,69,Female,Kigali City,Urban,Secondary,Farmer,1,54683.0,1,1,1,0,0,1,1,0,1,1,0,0,0,1,1,0,0,0.0,1,0,1
+SYN00762,33,Male,Western Province,Rural,TVET,Piece work,0,340677.0,3,1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,1,0.0,0,1,1
+SYN00763,54,Male,Western Province,Urban,No formal education,Self-employed,1,140747.0,1,1,1,1,1,1,1,1,0,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN00764,16,Male,Northern Province,Urban,No formal education,Piece work,0,287052.0,3,0,1,0,1,1,0,0,0,1,1,0,0,1,0,1,1,0.0,0,1,1
+SYN00765,29,Female,Eastern Province,Urban,Primary,Piece work,0,119247.0,2,0,0,0,0,1,1,1,0,1,0,0,0,1,0,0,1,0.0,1,1,1
+SYN00766,51,Female,Western Province,Rural,Secondary,Piece work,0,148628.0,5,0,1,0,0,0,0,1,0,1,0,0,0,1,1,1,0,1.0,0,0,1
+SYN00767,29,Female,Kigali City,Rural,Primary,Self-employed,1,56733.0,3,1,1,1,0,0,1,1,1,1,0,0,0,1,0,0,1,1.0,0,1,1
+SYN00768,45,Male,Western Province,Urban,Secondary,Farmer,1,102650.0,1,1,1,1,1,1,0,1,1,1,0,0,0,0,1,0,1,1.0,1,1,1
+SYN00769,37,Female,Northern Province,Rural,Secondary,Self-employed,1,,2,1,1,2,1,0,1,1,0,0,0,0,0,0,1,1,0,0.0,1,1,1
+SYN00770,53,Female,Kigali City,Rural,Primary,Piece work,0,116015.0,1,1,1,0,0,1,1,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00771,39,Male,Western Province,Rural,Secondary,Piece work,0,135362.0,2,1,1,1,0,0,1,1,0,1,1,0,0,0,1,1,0,0.0,1,1,0
+SYN00772,21,Male,Northern Province,Rural,Primary,Piece work,0,167343.0,2,0,0,0,0,0,1,1,0,1,0,0,1,0,1,0,1,0.0,1,1,0
+SYN00773,28,Female,Southern Province,Rural,Secondary,Farmer,1,260225.0,1,0,1,0,1,1,1,1,0,1,0,0,1,0,0,0,0,0.0,1,1,1
+SYN00774,35,Male,Western Province,Urban,No formal education,Other,0,47592.0,4,1,1,0,0,1,1,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00775,38,Male,Western Province,Rural,Primary,Unemployed,0,57647.0,1,1,1,0,1,1,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00776,36,Female,Northern Province,Rural,TVET,Unemployed,1,40373.0,4,0,1,1,0,0,1,0,0,1,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00777,45,Female,Western Province,Rural,Primary,Piece work,1,595836.0,1,0,1,2,0,0,1,0,1,1,1,0,0,1,0,1,0,1.0,1,0,1
+SYN00778,35,Female,Eastern Province,Rural,Primary,Piece work,0,,3,1,1,1,1,0,1,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00779,31,Female,Northern Province,Urban,No formal education,Piece work,0,66208.0,2,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00780,41,Male,Kigali City,Rural,Secondary,Farmer,1,135229.0,2,0,1,1,0,0,1,1,0,1,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00781,20,Male,Eastern Province,Urban,Secondary,Piece work,0,73853.0,2,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00782,47,Male,Eastern Province,Rural,University,Self-employed,1,473092.0,2,0,1,1,0,0,1,0,1,1,0,0,0,0,0,0,1,0.0,1,0,0
+SYN00783,43,Female,Kigali City,Urban,University,Piece work,0,137410.0,4,0,1,2,0,0,0,1,1,1,0,0,0,0,1,1,0,0.0,0,1,1
+SYN00784,16,Female,Southern Province,Rural,Primary,Other,0,154014.0,1,0,0,3,0,1,0,1,0,1,0,0,0,1,0,0,1,0.0,1,0,1
+SYN00785,44,Male,Southern Province,Rural,Primary,Self-employed,1,32154.0,3,1,0,2,1,0,1,1,0,0,0,1,0,1,0,0,0,0.0,0,1,1
+SYN00786,23,Male,Eastern Province,Rural,Primary,Self-employed,1,108979.0,2,1,1,1,1,0,1,0,0,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN00787,64,Female,Western Province,Urban,Primary,Other,0,168201.0,2,1,1,1,1,0,0,1,0,1,0,1,0,0,0,1,1,0.0,1,0,1
+SYN00788,42,Female,Northern Province,Rural,No formal education,Unemployed,0,94304.0,2,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00789,43,Female,Kigali City,Rural,Primary,Piece work,0,6000000.0,2,0,0,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,1,0,0
+SYN00790,18,Male,Eastern Province,Rural,Primary,Piece work,0,118645.0,1,1,1,2,0,0,0,1,0,1,0,1,0,0,0,1,0,0.0,1,0,1
+SYN00791,22,Female,Western Province,Rural,Primary,Private/Government employee,0,,2,1,1,0,1,0,1,1,1,1,0,0,0,1,1,0,0,1.0,1,0,1
+SYN00792,41,Female,Eastern Province,Urban,Primary,Farmer,1,74111.0,2,1,1,1,1,1,0,1,0,1,0,0,1,1,0,1,0,0.0,0,0,1
+SYN00793,30,Male,Eastern Province,Rural,TVET,Self-employed,1,143477.0,2,1,1,1,0,1,0,1,1,1,1,1,0,0,0,0,1,0.0,0,0,1
+SYN00794,36,Male,Southern Province,Urban,Secondary,Piece work,0,75826.0,3,0,0,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,0,1,1
+SYN00795,23,Female,Northern Province,Rural,Primary,Piece work,0,61379.0,2,0,1,0,1,1,1,1,0,0,1,1,0,1,0,0,1,0.0,1,1,1
+SYN00796,46,Male,Northern Province,Urban,Primary,Self-employed,1,81099.0,3,1,1,1,0,0,1,1,1,1,0,1,0,1,0,0,1,0.0,0,0,1
+SYN00797,35,Male,Southern Province,Rural,University,Piece work,0,31756.0,1,1,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,1.0,1,0,1
+SYN00798,38,Male,Kigali City,Rural,Secondary,Piece work,0,39299.0,1,1,1,1,0,0,1,1,0,1,0,0,0,1,1,1,1,0.0,1,0,1
+SYN00799,41,Female,Kigali City,Rural,Primary,Unemployed,0,62324.0,5,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00800,36,Female,Western Province, urban ,Primary,Piece work,0,122487.0,5,0,1,0,1,0,1,1,0,1,0,0,0,1,0,0,1,0.0,1,0,1
+SYN00801,35,Male,Southern Province,Rural,,Piece work,0,83148.0,2,0,0,2,1,1,0,1,0,1,0,0,0,0,0,1,0,1.0,1,1,1
+SYN00802,44,Female,Kigali City,Urban,Secondary,Farmer,1,37097.0,1,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0,1,1.0,0,1,1
+SYN00803,29,Male,Eastern Province,Rural,Primary,Other,0,329996.0,4,0,1,1,1,0,1,1,0,1,0,0,0,1,1,1,1,0.0,1,0,1
+SYN00804,32,Male,Southern Province,Rural,No formal education,Other,0,183136.0,1,1,1,2,1,1,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00805,26,Male,Northern Province,Urban,No formal education,Private/Government employee,0,43904.0,2,0,1,0,1,0,0,1,0,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN00806,51,Female,Northern Province,Urban,Primary,Farmer,1,72947.0,2,1,1,2,1,0,1,1,1,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN00807,20,Male,Kigali City,Rural,Secondary,Private/Government employee,0,987452.0,3,1,0,1,1,0,1,1,0,1,0,1,0,1,0,0,1,0.0,1,0,1
+SYN00808,50,Male,Eastern Province,Rural,Primary,Farmer,1,96531.0,3,0,1,2,0,0,1,1,1,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00809,39,Female,Northern Province,Urban,TVET,Self-employed,1,203424.0,3,0,1,1,1,1,1,0,1,1,1,0,0,0,0,1,0,1.0,0,0,1
+SYN00810,39,Male,Eastern Province,Urban,Secondary,Piece work,0,67841.0,2,1,1,1,0,0,1,1,1,0,0,1,0,1,0,1,1,0.0,1,0,1
+SYN00811,17,Female,Southern Province,Rural,Primary,Other,0,1491996.0,3,1,1,1,1,1,0,1,0,0,1,0,0,0,1,0,0,0.0,0,0,1
+SYN00812,40,Male,Western Province,Urban,Primary,Other,0,212256.0,1,0,0,4,0,1,1,1,0,1,0,1,0,0,0,0,0,0.0,0,1,0
+SYN00813,48,Female,Northern Province,Rural,Primary,Piece work,0,70245.0,2,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN00814,50,Female,Western Province,Urban,Secondary,Self-employed,1,144076.0,2,1,0,1,1,1,1,1,0,1,0,0,0,0,1,1,0,0.0,1,0,1
+SYN00815,41,Male,Northern Province,Rural,Primary,Piece work,0,,2,1,1,2,0,0,0,1,0,1,0,1,0,1,0,0,0,0.0,0,0,1
+SYN00816,16,Male,Southern Province,Urban,Primary,Piece work,0,124193.0,3,1,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00817,20,Male,Western Province,Rural,No formal education,Piece work,0,99329.0,1,1,1,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00818,21,Female,Southern Province,Rural,University,Unemployed,0,168150.0,3,1,1,3,0,0,0,1,0,1,0,0,0,1,0,1,1,1.0,1,0,1
+SYN00819,40,Female,Eastern Province,Rural,Primary,Piece work,0,109367.0,3,1,0,1,0,0,1,1,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00820,28,Male,Southern Province,Rural,Primary,Farmer,1,52530.0,1,0,0,0,0,1,0,1,1,1,1,0,0,0,0,1,0,1.0,0,0,1
+SYN00821,16,Female,Northern Province,Urban,Primary,Other,0,115292.0,2,0,1,1,0,0,0,1,0,1,1,0,0,1,0,0,1,0.0,1,1,1
+SYN00822,56,Female,Southern Province,Rural,Secondary,Self-employed,1,173590.0,2,0,1,0,0,0,1,0,1,1,1,0,0,0,0,0,0,0.0,1,0,1
+SYN00823,52,Male,Kigali City,Rural,Primary,Piece work,0,148025.0,1,1,1,3,0,0,1,1,0,1,0,1,0,0,0,0,0,0.0,1,0,1
+SYN00824,31,Female,Northern Province,Urban,Primary,Piece work,0,71706.0,3,0,1,1,1,0,1,1,0,0,0,0,0,1,1,0,0,0.0,0,0,1
+SYN00825,52,Female,Eastern Province,Urban,Primary,Piece work,0,107200.0,2,1,1,2,1,0,1,1,0,0,0,0,0,0,1,0,0,1.0,0,0,1
+SYN00826,20,Male,Eastern Province,Rural,Secondary,Piece work,0,179284.0,2,0,0,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00827,21,Male,Kigali City,Urban,Secondary,Unemployed,1,180637.0,2,0,0,0,1,1,1,0,0,1,1,1,0,0,0,0,1,0.0,1,0,1
+SYN00828,41,Male,Western Province,Rural,Primary,Piece work,0,52894.0,3,0,0,1,1,1,0,1,0,1,1,0,0,0,0,1,0,1.0,1,1,1
+SYN00829,43,Male,Kigali City,Rural,Secondary,Farmer,1,240795.0,1,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00830,20,Female,Kigali City,Rural,TVET,Other,0,40905.0,3,0,0,0,1,0,0,1,0,1,1,0,0,0,0,1,0,1.0,1,1,1
+SYN00831,21,Female,Northern Province,Urban,Secondary,Private/Government employee,0,266040.0,4,1,0,1,1,1,1,1,0,1,1,0,0,1,0,1,1,0.0,1,1,1
+SYN00832,29,Female,Western Province,Rural,TVET,Piece work,0,247672.0,1,1,0,0,0,0,0,1,0,1,0,1,0,1,1,0,0,1.0,1,1,1
+SYN00833,39,Male,Western Province,Urban,Primary,Farmer,1,107962.0,1,0,0,3,0,1,1,1,0,1,0,1,0,0,0,0,0,1.0,1,0,0
+SYN00834,42,Male,Northern Province,Rural,TVET,Piece work,0,35257.0,2,0,1,3,1,0,1,1,0,1,0,1,0,0,0,0,1,0.0,0,1,1
+SYN00835,38,Female,Western Province,Rural,Primary,Farmer,1,126628.0,2,1,1,2,1,0,0,1,0,1,0,0,1,0,0,0,0,0.0,1,0,1
+SYN00836,16,Male,Southern Province,Rural,Primary,Piece work,0,39496.0,2,1,1,2,1,0,1,1,0,0,0,1,1,0,0,0,1,0.0,0,0,1
+SYN00837,23,Female,Western Province,Urban,Primary,Other,0,82496.0,3,0,0,2,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,0
+SYN00838,51,Female,Eastern Province,Rural,Primary,Private/Government employee,0,150856.0,2,0,0,2,1,0,0,1,1,1,1,0,0,0,0,0,1,0.0,0,0,1
+SYN00839,16,Male,Eastern Province,Rural,Primary,Farmer,1,250856.0,1,0,0,1,0,0,1,1,0,1,0,0,0,0,0,1,1,0.0,0,0,0
+SYN00840,29,Male,Western Province,Rural,Primary,Unemployed,0,337777.0,3,1,1,0,1,1,1,0,0,0,0,0,0,0,1,0,0,0.0,1,1,1
+SYN00841,42,Male,Western Province,Rural,Primary,Other,0,263598.0,2,0,1,1,1,1,1,1,0,1,1,0,0,0,0,0,1,1.0,0,1,1
+SYN00842,21,Male,Eastern Province,Rural,Secondary,Piece work,0,62659.0,3,1,1,1,1,1,1,1,0,1,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00843,56,Male,Kigali City,Urban,Secondary,Unemployed,0,42042.0,4,0,0,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00844,22,Female,Eastern Province,Urban,Secondary,Self-employed,1,138701.0,1,0,1,2,1,0,1,1,0,1,0,0,0,1,0,1,1,1.0,1,0,1
+SYN00845,16,Female,Eastern Province,Rural,No formal education,Piece work,1,38358.0,4,0,0,2,1,0,1,1,0,1,0,1,0,0,0,1,0,0.0,1,1,1
+SYN00846,44,Female,Southern Province,Urban,Primary,Other,0,31786.0,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00847,35,Female,Southern Province,Rural,Primary,Unemployed,0,448070.0,2,1,1,0,0,0,1,1,0,1,0,1,1,0,0,0,1,0.0,1,1,1
+SYN00848,36,Female,Southern Province,Rural,Primary,Unemployed,0,64879.0,2,1,0,1,0,1,1,1,0,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN00849,44,Male,Southern Province,Urban,TVET,Private/Government employee,0,56915.0,3,1,1,0,0,0,1,1,1,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00850,39,Female,Northern Province,Urban,Secondary,Farmer,1,199679.0,1,1,1,1,1,0,1,0,0,1,0,0,0,1,1,0,0,0.0,1,1,1
+SYN00851,41,Female,Eastern Province,Rural,No formal education,Self-employed,1,218017.0,5,0,0,0,1,0,1,1,1,1,0,0,0,0,1,0,0,0.0,1,1,1
+SYN00852,47,Male,Kigali City,Rural,Primary,Piece work,0,119696.0,1,0,1,0,1,1,0,1,0,1,1,0,0,1,1,1,0,1.0,0,1,0
+SYN00853,46,Female,Northern Province,Rural,Primary,Farmer,1,62925.0,1,1,0,0,1,0,1,1,0,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN00854,29,Male,Kigali City,Rural,No formal education,Private/Government employee,0,71819.0,2,1,1,0,0,0,1,1,0,0,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00855,32,Male,Western Province,Rural,No formal education,Farmer,1,201342.0,3,0,0,1,1,0,0,1,1,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00856,53,Female,Eastern Province,Rural,Primary,Unemployed,0,237759.0,1,0,1,3,1,0,1,1,0,1,0,0,0,1,0,0,0,1.0,0,1,1
+SYN00857,38,Female,Western Province,Rural,No formal education,Self-employed,1,198512.0,1,1,1,1,1,1,0,0,1,1,0,1,0,1,0,1,0,0.0,0,0,1
+SYN00858,42,Male,Southern Province,Urban,No formal education,Farmer,1,134557.0,2,0,0,0,0,0,1,1,0,1,1,1,0,1,0,0,0,1.0,1,1,1
+SYN00859,32,Female,Eastern Province,Rural,Primary,Other,1,147193.0,3,1,1,1,1,0,1,1,1,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN00860,42,Female,Southern Province,Rural,Primary,Self-employed,1,63929.0,3,1,1,1,0,0,0,1,1,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00861,28,Male,Eastern Province,Rural,Secondary,Other,0,128160.0,3,0,1,2,1,1,1,0,0,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN00862,19,Male,Eastern Province,Rural,Secondary,Farmer,1,101993.0,2,0,1,1,0,1,1,1,0,0,0,0,0,0,0,1,1,0.0,1,0,1
+SYN00863,27,Female,Western Province,Urban,Primary,Piece work,0,255227.0,2,0,0,2,1,0,0,0,1,0,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00864,40,Male,Southern Province,Rural,TVET,Unemployed,0,250298.0,3,1,1,2,1,0,1,0,0,0,1,0,0,0,0,1,1,1.0,0,1,1
+SYN00865,28,Male,Southern Province,Rural,Primary,Farmer,1,262378.0,2,1,1,1,0,0,0,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00866,25,Male,Kigali City,Urban,Secondary,Farmer,1,85983.0,2,0,0,2,1,0,1,1,1,0,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00867,18,Female,Southern Province,Rural,Primary,Private/Government employee,0,106778.0,4,1,1,3,1,0,1,1,0,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00868,47,Male,Western Province,Urban,No formal education,Farmer,1,154198.0,5,0,0,0,0,0,1,0,0,1,1,1,0,0,0,0,0,0.0,1,0,1
+SYN00869,47,Male,Southern Province,Rural,No formal education,Piece work,0,287840.0,1,0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0.0,0,0,1
+SYN00870,31,Male,Kigali City,Urban,Primary,Private/Government employee,0,54588.0,4,0,0,1,1,1,1,1,0,1,0,0,1,1,0,1,1,1.0,0,0,1
+SYN00871,24,Female,Northern Province,Rural,Primary,Piece work,0,168448.0,4,1,0,0,1,1,1,1,0,1,0,1,0,0,1,0,0,0.0,1,0,1
+SYN00872,25,Female,Southern Province,Urban,Secondary,Piece work,0,326709.0,2,0,1,0,0,0,0,1,1,0,0,0,0,0,1,1,0,0.0,1,1,1
+SYN00873,26,Male,Western Province,Rural,Primary,Private/Government employee,0,106782.0,4,0,0,1,0,0,1,1,0,0,0,0,0,1,0,0,0,1.0,0,0,1
+SYN00874,36,Male,Northern Province,Rural,University,Farmer,1,174682.0,4,0,0,1,1,1,1,1,0,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00875,32,Male,Western Province,Rural,Secondary,Piece work,1,54358.0,2,1,1,2,1,0,1,1,0,0,1,0,0,1,0,0,0,1.0,1,1,1
+SYN00876,42,Male,Southern Province,Rural,Secondary,Private/Government employee,0,45976.0,3,1,1,2,1,0,1,1,0,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN00877,32,Female,Western Province,Rural,Primary,Piece work,0,528914.0,1,1,1,1,0,1,0,1,0,1,0,1,0,0,1,0,0,1.0,0,0,1
+SYN00878,32,Male,Southern Province,Rural,TVET,Farmer,1,63882.0,1,0,1,0,1,1,1,1,0,1,1,1,0,0,0,0,0,1.0,1,1,1
+SYN00879,46,Male,Eastern Province,Rural,TVET,Self-employed,1,51479.0,2,1,0,0,0,0,1,1,1,1,0,0,0,0,0,1,0,1.0,1,1,1
+SYN00880,33,Male,Eastern Province,Urban,No formal education,Piece work,1,326220.0,1,1,1,1,1,1,0,1,1,1,1,1,0,1,1,1,1,1.0,0,1,1
+SYN00881,42,Male,Southern Province,Rural,Primary,Other,0,38397.0,3,1,1,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0.0,0,0,1
+SYN00882,22,Female,Eastern Province,Rural,Primary,Farmer,1,,1,0,0,1,0,0,1,1,1,1,0,1,0,1,1,1,0,0.0,1,0,0
+SYN00883,23,Male,Western Province,Rural,Secondary,Other,1,93925.0,2,1,1,1,0,0,0,1,1,0,0,0,0,1,0,0,0,0.0,1,0,1
+SYN00884,68,Male,Southern Province,Rural,No formal education,Private/Government employee,0,274173.0,2,1,0,2,0,1,1,1,1,1,0,1,0,0,1,1,0,0.0,1,1,1
+SYN00885,28,Male,Northern Province,Rural,Secondary,Farmer,1,65918.0,1,1,0,0,1,1,0,1,1,1,0,0,0,0,1,0,1,1.0,0,1,1
+SYN00886,18,Female,Eastern Province,Urban,Secondary,Other,0,150468.0,3,1,1,1,0,0,1,1,0,1,0,1,0,0,1,0,0,0.0,1,0,1
+SYN00887,42,Male,Southern Province,Rural,Primary,Piece work,0,248371.0,1,1,1,1,0,0,1,1,0,1,0,1,0,1,1,0,0,1.0,0,0,1
+SYN00888,47,Male,Southern Province,Rural,Primary,Piece work,0,85070.0,1,0,0,0,1,0,1,1,0,1,1,1,0,0,0,0,1,0.0,0,0,0
+SYN00889,31,Female,Western Province,Rural,Primary,Farmer,1,93249.0,3,0,0,0,1,0,0,1,0,0,1,0,0,1,0,0,1,0.0,0,1,1
+SYN00890,37,Male,Northern Province,Rural,TVET,Self-employed,1,67024.0,1,1,1,1,1,0,0,1,1,0,0,0,0,0,0,1,1,0.0,1,1,0
+SYN00891,25,Male,Western Province,Rural,,Piece work,1,175721.0,2,1,1,1,0,1,1,1,0,1,0,1,0,0,0,0,0,0.0,1,1,1
+SYN00892,22,Female,Southern Province,Urban,Secondary,Private/Government employee,0,144704.0,2,0,1,5,0,0,1,1,0,1,0,1,0,1,0,0,1,0.0,0,0,1
+SYN00893,36,Male,Southern Province,Urban,Primary,Private/Government employee,0,47427.0,2,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,1,0,0
+SYN00894,46,Female,Western Province,Rural,Primary,Piece work,0,83520.0,1,1,1,3,1,0,1,1,0,0,0,0,0,1,1,0,0,0.0,0,1,1
+SYN00895,18,Female,Southern Province,Rural,Primary,Unemployed,1,369066.0,3,1,0,4,1,1,1,1,0,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN00896,38,Male,Eastern Province,Rural,Primary,Farmer,1,67367.0,2,1,1,1,1,0,0,1,1,1,0,0,0,1,0,0,1,0.0,1,0,1
+SYN00897,42,Female,Southern Province,Urban,Secondary,Private/Government employee,0,225731.0,3,1,0,1,1,1,0,1,1,1,0,0,0,0,1,1,0,0.0,0,0,1
+SYN00898,35,Male,,Rural,Secondary,Unemployed,0,86907.0,1,0,0,0,1,0,1,1,0,0,1,1,0,0,0,0,1,0.0,0,0,0
+SYN00899,44,Male,Western Province,Rural,No formal education,Self-employed,1,129511.0,3,1,1,0,1,0,0,1,1,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN00900,26,Female,Kigali City,Rural,Primary,Farmer,1,349594.0,1,1,0,0,0,0,0,1,0,1,1,0,0,0,0,0,1,1.0,1,1,1
+SYN00901,39,Male,Southern Province,Urban,Secondary,Unemployed,0,100179.0,4,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0,0,0.0,0,1,1
+SYN00902,50,Male,Eastern Province,Rural,Primary,Farmer,1,215332.0,1,1,1,0,1,0,1,1,1,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN00903,41,Male,Western Province,Urban,Primary,Self-employed,1,113981.0,2,1,1,2,1,0,1,0,1,0,1,0,0,0,0,0,1,0.0,1,0,1
+SYN00904,39,Male,Kigali City,Rural,No formal education,Other,0,167930.0,1,0,1,1,0,0,1,1,0,1,1,0,0,0,0,1,1,0.0,0,0,1
+SYN00905,46,Female,Southern Province,Rural,Primary,Piece work,0,54124.0,3,0,0,3,0,0,1,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00906,40,Female,Southern Province,Rural,Secondary,Unemployed,0,352635.0,1,0,1,1,1,0,0,1,0,1,0,0,0,1,1,0,1,0.0,1,0,1
+SYN00907,35,Male,Northern Province,Urban,Primary,Unemployed,0,370188.0,4,1,1,3,1,0,1,1,0,0,0,0,0,0,0,0,1,1.0,0,0,1
+SYN00908,40,Female,Northern Province,Rural,Secondary,Piece work,0,64139.0,2,0,0,0,1,0,0,1,0,1,0,1,0,0,1,1,0,0.0,0,0,1
+SYN00909,24,Female,Western Province,Urban,TVET,Other,0,38328.0,2,0,1,0,1,0,1,1,1,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00910,42,Male,Northern Province,Urban,Primary,Self-employed,1,435245.0,4,1,1,1,0,1,1,0,1,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00911,41,Male,Southern Province,Urban,No formal education,Piece work,0,85097.0,2,0,0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00912,36,Male,Western Province,Rural,Primary,Unemployed,0,70857.0,2,0,1,0,1,1,0,0,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00913,36,Female,Northern Province,Urban,Primary,Unemployed,0,66346.0,2,1,0,3,0,0,0,1,0,1,0,1,0,0,1,1,1,0.0,0,0,1
+SYN00914,49,Female,Northern Province,Urban,Primary,Farmer,1,357076.0,1,1,1,0,0,0,0,1,0,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN00915,38,Male,Southern Province,Rural,No formal education,Piece work,0,565246.0,2,1,1,1,1,1,0,1,1,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00916,42,Male,Eastern Province,Rural,Secondary,Piece work,0,109482.0,1,1,1,1,0,0,1,1,0,1,0,0,0,1,1,0,1,0.0,1,1,1
+SYN00917,48,Female,Kigali City,Urban,Primary,Self-employed,1,40282.0,1,1,1,2,1,1,1,1,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00918,37,Female,Kigali City,Rural,No formal education,Piece work,0,,2,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,0
+SYN00919,22,Male,Kigali City,Urban,No formal education,Piece work,0,47601.0,4,1,1,0,1,1,0,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN00920,25,Female,Northern Province,Rural,Secondary,Private/Government employee,0,247995.0,2,0,0,1,0,1,1,1,0,1,1,0,0,1,1,1,0,0.0,0,0,0
+SYN00921,18,Female,Kigali City,Rural,Primary,Self-employed,1,84990.0,2,1,1,1,1,0,1,1,1,0,0,0,0,1,0,0,0,1.0,0,1,1
+SYN00922,23,Male,Kigali City,Urban,Primary,Farmer,1,81798.0,2,1,1,2,1,1,0,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN00923,27,Male,Southern Province,Rural,Primary,Other,0,139876.0,1,1,0,0,1,1,1,0,0,1,0,0,1,0,1,1,0,0.0,0,1,1
+SYN00924,56,Male,Northern Province,Rural,Primary,Piece work,0,117105.0,5,1,1,0,0,0,1,1,0,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN00925,35,Male,Northern Province,Rural,Secondary,Piece work,0,83888.0,2,1,0,1,0,1,0,1,0,1,1,0,0,1,1,0,1,0.0,0,0,1
+SYN00926,39,Male,Northern Province,Rural,TVET,Piece work,0,86463.0,1,0,0,0,1,1,0,1,0,1,0,0,0,0,1,1,1,0.0,0,0,1
+SYN00927,41,Male,Eastern Province,Rural,Primary,Piece work,0,116620.0,3,1,1,0,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00928,26,Male,Eastern Province,Urban,Primary,Piece work,0,147088.0,1,1,0,2,1,1,0,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN00929,36,Female,Kigali City,Urban,Primary,Farmer,1,53752.0,2,1,0,1,1,0,1,0,1,1,1,0,0,0,0,0,0,1.0,0,1,1
+SYN00930,42,Female,Western Province,Rural,Primary,Self-employed,1,162110.0,2,1,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN00931,24,Male,Eastern Province,Urban,No formal education,Other,0,109122.0,3,1,1,2,1,0,0,1,0,1,0,1,0,1,0,0,0,1.0,0,0,1
+SYN00932,36,Male,Eastern Province,Urban,Primary,Farmer,1,,2,0,0,3,0,1,1,1,1,1,1,1,1,1,0,1,1,0.0,1,1,1
+SYN00933,44,Female,Western Province,Urban,Primary,Farmer,1,152239.0,3,1,0,0,1,0,1,1,1,1,1,0,0,1,1,1,1,0.0,0,0,1
+SYN00934,41,Male,Western Province,Rural,Primary,Farmer,1,23217.0,2,1,1,1,0,1,0,1,1,1,0,1,0,1,1,0,0,1.0,0,1,1
+SYN00935,31,Male,Eastern Province,Rural,Primary,Piece work,0,172846.0,1,0,0,2,1,0,1,0,0,1,0,1,0,0,0,0,0,0.0,0,1,0
+SYN00936,21,Female,Eastern Province,Rural,Primary,Self-employed,1,303582.0,3,1,0,0,1,0,0,1,1,0,1,0,1,0,0,0,1,1.0,0,1,1
+SYN00937,33,Female,Western Province,Rural,Primary,Other,0,360893.0,2,0,1,1,1,0,1,1,0,1,1,1,0,0,0,1,0,0.0,1,0,1
+SYN00938,25,Male,Eastern Province,Rural,Primary,Self-employed,1,136442.0,1,1,1,2,0,0,0,1,1,0,0,0,1,0,0,1,1,1.0,0,0,1
+SYN00939,19,Male,Northern Province,Rural,Primary,Self-employed,1,101932.0,1,1,1,1,0,0,0,1,1,1,0,1,0,0,0,0,1,1.0,1,0,1
+SYN00940,26,Male,Western Province,Rural,Primary,Farmer,1,217891.0,1,1,1,0,1,0,1,1,1,1,0,0,1,0,0,1,0,0.0,1,0,1
+SYN00941,31,Male,Western Province,Urban,Primary,Self-employed,1,158927.0,1,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN00942,56,Male,Southern Province,Urban,No formal education,Other,0,114360.0,1,1,1,1,1,1,0,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00943,39,Female,Eastern Province,Rural,Primary,Farmer,1,126642.0,4,0,1,2,0,0,0,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00944,26,Male,Eastern Province,Rural,Primary,Farmer,1,219320.0,2,0,1,1,0,0,1,1,1,1,0,0,1,0,0,1,0,0.0,0,1,1
+SYN00945,53,Male,Kigali City,Rural,Secondary,Other,0,137396.0,1,1,1,1,1,1,1,0,1,1,1,0,0,0,0,1,0,1.0,1,0,1
+SYN00946,16,Female,Northern Province,Rural,Secondary,Piece work,0,102959.0,1,0,0,3,0,1,1,1,0,1,0,1,0,0,0,1,1,1.0,1,0,1
+SYN00947,37,Female,Southern Province,Rural,Primary,Self-employed,1,42601.0,4,0,1,0,0,0,1,0,1,1,1,0,0,0,1,0,0,0.0,1,1,1
+SYN00948,30,Female,Northern Province,Urban,Secondary,Self-employed,1,41118.0,2,1,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,1.0,1,1,1
+SYN00949,64,Male,Eastern Province,Rural,Primary,Other,1,48755.0,1,0,1,1,1,0,1,0,1,1,0,1,0,0,1,1,0,1.0,1,0,1
+SYN00950,16,Female,Southern Province,Rural,TVET,Piece work,0,70418.0,2,0,1,0,1,1,0,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00951,31,Female,Eastern Province,Rural,Primary,Self-employed,1,123202.0,1,0,0,2,0,0,1,1,0,1,0,1,0,0,1,1,0,1.0,0,1,1
+SYN00952,33,Female,Western Province,Urban,No formal education,Other,0,,2,0,1,1,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,1,0,1
+SYN00953,34,Male,Southern Province,Urban,Primary,Other,0,399974.0,2,1,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN00954,26,Female,Eastern Province,Rural,TVET,Farmer,1,89793.0,3,1,0,0,1,1,1,1,0,0,0,0,0,0,1,1,0,1.0,0,0,1
+SYN00955,18,Female,Northern Province,Rural,Primary,Unemployed,0,45327.0,1,0,0,1,1,1,1,1,0,0,0,1,0,0,1,1,0,1.0,0,1,1
+SYN00956,51,Male,Western Province,Rural,Primary,Private/Government employee,0,33702.0,2,1,1,1,1,1,1,1,0,0,1,0,0,0,1,1,0,1.0,0,0,1
+SYN00957,39,Male,Southern Province,Urban,Secondary,Other,0,109960.0,4,1,1,3,1,0,1,1,0,0,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00958,40,Female,Southern Province,Rural,Primary,Other,0,103498.0,3,0,0,1,1,0,1,1,0,1,1,1,0,1,0,0,1,0.0,0,0,1
+SYN00959,26,Male,Southern Province,Rural,Primary,Unemployed,0,130993.0,1,1,1,1,0,0,1,1,0,1,0,1,0,0,1,1,1,0.0,1,0,1
+SYN00960,56,Male,Eastern Province,Rural,Primary,Self-employed,1,115914.0,2,0,0,3,1,1,1,0,0,0,1,0,0,0,0,1,0,0.0,0,0,1
+SYN00961,22,Male,Kigali City,Urban,Primary,Piece work,0,62372.0,2,0,0,2,0,0,1,1,0,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN00962,38,Female,Northern Province,Rural,No formal education,Piece work,0,156392.0,1,0,0,1,1,0,1,1,0,0,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00963,23,Female,Western Province,Rural,Primary,Self-employed,1,325593.0,1,1,0,0,0,1,0,1,1,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00964,37,Female,Northern Province,Rural,Primary,Other,0,34663.0,1,1,1,0,1,0,0,1,0,1,0,0,0,0,1,1,0,0.0,0,0,1
+SYN00965,36,Male,Southern Province,Rural,Primary,Self-employed,1,192283.0,1,0,1,1,1,1,0,1,0,1,0,0,0,0,0,1,1,0.0,0,1,1
+SYN00966,16,Male,Eastern Province,Urban,Secondary,Other,0,349840.0,3,0,0,4,1,1,1,1,0,1,0,0,0,1,0,0,0,1.0,0,1,1
+SYN00967,48,Female,Eastern Province,Rural,No formal education,Private/Government employee,0,127787.0,2,0,1,0,1,1,1,1,0,1,1,1,0,1,1,0,1,0.0,1,0,1
+SYN00968,38,Female,Kigali City,Urban,Primary,Farmer,1,64465.0,4,1,0,0,0,0,0,1,1,1,0,0,0,0,1,1,0,0.0,1,1,1
+SYN00969,34,Female,Southern Province,Rural,Primary,Piece work,0,279852.0,2,0,1,3,1,1,0,0,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN00970,23,Female,Kigali City,Rural,Primary,Farmer,1,120623.0,2,1,1,0,1,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN00971,48,Female,Western Province,Rural,Primary,Private/Government employee,0,86779.0,2,0,1,1,1,0,1,1,0,1,1,1,0,0,0,0,0,1.0,0,0,1
+SYN00972,55,Male,Northern Province,Rural,University,Piece work,1,60439.0,3,1,1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN00973,65,Male,Eastern Province,Rural,Primary,Self-employed,1,386121.0,2,0,1,0,1,1,1,1,1,1,1,0,0,0,0,1,0,0.0,0,1,1
+SYN00974,51,Female,Southern Province,Rural,Secondary,Piece work,0,17391.0,2,0,1,2,1,1,1,1,0,1,1,0,0,1,0,0,0,,0,0,1
+SYN00975,33,Male,Eastern Province,Rural,Primary,Piece work,0,144819.0,2,1,1,2,1,1,1,1,0,1,0,1,0,0,0,1,0,1.0,0,1,1
+SYN00976,34,Male,Western Province,Rural,TVET,Farmer,1,75558.0,1,0,1,2,1,0,1,1,0,1,1,0,0,0,0,1,0,1.0,1,1,1
+SYN00977,37,Female,Southern Province,Rural,Primary,Other,0,46697.0,5,1,1,2,1,1,1,1,0,1,1,0,0,0,0,0,1,0.0,1,0,1
+SYN00978,53,Female,Western Province,Urban,TVET,Other,0,104690.0,2,1,1,1,1,0,1,1,0,1,1,0,0,0,0,1,0,0.0,1,1,1
+SYN00979,41,Male,Western Province,Rural,Primary,Farmer,1,209750.0,2,1,1,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN00980,41,Male,Western Province,Urban,Primary,Piece work,0,228183.0,2,1,1,2,1,0,0,1,0,1,0,0,1,0,0,1,0,0.0,0,0,1
+SYN00981,40,Male,Western Province,Rural,Primary,Self-employed,1,62439.0,4,0,0,3,1,1,1,1,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN00982,27,Male,Northern Province,Urban,Primary,Piece work,0,,2,0,0,0,0,0,1,0,0,1,0,0,0,0,1,0,1,0.0,1,0,1
+SYN00983,16,Female,Western Province,Rural,Primary,Unemployed,1,37915.0,3,1,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN00984,42,Male,Southern Province,Rural,Primary,Farmer,1,65793.0,2,1,0,0,1,1,1,1,1,1,1,0,0,0,1,0,0,0.0,0,0,1
+SYN00985,39,Female,Northern Province,Rural,Secondary,Piece work,0,92699.0,1,1,1,1,1,0,1,1,0,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN00986,28,Female,Southern Province,Rural,Secondary,Other,0,272707.0,2,1,1,0,1,1,1,1,0,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN00987,35,Female,Eastern Province,Rural,Primary,Other,0,302722.0,2,1,1,0,0,1,0,1,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00988,16,Male,Kigali City,Rural,Primary,Self-employed,1,101742.0,1,0,0,1,1,0,1,1,0,1,1,1,1,0,1,1,0,0.0,0,0,1
+SYN00989,31,Male,Eastern Province,Rural,Primary,Farmer,1,250183.0,2,0,1,0,1,0,0,1,0,0,1,1,0,0,1,0,0,,0,0,1
+SYN00990,29,Male,Northern Province,Urban,Primary,Piece work,1,97869.0,1,1,0,1,1,0,0,1,1,0,0,0,0,0,1,0,1,1.0,1,0,1
+SYN00991,29,Male,Southern Province,Urban,No formal education,Other,0,149919.0,2,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN00992,18,Male,Southern Province,Rural,Secondary,Other,0,153081.0,2,1,1,1,0,0,1,1,0,1,0,0,0,0,0,1,1,1.0,0,1,1
+SYN00993,44,Female,Kigali City,Rural,No formal education,Other,0,70798.0,1,1,1,0,1,1,1,1,0,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN00994,26,Male,Southern Province,Rural,Primary,Other,0,109062.0,3,0,0,4,1,1,1,1,0,1,0,0,0,0,1,0,1,0.0,1,0,0
+SYN00995,49,Male,Southern Province,Rural,Primary,Unemployed,0,287667.0,1,1,0,3,1,0,1,0,0,1,0,0,0,0,1,0,1,1.0,1,0,1
+SYN00996,19,Female,Kigali City,Rural,Primary,Private/Government employee,0,422440.0,2,1,1,2,0,0,1,1,0,0,0,0,0,1,0,0,1,0.0,0,1,1
+SYN00997,26,Male,Southern Province,Rural,No formal education,Self-employed,1,163757.0,4,0,1,0,1,0,1,0,1,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN00998,23,Female,Southern Province,Rural,Primary,Farmer,1,101654.0,1,1,0,0,1,1,0,1,1,1,0,1,0,0,0,0,1,0.0,1,0,1
+SYN00999,45,Female,Kigali City,Rural,Primary,Other,1,634752.0,1,0,0,1,1,0,1,0,0,1,0,0,0,1,0,0,0,0.0,1,0,1
+SYN01000,40,Female,Northern Province,Urban,Secondary,Other,0,91457.0,1,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN01001,40,Male,Southern Province,Rural,TVET,Self-employed,1,32435.0,3,1,0,0,0,0,1,1,1,1,1,1,0,0,0,0,0,1.0,0,1,1
+SYN01002,59,Female,Eastern Province,Urban,Secondary,Self-employed,1,296823.0,1,0,1,0,0,0,1,1,1,1,1,1,0,1,0,1,0,0.0,0,0,1
+SYN01003,30,Male,Kigali City,Rural,No formal education,Unemployed,0,151675.0,4,1,1,1,1,0,1,1,0,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN01004,43,Male,Kigali City,Rural,Primary,Farmer,1,137480.0,1,1,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN01005,37,Male,Northern Province,Rural,No formal education,Private/Government employee,0,218292.0,1,1,1,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN01006,24,Male,Southern Province,Urban,Primary,Self-employed,1,94741.0,1,0,0,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01007,25,Female,Northern Province,Urban,Primary,Other,0,216773.0,1,0,0,1,1,0,0,1,0,1,0,0,0,1,0,1,1,0.0,1,1,1
+SYN01008,29,Female,Western Province,Rural,Primary,Piece work,1,300979.0,1,0,1,0,0,0,1,1,1,1,0,0,0,1,0,1,0,1.0,0,1,1
+SYN01009,26,Male,Southern Province,Rural,No formal education,Farmer,1,173308.0,1,1,1,2,1,0,1,1,0,1,0,0,0,1,0,1,1,0.0,0,1,1
+SYN01010,43,Male,Northern Province,Urban,TVET,Farmer,1,46252.0,2,1,0,2,0,0,0,1,1,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN01011,24,Female,Kigali City,Urban,Primary,Piece work,0,125854.0,2,0,0,1,1,0,0,1,0,1,0,0,0,1,1,0,0,0.0,0,1,1
+SYN01012,41,Female,Southern Province,Rural,Primary,Other,0,31688.0,1,0,0,1,0,0,0,1,0,1,1,0,0,0,1,0,0,1.0,1,0,1
+SYN01013,48,Male,Southern Province,Rural,Primary,Private/Government employee,0,25569.0,2,0,0,0,0,0,1,1,0,0,0,1,1,1,0,0,1,1.0,0,1,1
+SYN01014,19,Female,Southern Province,Rural,Primary,Piece work,0,113843.0,5,1,0,0,1,1,1,1,0,1,1,0,0,0,1,1,1,0.0,1,1,1
+SYN01015,24,Male,Northern Province,Rural,Secondary,Piece work,0,105107.0,4,0,1,0,0,1,1,1,0,1,0,1,0,0,1,0,0,0.0,1,0,1
+SYN01016,55,Male,Southern Province,Rural,Secondary,Piece work,0,152166.0,1,0,0,1,1,0,1,1,0,1,0,1,0,0,1,1,0,0.0,0,1,1
+SYN01017,16,Male,Northern Province,Rural,Primary,Farmer,1,214554.0,1,1,0,0,1,0,1,1,0,1,1,1,0,1,0,1,0,0.0,0,0,1
+SYN01018,16,Female,Kigali City,Rural,Secondary,Farmer,1,140867.0,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,1.0,0,1,1
+SYN01019,25,Female,Western Province,Rural,Primary,Unemployed,0,194291.0,2,0,1,2,0,1,1,1,0,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN01020,25,Male,Western Province,Urban,Secondary,Unemployed,0,145678.0,2,1,1,3,0,0,1,1,0,0,0,0,0,1,0,0,1,1.0,0,0,1
+SYN01021,40,Female,Eastern Province,Urban,Primary,Self-employed,1,145929.0,4,0,0,0,1,1,1,1,1,1,1,1,0,0,0,0,0,0.0,0,1,1
+SYN01022,32,Male,Southern Province,Rural,No formal education,Self-employed,1,149551.0,2,0,0,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01023,37,Female,Northern Province,Rural,Primary,Piece work,0,127828.0,2,1,1,4,0,0,1,1,0,1,1,0,0,0,0,0,1,0.0,0,0,1
+SYN01024,40,Male,Kigali City,Urban,No formal education,Other,0,155055.0,2,1,1,3,1,0,1,1,0,1,1,1,0,0,0,0,1,0.0,1,0,1
+SYN01025,43,Male,Northern Province,Rural,University,Other,0,188853.0,4,0,1,3,0,0,0,0,0,1,0,0,0,1,0,0,0,0.0,1,0,1
+SYN01026,40,Male,Northern Province,Rural,Primary,Self-employed,1,60212.0,3,0,1,1,1,1,1,1,0,0,1,0,0,0,0,1,1,0.0,0,1,1
+SYN01027,31,Female,Kigali City,Rural,Primary,Other,0,48155.0,3,0,0,1,0,1,0,1,0,0,0,1,0,0,0,1,0,0.0,0,1,1
+SYN01028,56,Male,Southern Province,Rural,Secondary,Self-employed,1,53770.0,1,0,1,1,0,0,1,0,0,1,1,0,0,0,1,1,1,1.0,1,0,1
+SYN01029,29,Female,Eastern Province,Urban,Primary,Farmer,1,114331.0,1,0,1,0,1,0,1,1,1,1,0,1,1,0,0,0,1,,1,0,1
+SYN01030,29,Male,Southern Province,Rural,No formal education,Self-employed,1,30516.0,2,0,0,0,1,0,1,1,0,1,1,0,0,1,0,0,1,0.0,0,0,1
+SYN01031,34,Female,Kigali City,Rural,Primary,Unemployed,0,417006.0,2,0,0,3,0,1,1,0,0,1,0,1,0,0,1,1,1,0.0,1,1,1
+SYN01032,42,Male,Kigali City,Rural,Primary,Other,0,293776.0,2,1,1,0,1,0,1,1,0,0,0,1,0,1,0,1,1,0.0,0,0,1
+SYN01033,47,Female,Eastern Province,Rural,Primary,Unemployed,0,352441.0,1,0,0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,0.0,0,1,1
+SYN01034,35,Female,Eastern Province,Rural,Primary,Piece work,0,142056.0,1,1,1,0,1,1,1,0,1,1,0,1,0,0,0,0,1,1.0,0,0,1
+SYN01035,26,Female,Kigali City,Urban,University,Private/Government employee,1,70315.0,2,1,1,2,1,1,1,1,1,1,0,0,0,0,1,1,1,0.0,0,0,1
+SYN01036,32,Male,Northern Province,Urban,Primary,Self-employed,1,209908.0,2,1,1,0,1,0,1,0,1,1,1,0,0,0,1,1,0,1.0,1,0,1
+SYN01037,16,Male,Kigali City,Urban,Primary,Private/Government employee,0,76055.0,3,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01038,27,Female,Kigali City,Rural,Primary,Unemployed,0,345498.0,3,0,1,1,0,1,0,1,0,1,0,0,0,1,1,1,1,0.0,0,0,1
+SYN01039,53,Male,Kigali City,Urban,Primary,Piece work,0,175427.0,2,0,1,1,0,0,1,1,0,1,0,1,0,0,0,0,0,1.0,0,0,0
+SYN01040,38,Male,Kigali City,Urban,Secondary,Farmer,1,298183.0,4,0,0,1,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN01041,44,Female,Southern Province,Rural,Primary,Self-employed,1,194050.0,1,0,0,2,0,0,1,1,1,1,0,0,0,1,1,0,0,0.0,0,1,0
+SYN01042,26,Male,Eastern Province,Urban,Primary,Piece work,0,244949.0,1,0,1,0,1,1,0,0,0,1,0,0,0,0,1,0,1,0.0,1,1,1
+SYN01043,28,Female,Southern Province,Rural,University,Self-employed,1,152841.0,2,0,0,1,0,1,0,0,0,1,0,1,0,0,1,1,1,0.0,1,0,1
+SYN01044,22,Male,Southern Province,Urban,Primary,Piece work,0,348591.0,4,0,0,3,1,1,1,1,0,0,0,0,0,0,0,0,1,1.0,0,1,1
+SYN01045,62,Female,Eastern Province,Rural,Primary,Unemployed,1,83502.0,2,1,0,0,1,0,1,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN01046,49,Female,Eastern Province,Rural,Secondary,Piece work,0,213837.0,5,0,1,3,0,0,1,1,0,0,1,0,0,0,0,0,0,0.0,0,1,1
+SYN01047,59,Male,Kigali City,Rural,Primary,Unemployed,0,316189.0,3,1,0,2,0,1,1,1,0,0,1,0,0,1,0,1,0,0.0,1,1,1
+SYN01048,41,Female,Kigali City,Rural,Primary,Piece work,0,187398.0,2,1,1,2,0,0,0,1,0,1,0,0,0,1,1,0,0,0.0,0,0,1
+SYN01049,38,Female,Eastern Province,Rural,Secondary,Unemployed,0,73648.0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,1,0,0.0,1,1,0
+SYN01050,46,Female,Northern Province,Rural,University,Private/Government employee,0,44065.0,2,1,0,0,1,0,0,1,0,1,1,0,0,0,0,1,0,0.0,1,1,1
+SYN01051,16,Male,Southern Province,Rural,TVET,Farmer,1,242476.0,5,0,0,1,0,0,1,1,0,1,0,0,0,1,0,0,1,1.0,1,0,1
+SYN01052,51,Female,Western Province,Rural,Secondary,Private/Government employee,0,106016.0,4,0,0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN01053,36,Female,Kigali City,Rural,Primary,Farmer,1,287484.0,2,0,0,1,1,0,0,1,0,1,0,0,0,0,0,1,0,0.0,1,1,0
+SYN01054,23,Female,Western Province,Urban,Primary,Farmer,1,131386.0,2,0,1,0,1,1,1,1,1,1,0,1,0,1,1,1,0,0.0,1,0,1
+SYN01055,19,Female,Southern Province,Rural,Primary,Piece work,0,74532.0,2,1,1,1,0,1,0,1,0,1,0,1,0,1,0,0,0,1.0,0,1,1
+SYN01056,51,Female,Western Province,Urban,Primary,Self-employed,1,132256.0,2,1,1,2,0,1,1,1,1,1,0,0,1,0,0,1,0,1.0,0,0,1
+SYN01057,16,Female,Southern Province,Rural,No formal education,Farmer,1,17696.0,1,1,1,0,1,0,0,1,1,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN01058,46,Female,Western Province,Rural,Primary,Piece work,0,196415.0,3,1,0,3,0,1,0,1,0,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN01059,16,Female,Kigali City,Rural,Primary,Private/Government employee,0,149552.0,4,1,1,0,1,1,1,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN01060,19,Male,Eastern Province,Urban,TVET,Unemployed,0,199246.0,2,1,0,1,1,1,1,1,0,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN01061,34,Male,Eastern Province,Rural,Secondary,Piece work,0,96004.0,3,1,0,1,1,0,1,1,0,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN01062,46,Male,Southern Province,Urban,Secondary,Self-employed,1,107333.0,2,1,0,2,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01063,23,Female,Kigali City,Urban,Secondary,Piece work,0,41654.0,3,0,0,1,1,0,1,1,0,0,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01064,36,Female,Northern Province,Rural,Primary,Piece work,0,540843.0,1,1,0,2,0,1,1,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN01065,34,Male,Eastern Province,Rural,Primary,Unemployed,0,69301.0,1,0,1,5,0,0,1,1,0,1,1,0,0,0,0,0,1,1.0,0,1,1
+SYN01066,51,Male,Southern Province,Rural,Secondary,Unemployed,0,118448.0,3,1,0,1,0,0,1,1,0,0,1,0,0,0,1,1,1,0.0,0,1,1
+SYN01067,43,Male,Eastern Province,Rural,Secondary,Self-employed,1,91567.0,2,0,0,0,1,0,0,1,1,1,0,1,0,1,0,1,1,1.0,0,0,1
+SYN01068,36,Male,Southern Province,Rural,Secondary,Piece work,0,65708.0,3,1,1,0,0,1,0,1,0,1,0,0,1,0,0,0,0,1.0,0,1,1
+SYN01069,36,Female,Northern Province,Urban,Primary,Unemployed,0,31353.0,5,0,1,2,0,0,1,1,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01070,33,Male,Southern Province,Urban,Primary,Piece work,0,0.0,2,0,0,1,1,1,0,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN01071,41,Male,Southern Province,Rural,Primary,Other,0,145817.0,2,0,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01072,27,Female,Southern Province,Rural,Secondary,Private/Government employee,0,547605.0,1,0,1,1,1,1,1,1,0,1,0,1,0,1,0,1,1,0.0,0,1,1
+SYN01073,25,Male,Kigali City,Rural,Primary,Unemployed,0,112253.0,5,0,0,0,1,1,1,0,0,0,0,0,1,1,0,1,1,0.0,0,0,1
+SYN01074,56,Female,Southern Province,Rural,,Piece work,0,160576.0,2,0,0,3,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,1,0
+SYN01075,45,Female,Southern Province,Rural,Primary,Farmer,1,299251.0,1,1,0,1,0,0,0,0,1,1,1,1,0,0,1,0,0,1.0,1,0,1
+SYN01076,31,Male,Northern Province,Urban,No formal education,Piece work,0,69532.0,1,1,1,0,0,1,1,1,0,1,1,0,0,0,0,0,1,0.0,0,1,1
+SYN01077,28,Male,Southern Province,Urban,No formal education,Piece work,0,417740.0,2,1,1,0,1,0,1,1,0,0,1,1,0,0,1,0,0,0.0,0,0,1
+SYN01078,42,Male,Southern Province,Rural,Secondary,Piece work,0,330603.0,5,1,0,0,1,1,1,0,0,1,1,1,0,0,0,0,1,0.0,0,0,1
+SYN01079,16,Female,Southern Province,Rural,Primary,Farmer,1,192406.0,5,1,1,1,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01080,29,Male,Western Province,Rural,Secondary,Self-employed,1,277723.0,3,0,0,3,1,1,1,1,1,0,0,0,0,1,0,0,0,0.0,1,0,1
+SYN01081,16,Male,Western Province,Rural,,Piece work,0,40439.0,1,1,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01082,16,Male,Southern Province,Rural,Primary,Farmer,1,77204.0,3,1,1,3,1,0,1,1,0,0,1,0,0,1,1,1,0,0.0,0,0,1
+SYN01083,16,Female,Eastern Province,Urban,No formal education,Piece work,0,112227.0,3,0,0,0,0,0,0,1,0,1,0,1,0,0,0,1,0,1.0,0,0,1
+SYN01084,19,Female,Southern Province,Urban,TVET,Piece work,0,41881.0,4,1,1,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01085,18,Female,Southern Province,Rural,Primary,Farmer,1,85290.0,1,1,1,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0.0,1,1,1
+SYN01086,40,Male,Southern Province,Rural,Primary,Farmer,1,73020.0,2,0,1,1,0,0,1,1,0,1,1,0,0,0,0,0,0,1.0,1,0,1
+SYN01087,16,Male,Western Province,Rural,Primary,Farmer,1,119180.0,4,0,0,2,0,0,1,1,0,1,0,1,0,1,0,1,0,0.0,1,0,1
+SYN01088,36,Female,Western Province,Urban,Primary,Other,0,115559.0,2,0,0,4,0,1,1,1,0,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN01089,21,Female,Northern Province,Rural,Secondary,Self-employed,1,172620.0,2,1,0,0,0,1,0,0,1,1,0,0,0,0,1,0,1,0.0,1,1,1
+SYN01090,31,Male,Northern Province,Rural,Primary,Piece work,0,,1,1,0,2,1,0,1,1,0,1,0,0,1,0,1,1,0,0.0,1,0,1
+SYN01091,32,Male,Southern Province,Urban,Secondary,Other,0,58117.0,2,1,1,0,1,0,1,0,0,1,0,0,0,1,0,0,1,0.0,0,1,1
+SYN01092,35,Male,Southern Province,Urban,Secondary,Self-employed,1,69636.0,4,1,1,1,1,0,1,1,0,0,0,0,0,0,1,0,1,0.0,1,0,1
+SYN01093,36,Male,Northern Province,Rural,Secondary,Other,0,225931.0,2,1,0,0,0,0,1,1,0,1,0,0,0,0,0,1,1,1.0,1,0,1
+SYN01094,23,Male,Eastern Province,Urban,Secondary,Other,0,262109.0,4,0,0,2,0,1,0,1,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN01095,40,Female,Southern Province,Rural,Primary,Farmer,1,60891.0,3,0,0,0,0,0,1,1,0,1,1,0,0,1,0,0,1,0.0,0,0,1
+SYN01096,38,Male,Southern Province,Rural,Secondary,Piece work,0,78513.0,1,0,1,1,1,1,0,1,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN01097,16,Female,Western Province,Rural,Primary,Unemployed,0,49541.0,2,0,0,4,1,0,1,0,0,1,0,1,0,0,0,1,0,0.0,0,1,1
+SYN01098,21,Male,Eastern Province,Urban,Secondary,Piece work,0,149371.0,2,1,1,1,1,0,1,1,0,0,0,0,0,0,0,1,1,0.0,0,0,1
+SYN01099,35,Male,Western Province,Urban,Primary,Private/Government employee,0,38032.0,1,0,0,0,1,0,0,0,0,1,0,1,0,0,0,0,1,0.0,0,1,1
+SYN01100,16,Male,Eastern Province,Rural,Primary,Farmer,1,78967.0,2,0,0,0,0,1,1,0,0,1,0,0,1,0,0,0,1,1.0,0,1,1
+SYN01101,16,Male,Eastern Province,Rural,Primary,Self-employed,1,89240.0,1,1,1,0,0,0,0,1,1,0,0,0,0,1,0,0,0,1.0,0,1,0
+SYN01102,38,Female,Southern Province,Urban,No formal education,Private/Government employee,1,191868.0,1,0,1,0,0,0,0,1,1,1,1,0,0,0,0,0,1,1.0,0,0,1
+SYN01103,33,Female,Kigali City,Urban,Primary,Unemployed,0,85797.0,2,1,1,1,1,0,1,1,1,1,0,0,0,0,0,1,1,0.0,1,1,1
+SYN01104,26,Female,Southern Province,Rural,Primary,Piece work,0,83134.0,4,1,1,1,0,0,1,1,0,1,0,0,1,0,0,1,0,0.0,0,1,1
+SYN01105,41,Female,Western Province,Rural,TVET,Farmer,1,111213.0,5,0,1,2,1,0,1,1,1,1,0,1,0,0,0,0,1,0.0,1,0,1
+SYN01106,27,Male,Southern Province,Rural,Secondary,Farmer,1,45829.0,2,1,0,1,0,1,1,1,1,1,1,0,0,0,0,0,0,0.0,1,0,0
+SYN01107,40,Female,Eastern Province,Urban,Primary,Farmer,1,281248.0,1,0,1,0,1,1,1,1,1,0,1,0,0,0,0,0,0,1.0,1,0,1
+SYN01108,38,Male,Western Province,Rural,Primary,Piece work,0,202796.0,1,1,1,1,0,1,0,1,0,1,0,1,0,0,0,1,0,0.0,1,0,1
+SYN01109,31,Male,Eastern Province,Urban,No formal education,Private/Government employee,0,405686.0,1,0,0,3,1,0,1,1,0,0,0,1,0,0,0,1,0,1.0,1,1,0
+SYN01110,47,Female,Western Province,Rural,Secondary,Other,0,188841.0,3,1,1,2,1,1,1,1,0,0,0,0,0,0,0,1,1,0.0,0,0,1
+SYN01111,30,Male,Northern Province,Rural,Primary,Farmer,1,1149303.0,1,1,1,1,1,0,0,1,0,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN01112,50,Female,Western Province,Urban,No formal education,Private/Government employee,0,166341.0,4,1,0,2,1,1,1,1,1,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01113,22,Male,Southern Province,Rural,Secondary,Other,0,184093.0,1,1,1,0,1,1,1,1,0,1,0,1,0,1,1,1,1,0.0,1,1,1
+SYN01114,22,Male,Southern Province,Rural,Primary,Self-employed,1,106705.0,1,1,0,3,1,1,1,1,0,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01115,47,Male,Northern Province,Rural,Primary,Farmer,1,102966.0,1,1,1,3,1,0,0,0,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN01116,53,Male,Western Province,Rural,Primary,Unemployed,0,16471.0,5,1,0,0,0,1,0,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01117,30,Female,Eastern Province,Rural,Secondary,Unemployed,0,163840.0,2,1,0,0,0,1,1,1,1,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01118,25,Male,Kigali City,Rural,Primary,Piece work,1,95937.0,1,0,1,1,1,0,1,1,1,0,0,0,0,0,1,1,1,0.0,1,1,1
+SYN01119,55,Male,Southern Province,Urban,Primary,Piece work,0,88915.0,1,1,1,3,0,1,0,1,1,1,0,1,0,0,0,1,1,1.0,0,1,1
+SYN01120,39,Male,Northern Province,Rural,Secondary,Piece work,0,70880.0,2,1,1,0,1,0,1,0,0,1,1,1,0,1,0,1,0,1.0,0,1,1
+SYN01121,53,Female,Western Province,Rural,No formal education,Piece work,1,120813.0,3,0,1,0,1,1,1,1,1,0,0,0,0,0,1,0,1,0.0,0,0,1
+SYN01122,42,Female,Northern Province,Rural,Secondary,Piece work,0,76890.0,3,1,0,1,1,0,1,1,0,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN01123,21,Male,Western Province,Rural,Primary,Self-employed,1,60437.0,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,0,0,1.0,1,0,1
+SYN01124,23,Male,Eastern Province,Rural,Primary,Self-employed,1,169719.0,1,1,1,0,1,1,1,1,1,0,0,1,0,0,0,1,1,0.0,0,0,1
+SYN01125,34,Female,Northern Province,Rural,Secondary,Farmer,1,102337.0,3,1,0,1,1,0,1,0,0,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN01126,26,Female,Western Province,Rural,Primary,Farmer,1,534258.0,2,1,1,1,1,0,0,1,1,0,0,0,0,0,0,1,0,0.0,1,0,1
+SYN01127,56,Male,Kigali City,Urban,Primary,Piece work,0,,2,1,1,1,0,1,1,1,0,1,0,0,0,1,0,1,0,0.0,0,0,1
+SYN01128,30,Male,Southern Province,Urban,Primary,Other,0,150848.0,3,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01129,60,Female,Southern Province,Rural,Primary,Other,1,84421.0,3,0,1,0,0,0,0,1,1,1,1,1,0,1,0,1,0,1.0,0,0,1
+SYN01130,45,Female,Kigali City,Rural,Primary,Private/Government employee,0,60204.0,3,0,0,2,1,1,1,1,0,0,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01131,47,Female,Eastern Province,Rural,No formal education,Farmer,1,54092.0,3,1,1,1,0,1,1,1,1,1,1,0,0,0,0,0,1,0.0,0,0,1
+SYN01132,35,Female,Northern Province,Rural,Primary,Piece work,0,88967.0,2,0,1,0,1,1,1,1,0,1,0,0,1,0,0,0,1,0.0,0,0,1
+SYN01133,55,Female,Southern Province,Rural,Primary,Self-employed,1,66657.0,2,1,1,2,0,1,1,0,0,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN01134,41,Female,Eastern Province,Rural,Primary,Piece work,0,235573.0,2,0,0,1,1,0,1,1,0,0,0,0,0,0,0,1,0,0.0,0,0,0
+SYN01135,37,Male,,Rural,Primary,Private/Government employee,0,143434.0,3,0,1,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01136,40,Female,Kigali City,Urban,Primary,Farmer,1,106714.0,3,1,0,0,0,0,0,0,0,1,0,1,0,0,1,0,1,1.0,1,1,1
+SYN01137,38,Male,Southern Province,Rural,Secondary,Piece work,1,150968.0,1,1,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN01138,26,Male,Eastern Province,Urban,No formal education,Farmer,1,378334.0,3,1,1,2,1,1,0,1,1,1,0,1,0,0,0,0,0,1.0,1,0,1
+SYN01139,40,Male,Western Province,Rural,Primary,Private/Government employee,0,98483.0,2,1,1,0,0,0,1,1,0,1,0,0,0,1,1,0,0,0.0,1,1,1
+SYN01140,53,Female,Southern Province,Urban,Primary,Piece work,0,38528.0,2,0,1,1,0,0,1,1,1,1,1,1,0,0,0,1,1,1.0,0,0,1
+SYN01141,16,Male,Northern Province,Rural,Primary,Piece work,0,294999.0,2,0,0,3,0,1,1,1,0,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN01142,33,Male,Northern Province,Urban,Primary,Other,0,173544.0,4,0,1,3,1,1,1,1,1,1,1,0,1,1,0,1,1,0.0,0,1,1
+SYN01143,32,Male,Kigali City,Rural,Primary,Other,1,62240.0,4,0,1,0,1,1,0,1,1,1,0,0,0,0,1,0,1,0.0,0,0,1
+SYN01144,22,Female,Eastern Province,Rural,Primary,Farmer,1,186907.0,1,0,1,3,0,0,0,1,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01145,58,Female,Southern Province,Urban,Primary,Private/Government employee,0,247189.0,5,1,0,1,0,1,1,1,0,1,0,0,0,0,1,0,0,0.0,0,0,1
+SYN01146,27,Female,Northern Province,Rural,Primary,Farmer,1,76727.0,1,1,0,1,1,0,1,1,1,1,0,1,0,0,0,0,1,1.0,0,0,1
+SYN01147,35,Female,Northern Province,Rural,Secondary,Self-employed,1,175950.0,2,1,1,3,1,0,0,1,0,1,0,0,0,0,0,0,1,1.0,1,1,1
+SYN01148,25,Female,Kigali City,Urban,Primary,Piece work,0,64688.0,2,1,1,0,1,1,1,1,0,1,0,0,0,0,0,1,1,0.0,0,0,1
+SYN01149,32,Female,Eastern Province,Rural,Primary,Piece work,0,158236.0,1,1,1,1,1,0,1,1,0,1,0,0,0,0,0,0,1,0.0,1,1,1
+SYN01150,51,Male,Western Province,Urban,Secondary,Other,0,179900.0,3,1,1,1,1,0,1,1,0,0,0,0,0,0,0,0,0,1.0,1,1,1
+SYN01151,18,Female,Eastern Province,Rural,University,Farmer,1,119086.0,2,1,0,3,0,0,1,1,1,1,0,0,0,0,0,1,0,0.0,1,1,1
+SYN01152,54,Female,Southern Province,Rural,Primary,Self-employed,1,63728.0,3,1,0,0,1,0,1,1,1,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN01153,27,Male,Southern Province,Urban,Primary,Self-employed,1,170570.0,1,0,0,1,1,0,0,0,0,1,0,1,0,0,0,0,0,0.0,1,1,1
+SYN01154,37,Female,Eastern Province,Urban,TVET,Self-employed,1,228899.0,2,1,1,1,1,0,1,1,0,1,1,1,0,0,0,1,1,1.0,1,1,1
+SYN01155,39,Female,Eastern Province,Rural,Primary,Piece work,0,38701.0,2,1,1,0,0,1,1,1,0,1,1,0,1,0,0,0,0,0.0,0,0,1
+SYN01156,37,Male,Southern Province,Urban,Primary,Unemployed,0,59622.0,4,0,0,1,0,1,1,1,0,1,0,0,0,0,1,1,0,1.0,0,0,1
+SYN01157,31,Male,Eastern Province,Urban,Secondary,Piece work,0,120191.0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0.0,0,1,0
+SYN01158,35,Male,Kigali City,Rural,Primary,Farmer,1,53718.0,3,1,1,0,0,0,1,1,0,1,0,0,0,0,1,0,0,1.0,0,0,1
+SYN01159,43,Male,Western Province,Urban,Primary,Piece work,0,201931.0,3,1,0,1,1,1,1,1,1,0,1,0,0,0,0,0,1,0.0,1,1,1
+SYN01160,16,Female,Eastern Province,Rural,Primary,Private/Government employee,0,105071.0,3,0,0,1,1,1,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01161,34,Male,Western Province,Urban,Primary,Farmer,1,183343.0,2,0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0.0,0,0,0
+SYN01162,16,Female,Western Province,Urban,Primary,Unemployed,0,33393.0,2,1,0,0,0,0,1,1,0,1,0,0,0,1,0,1,1,1.0,1,1,1
+SYN01163,19,Male,Northern Province,Rural,Secondary,Self-employed,1,183624.0,1,0,1,1,1,1,1,1,1,1,0,0,0,0,0,1,1,0.0,0,1,1
+SYN01164,16,Female,Western Province,Rural,Secondary,Self-employed,1,107373.0,2,0,1,0,0,1,1,1,0,1,0,0,0,0,0,1,0,1.0,1,1,1
+SYN01165,35,Male,Northern Province,Urban,No formal education,Piece work,0,32818.0,1,1,0,2,1,0,1,1,0,1,0,0,0,0,0,1,0,1.0,0,1,1
+SYN01166,41,Male,Southern Province,Rural,Secondary,Farmer,1,210873.0,3,0,0,0,1,0,0,1,1,0,0,1,0,0,1,0,1,0.0,0,1,1
+SYN01167,19,Female,Kigali City,Rural,Secondary,Piece work,0,44466.0,4,1,1,1,0,1,0,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01168,16,Female,Northern Province,Rural,TVET,Private/Government employee,0,70446.0,2,1,1,1,0,0,1,1,0,0,0,0,1,0,0,0,1,0.0,0,1,1
+SYN01169,39,Female,Southern Province,Urban,Primary,Piece work,0,37758.0,1,1,1,0,0,0,1,1,0,0,0,1,0,1,1,1,1,1.0,0,0,1
+SYN01170,56,Male,Western Province,Urban,Primary,Farmer,1,126632.0,2,0,1,2,1,0,1,0,0,0,0,0,0,0,0,0,1,0.0,0,1,1
+SYN01171,44,Female,Kigali City,Rural,Primary,Unemployed,0,48970.0,3,1,1,1,0,1,1,1,0,1,0,0,0,1,1,0,0,0.0,1,0,1
+SYN01172,30,Male,Kigali City,Urban,Secondary,Piece work,0,62004.0,1,1,1,1,0,0,1,1,1,1,1,0,0,1,0,1,0,0.0,1,0,1
+SYN01173,32,Male,Southern Province,Rural,Primary,Other,0,194274.0,1,1,1,1,1,0,1,1,1,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN01174,29,Male,Northern Province,Urban,TVET,Self-employed,1,71931.0,1,1,1,1,1,0,1,1,1,0,0,0,0,1,0,0,0,0.0,1,0,1
+SYN01175,51,Female,Eastern Province,Urban,Secondary,Piece work,0,52075.0,4,0,1,0,1,1,1,1,0,1,0,1,0,0,0,1,0,0.0,0,1,1
+SYN01176,16,Female,Northern Province,Rural,Primary,Piece work,0,283869.0,2,1,1,2,0,0,1,1,0,1,0,0,0,0,0,1,1,1.0,1,0,1
+SYN01177,34,Male,Northern Province,Rural,Secondary,Piece work,0,71148.0,2,1,1,0,0,0,1,1,0,1,1,0,0,0,0,0,1,1.0,0,0,1
+SYN01178,22,Female,Kigali City,Rural,Primary,Farmer,1,197037.0,1,0,0,1,0,0,1,1,0,1,1,0,0,1,0,0,0,0.0,0,0,1
+SYN01179,39,Female,Southern Province,Rural,Primary,Farmer,1,47262.0,2,0,0,2,1,1,1,0,0,1,0,1,1,0,0,1,1,0.0,1,1,1
+SYN01180,45,Male,Eastern Province,Rural,No formal education,Piece work,0,38431.0,3,0,1,2,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01181,17,Male,Western Province,Rural,Secondary,Other,0,125263.0,4,1,1,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01182,42,Male,Eastern Province,Rural,Primary,Farmer,1,859031.0,2,1,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,,0,1,1
+SYN01183,24,Male,Kigali City,Urban,Primary,Piece work,0,391601.0,4,0,0,2,1,0,1,1,1,1,0,0,1,1,0,0,1,1.0,0,0,1
+SYN01184,16,Female,Kigali City,Urban,No formal education,Unemployed,0,54999.0,1,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN01185,24,Female,Eastern Province,Rural,Secondary,Self-employed,1,75293.0,3,1,1,0,1,0,1,1,0,1,1,1,0,0,0,0,0,0.0,0,1,1
+SYN01186,41,Male,Southern Province,Rural,Secondary,Piece work,0,220873.0,1,0,0,0,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN01187,45,Female,Eastern Province,Rural,Primary,Other,0,131640.0,3,1,1,0,1,1,1,1,0,1,1,1,0,0,0,1,0,0.0,0,1,1
+SYN01188,47,Female,Eastern Province,Urban,No formal education,Farmer,1,130666.0,2,0,0,0,1,1,1,0,0,1,0,0,1,0,1,1,0,1.0,0,0,1
+SYN01189,25,Female,Eastern Province,Rural,Primary,Piece work,0,71008.0,3,1,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,1.0,1,1,1
+SYN01190,19,Female,Kigali City,Rural,Primary,Unemployed,0,27422.0,1,0,0,2,1,1,1,1,0,1,0,0,0,1,0,1,0,0.0,0,0,0
+SYN01191,42,Male,Southern Province,Rural,Secondary,Piece work,0,74372.0,2,0,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01192,54,Male,Kigali City,Rural,Primary,Unemployed,0,307192.0,4,0,0,0,1,1,1,1,0,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN01193,39,Female,Western Province,Urban,Primary,Other,0,77312.0,3,1,0,1,1,0,0,1,0,1,0,0,0,0,1,1,0,0.0,0,0,1
+SYN01194,31,Female,Northern Province,Rural,Secondary,Unemployed,0,34976.0,2,1,1,0,1,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01195,17,Female,Kigali City,Urban,Primary,Other,1,164935.0,1,0,0,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0.0,1,0,0
+SYN01196,32,Female,Southern Province,Rural,Secondary,Farmer,1,126012.0,4,1,1,4,1,0,1,1,0,1,0,1,0,0,0,0,1,1.0,1,0,1
+SYN01197,40,Male,Northern Province,Urban,University,Self-employed,1,53059.0,3,0,1,1,1,0,1,0,0,1,0,1,0,0,0,1,0,0.0,1,1,1
+SYN01198,28,Male,Northern Province,Rural,Secondary,Other,0,238857.0,1,0,0,1,1,0,0,1,1,0,1,1,0,0,0,0,0,0.0,0,0,1
+SYN01199,24,Male,Western Province,Rural,Primary,Farmer,1,84065.0,2,1,1,1,1,1,1,1,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN01200,23,Female,Eastern Province,Urban,Primary,Self-employed,1,48919.0,4,0,0,1,0,0,1,1,1,1,0,1,0,0,0,0,0,0.0,0,1,1
+SYN01201,43,Male,Kigali City,Rural,Primary,Farmer,1,110234.0,1,0,0,1,0,0,1,1,1,1,0,0,0,1,0,1,1,1.0,1,0,0
+SYN01202,30,Female,Southern Province,Rural,Secondary,Farmer,1,132926.0,2,1,0,1,0,0,1,1,1,1,1,1,0,0,0,1,1,1.0,0,1,1
+SYN01203,33,Female,Northern Province,Urban,Primary,Piece work,0,117740.0,3,1,1,0,0,1,1,1,0,0,0,0,0,0,1,1,0,1.0,0,0,1
+SYN01204,62,Female,Southern Province,Rural,Primary,Self-employed,1,70499.0,1,0,0,1,1,0,1,1,1,1,1,0,0,1,0,0,0,0.0,1,1,0
+SYN01205,36,Male,Western Province,Rural,Primary,Piece work,0,132914.0,1,1,1,1,0,1,1,0,0,1,0,1,0,0,0,1,1,0.0,1,0,1
+SYN01206,16,Male,Eastern Province,Urban,Primary,Piece work,0,41105.0,2,1,0,0,1,0,0,1,0,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01207,33,Female,Eastern Province,Rural,Secondary,Farmer,1,81763.0,2,1,1,3,0,1,1,0,0,1,0,0,0,0,1,1,1,0.0,1,0,1
+SYN01208,27,Female,Kigali City,Urban,Secondary,Farmer,1,116841.0,2,1,1,3,1,0,1,1,1,0,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01209,40,Female,Western Province,Rural,Primary,Farmer,1,71521.0,2,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN01210,50,Male,Eastern Province,Rural,Primary,Self-employed,1,198544.0,1,1,0,0,0,1,1,1,1,1,1,1,0,0,0,1,0,0.0,0,0,1
+SYN01211,34,Male,Eastern Province,Urban,No formal education,Piece work,1,40266.0,3,0,1,3,1,0,1,0,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN01212,38,Female,Eastern Province,Rural,Secondary,Farmer,1,47951.0,3,0,1,1,1,0,0,1,1,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN01213,26,Female,Kigali City,Rural,Primary,Piece work,0,165345.0,3,0,0,2,0,1,1,1,0,1,0,1,0,0,0,0,1,0.0,1,1,1
+SYN01214,23,Male,Eastern Province,Urban,Primary,Piece work,0,51409.0,3,0,1,2,1,1,0,1,0,1,0,0,0,1,1,1,1,1.0,0,1,1
+SYN01215,52,Male,,Urban,No formal education,Piece work,0,147065.0,2,1,0,1,1,0,1,0,0,1,0,0,0,0,0,1,1,1.0,1,0,1
+SYN01216,16,Male,Southern Province,Rural,No formal education,Other,0,39520.0,2,0,0,1,0,0,0,1,0,1,0,0,0,0,0,0,1,0.0,0,0,0
+SYN01217,22,Female,Western Province,Urban,Secondary,Piece work,0,144016.0,2,1,0,1,1,1,1,1,0,1,1,0,0,0,0,0,1,1.0,0,1,1
+SYN01218,28,Male,Eastern Province,Urban,Primary,Farmer,1,313575.0,3,1,0,2,1,0,1,0,0,0,0,0,0,0,1,1,0,0.0,0,0,1
+SYN01219,44,Female,Kigali City,Urban,Primary,Private/Government employee,0,63051.0,2,0,1,2,0,0,1,1,0,1,0,0,0,1,0,1,1,0.0,0,0,1
+SYN01220,27,Female,Eastern Province,Rural,Secondary,Farmer,1,122231.0,3,1,0,2,1,0,1,1,0,1,0,0,0,1,0,1,0,1.0,0,1,1
+SYN01221,22,Female,Kigali City,Rural,TVET,Piece work,0,102573.0,4,0,0,1,1,0,1,1,0,1,0,0,0,0,1,1,0,0.0,0,0,1
+SYN01222,16,Female,Kigali City,Rural,No formal education,Piece work,0,63395.0,2,0,0,1,1,1,1,1,0,1,1,0,0,0,1,1,0,1.0,1,1,1
+SYN01223,29,Female,Eastern Province,Urban,Primary,Piece work,0,610378.0,2,0,0,1,1,0,1,1,0,1,1,1,0,0,0,0,1,0.0,0,0,0
+SYN01224,46,Female,Southern Province,Rural,Primary,Private/Government employee,0,294292.0,3,0,0,0,1,0,1,1,0,0,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01225,16,Female,Eastern Province,Rural,Primary,Piece work,0,216685.0,3,1,0,0,1,1,1,1,0,1,1,0,0,0,1,0,1,0.0,0,1,1
+SYN01226,44,Female,Kigali City,Rural,Primary,Other,0,9000000.0,4,1,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01227,36,Female,Southern Province,Urban,Primary,Farmer,1,409372.0,1,0,1,1,0,1,1,1,1,0,1,0,0,0,1,0,0,1.0,1,0,1
+SYN01228,25,Female,Northern Province,Rural,Primary,Piece work,0,164736.0,2,1,1,0,1,1,1,0,0,0,0,0,0,1,0,0,1,1.0,1,0,1
+SYN01229,30,Female,Eastern Province,Urban,Primary,Piece work,0,234751.0,2,0,0,4,1,0,1,1,1,0,0,1,0,0,0,0,1,1.0,0,0,1
+SYN01230,20,Female,Eastern Province,Rural,,Other,0,33690.0,1,0,0,0,0,0,1,1,0,1,0,0,1,0,0,0,0,1.0,1,0,1
+SYN01231,50,Male,Northern Province,Rural,Primary,Piece work,0,69541.0,2,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN01232,39,Female,Northern Province,Rural,Secondary,Other,0,53637.0,2,0,1,1,0,0,1,1,0,1,0,0,0,0,1,0,0,0.0,1,0,0
+SYN01233,50,Female,Eastern Province,Rural,Secondary,Self-employed,1,105285.0,1,1,0,2,1,1,1,1,1,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN01234,25,Female,Northern Province,Urban,TVET,Unemployed,0,153334.0,1,1,0,1,1,1,0,1,0,1,0,1,0,1,0,1,0,1.0,1,0,1
+SYN01235,35,Female,Southern Province,Rural,Primary,Farmer,1,93824.0,1,1,1,0,0,0,1,1,1,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01236,35,Male,Kigali City,Rural,No formal education,Farmer,1,260925.0,3,1,1,1,0,1,1,1,0,1,1,0,0,0,0,0,1,0.0,0,1,1
+SYN01237,25,Female,Western Province,Urban,Secondary,Farmer,1,134545.0,2,0,1,2,0,0,1,1,0,1,0,0,1,0,0,1,0,0.0,0,1,1
+SYN01238,26,Female,Northern Province,Rural,TVET,Unemployed,0,22496.0,4,1,0,1,0,1,1,1,0,1,0,1,0,0,1,0,1,0.0,0,0,1
+SYN01239,24,Female,Kigali City,Urban,Primary,Farmer,1,44396.0,2,1,1,1,1,1,0,1,1,1,0,1,0,0,1,1,0,1.0,0,0,1
+SYN01240,34,Male,Kigali City,Urban,Secondary,Self-employed,1,184184.0,3,0,0,1,1,0,1,1,1,1,0,1,0,0,0,1,0,1.0,1,1,1
+SYN01241,42,Male,Western Province,Rural,Secondary,Unemployed,0,118774.0,3,0,0,5,0,1,1,1,0,1,0,0,0,0,0,0,0,1.0,0,1,1
+SYN01242,29,Female,Northern Province,Rural,Secondary,Private/Government employee,0,486631.0,2,1,1,0,0,0,1,1,0,1,0,1,0,1,0,0,0,0.0,0,1,1
+SYN01243,20,Male,Eastern Province, urban ,Primary,Farmer,1,66840.0,2,0,0,1,0,0,1,1,1,1,0,1,0,1,0,1,1,1.0,1,0,1
+SYN01244,16,Male,Kigali City,Urban,Primary,Farmer,1,171423.0,4,1,1,1,1,0,1,1,1,1,0,0,1,1,0,0,0,0.0,1,0,1
+SYN01245,46,Male,Eastern Province,Rural,Secondary,Other,0,107417.0,5,0,1,0,1,1,0,1,0,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN01246,38,Male,Eastern Province,Rural,Secondary,Self-employed,1,78998.0,5,1,1,0,1,0,0,1,1,1,0,0,0,0,1,0,0,0.0,0,1,1
+SYN01247,30,Female,Eastern Province,Rural,No formal education,Self-employed,1,34692.0,1,1,1,2,1,0,1,1,0,1,0,0,0,0,1,0,1,0.0,1,1,1
+SYN01248,21,Female,Kigali City,Rural,Secondary,Private/Government employee,0,180942.0,4,0,0,2,0,0,0,1,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01249,28,Female,Eastern Province,Urban,Primary,Other,0,93393.0,3,0,1,0,1,1,1,0,0,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01250,35,Female,Northern Province,Rural,TVET,Unemployed,0,109154.0,2,0,1,1,0,1,1,1,0,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN01251,43,Female,Northern Province,Rural,University,Farmer,1,304891.0,1,0,0,0,1,1,1,1,1,0,0,0,0,1,0,0,1,1.0,0,0,0
+SYN01252,16,Female,Western Province,Rural,Primary,Farmer,1,88671.0,1,1,0,0,1,1,1,1,1,1,0,0,0,1,0,1,1,0.0,1,0,1
+SYN01253,39,Female,Northern Province,Rural,Primary,Private/Government employee,0,92194.0,4,0,1,0,1,0,0,1,0,1,0,1,1,0,0,1,1,1.0,1,0,1
+SYN01254,44,Female,Western Province,Rural,,Other,0,123275.0,2,0,1,1,1,1,0,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01255,26,Female,Western Province,Rural,TVET,Private/Government employee,0,164009.0,1,0,0,0,1,1,1,1,0,0,0,0,0,0,1,1,0,1.0,0,0,1
+SYN01256,24,Male,Southern Province,Urban,Secondary,Piece work,0,637770.0,2,0,1,1,1,1,1,1,0,1,0,1,0,1,0,0,1,0.0,0,0,1
+SYN01257,23,Female,Northern Province,Rural,Secondary,Farmer,1,57879.0,1,0,0,0,0,1,0,1,1,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN01258,26,Male,Southern Province,Rural,Primary,Farmer,1,29187.0,1,0,0,2,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01259,17,Female,Southern Province,Rural,Primary,Piece work,0,65258.0,1,0,0,0,1,0,0,1,0,1,0,1,0,0,0,0,1,0.0,0,1,1
+SYN01260,55,Male,Eastern Province,Urban,Primary,Farmer,1,273992.0,1,1,1,3,1,0,0,1,1,0,0,1,0,0,0,1,0,0.0,0,0,1
+SYN01261,35,Male,Eastern Province,Urban,Primary,Unemployed,0,61495.0,4,1,1,0,1,1,1,1,0,1,0,1,0,0,0,1,1,0.0,1,0,1
+SYN01262,32,Male,Southern Province,Rural,Primary,Unemployed,0,91150.0,3,0,1,2,0,0,1,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN01263,39,Female,Eastern Province,Rural,Primary,Other,0,79510.0,1,1,0,2,0,1,1,0,0,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN01264,35,Female,Northern Province,Urban,Primary,Farmer,1,54558.0,3,1,0,0,1,1,0,1,0,1,1,0,0,0,0,1,1,0.0,0,0,1
+SYN01265,35,Female,Western Province,Rural,Primary,Farmer,1,,2,1,1,1,0,0,0,1,1,1,0,1,0,0,0,0,0,0.0,1,0,1
+SYN01266,41,Male,Western Province,Rural,Secondary,Self-employed,1,127869.0,3,1,1,1,0,0,1,1,1,1,1,0,0,0,0,0,1,1.0,0,1,1
+SYN01267,36,Male,Kigali City,Urban,Primary,Other,0,48122.0,1,0,1,0,1,0,1,1,0,0,0,0,0,0,1,0,1,1.0,0,0,1
+SYN01268,42,Male,Northern Province,Rural,Primary,Other,0,97261.0,2,1,1,1,0,0,1,1,0,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN01269,33,Male,Southern Province,Rural,No formal education,Piece work,0,89981.0,2,1,1,1,1,1,1,1,0,0,0,1,0,0,0,0,0,1.0,1,0,1
+SYN01270,44,Male,Southern Province,Rural,Secondary,Piece work,0,65886.0,4,1,1,1,0,0,1,1,0,1,0,1,0,1,0,0,0,1.0,1,0,1
+SYN01271,21,Female,Southern Province,Rural,Primary,Self-employed,1,40564.0,3,0,0,1,1,0,1,1,0,1,0,0,0,1,0,0,1,0.0,0,0,1
+SYN01272,34,Male,Northern Province,Urban,Primary,Farmer,1,213138.0,3,1,0,2,1,0,1,1,1,1,1,0,0,0,1,1,0,1.0,0,1,1
+SYN01273,16,Male,Eastern Province,Rural,Primary,Piece work,1,178798.0,2,0,1,0,1,0,1,1,1,1,0,0,0,0,0,0,1,1.0,1,0,1
+SYN01274,46,Male,Eastern Province,Rural,No formal education,Private/Government employee,1,97686.0,3,1,0,1,0,0,1,1,1,1,0,1,0,0,0,0,1,0.0,0,0,1
+SYN01275,52,Male,Eastern Province,Rural,Primary,Self-employed,1,62793.0,1,1,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01276,59,Male,Kigali City,Urban,No formal education,Farmer,1,145927.0,1,0,0,2,1,0,0,0,0,1,0,1,0,1,0,1,0,1.0,0,0,1
+SYN01277,22,Male,Kigali City,Rural,Primary,Farmer,1,,2,0,1,1,1,0,0,1,1,1,0,0,0,0,1,0,0,0.0,1,1,1
+SYN01278,20,Female,Southern Province,Rural,No formal education,Unemployed,1,48548.0,3,1,1,1,1,0,1,1,1,0,0,1,1,0,1,1,1,0.0,0,0,1
+SYN01279,50,Female,Eastern Province,Urban,No formal education,Self-employed,1,495337.0,4,1,0,0,0,0,1,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN01280,39,Female,Kigali City,Urban,,Other,0,560761.0,1,0,1,2,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,0,1,0
+SYN01281,41,Male,Eastern Province,Rural,Secondary,Self-employed,1,318361.0,1,1,1,1,1,0,0,0,1,0,0,1,0,0,0,0,1,0.0,1,0,1
+SYN01282,57,Male,Western Province,Urban,Secondary,Self-employed,1,95152.0,4,0,0,1,0,1,1,1,1,1,0,1,0,1,0,1,0,0.0,0,0,1
+SYN01283,39,Male,Northern Province,Rural,Secondary,Other,0,130685.0,3,1,1,3,0,0,1,1,0,1,0,1,0,0,0,0,0,1.0,0,1,1
+SYN01284,44,Female,Western Province,Rural,Primary,Other,0,239378.0,3,0,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01285,23,Male,Eastern Province,Urban,Primary,Self-employed,1,84996.0,2,0,0,0,0,1,0,1,1,0,0,0,1,0,0,1,1,0.0,1,0,1
+SYN01286,38,Male,Southern Province,Urban,Primary,Piece work,0,180245.0,2,0,0,1,1,0,1,1,0,0,1,0,0,1,1,0,0,1.0,0,0,1
+SYN01287,31,Female,Northern Province,Urban,Primary,Unemployed,0,22667.0,2,0,0,2,0,0,0,1,0,1,0,0,0,1,0,0,0,1.0,0,1,1
+SYN01288,53,Female,Eastern Province,Rural,No formal education,Other,0,150856.0,3,0,0,1,0,1,1,0,0,1,0,1,0,0,0,1,0,0.0,0,0,1
+SYN01289,16,Female,Eastern Province,Urban,Secondary,Unemployed,0,,2,0,1,0,1,0,1,1,0,0,0,1,0,1,1,0,0,0.0,1,1,1
+SYN01290,36,Male,Eastern Province,Rural,University,Other,0,77979.0,3,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,1,0.0,1,1,1
+SYN01291,17,Female,Kigali City,Rural,Secondary,Unemployed,0,75359.0,1,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0,0.0,0,0,0
+SYN01292,16,Female,Northern Province,Rural,No formal education,Piece work,0,115303.0,2,0,0,1,0,0,0,1,0,1,1,0,0,1,0,0,0,0.0,1,0,0
+SYN01293,63,Female,Western Province,Rural,Primary,Private/Government employee,0,62383.0,3,0,1,2,0,1,0,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN01294,18,Male,Kigali City,Rural,Primary,Other,0,119000.0,3,1,0,0,1,0,1,1,0,0,1,0,0,0,1,0,1,0.0,1,0,1
+SYN01295,33,Male,Kigali City,Urban,,Private/Government employee,0,89330.0,4,1,0,1,1,0,1,0,1,0,0,0,0,0,1,0,0,0.0,0,1,1
+SYN01296,16,Female,Kigali City,Rural,Primary,Farmer,1,247827.0,2,1,1,1,0,1,1,1,1,1,1,1,0,0,0,0,0,0.0,0,0,1
+SYN01297,32,Female,Eastern Province,Urban,Primary,Self-employed,1,126800.0,3,1,0,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01298,40,Male,Northern Province,Urban,Primary,Farmer,1,381692.0,1,0,0,2,1,0,1,1,1,1,0,1,0,0,0,0,1,0.0,1,0,0
+SYN01299,42,Male,Southern Province,Rural,No formal education,Self-employed,1,188627.0,2,1,1,0,1,0,0,1,1,1,1,1,0,0,0,1,1,0.0,1,0,1
+SYN01300,16,Female,Kigali City,Rural,Primary,Piece work,0,240080.0,4,1,0,0,0,1,1,1,1,1,0,1,0,1,1,0,0,1.0,1,1,1
+SYN01301,39,Female,Kigali City,Urban,Primary,Piece work,0,94484.0,1,1,1,0,0,1,0,1,0,1,0,0,0,0,0,1,1,1.0,1,1,1
+SYN01302,45,Male,Western Province,Urban,Secondary,Farmer,1,149736.0,3,0,1,0,1,1,1,0,0,1,1,0,0,0,1,0,0,0.0,0,0,1
+SYN01303,47,Male,Western Province,Rural,No formal education,Unemployed,0,57649.0,4,1,1,0,0,0,1,1,0,1,0,1,0,0,0,0,0,1.0,1,0,1
+SYN01304,30,Female,Southern Province,Rural,Primary,Self-employed,1,256279.0,1,1,1,2,1,0,0,0,0,1,0,0,0,0,1,0,1,1.0,0,0,1
+SYN01305,58,Male,Eastern Province,Rural,Secondary,Piece work,0,58367.0,1,0,0,2,1,1,0,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN01306,39,Female,Northern Province,Rural,TVET,Farmer,1,268544.0,3,1,1,1,0,1,0,1,0,1,1,0,0,1,0,0,0,,1,1,1
+SYN01307,35,Female,Kigali City,Rural,Primary,Farmer,1,139676.0,4,0,0,0,1,1,1,1,1,1,0,0,0,1,0,1,1,1.0,0,0,1
+SYN01308,42,Female,Southern Province,Rural,Primary,Other,0,70708.0,2,0,0,3,1,1,1,1,0,1,0,0,0,0,0,0,1,1.0,0,1,1
+SYN01309,35,Female,Kigali City,Rural,Primary,Self-employed,1,284854.0,4,1,1,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01310,35,Male,Northern Province,Rural,Primary,Unemployed,0,139204.0,3,0,1,1,1,1,0,1,1,0,0,0,0,1,0,0,0,0.0,0,1,1
+SYN01311,43,Female,Kigali City,Urban,Primary,Farmer,1,100036.0,2,0,0,0,0,0,0,1,1,1,0,0,1,1,0,1,0,1.0,0,1,0
+SYN01312,38,Male,Southern Province,Rural,Primary,Piece work,0,140182.0,1,1,1,1,1,0,1,1,0,1,0,1,0,0,0,1,0,0.0,1,0,1
+SYN01313,38,Female,Eastern Province,Rural,Primary,Self-employed,1,48796.0,5,1,0,1,1,0,1,1,1,1,0,1,0,0,0,0,0,1.0,1,0,1
+SYN01314,16,Female,Southern Province,Rural,Primary,Unemployed,0,185113.0,1,1,1,0,1,0,1,0,0,1,0,0,1,1,0,0,0,0.0,1,0,1
+SYN01315,18,Male,Kigali City,Rural,No formal education,Piece work,0,89189.0,2,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0.0,0,0,1
+SYN01316,33,Female,Southern Province,Urban,Primary,Farmer,1,,1,1,0,2,0,0,1,1,0,0,0,1,0,0,0,0,1,0.0,0,0,1
+SYN01317,30,Male,Western Province,Rural,Primary,Unemployed,0,146413.0,2,0,1,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0.0,1,1,1
+SYN01318,27,Male,Southern Province,Rural,Secondary,Other,0,186521.0,2,1,1,1,0,0,1,1,0,1,0,1,1,0,0,1,0,1.0,1,0,1
+SYN01319,34,Male,Kigali City,Urban,Primary,Piece work,0,68216.0,3,0,1,2,1,0,0,1,0,1,0,1,0,0,0,1,0,0.0,1,1,1
+SYN01320,43,Female,Southern Province,Rural,TVET,Other,0,62534.0,1,1,1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01321,36,Female,Western Province,Rural,Primary,Piece work,0,127471.0,1,0,0,0,1,0,1,1,0,1,0,0,0,1,0,0,1,1.0,1,1,1
+SYN01322,37,Female,Southern Province,Urban,Secondary,Unemployed,0,96427.0,1,1,0,0,1,0,1,1,0,1,0,0,0,0,1,1,1,0.0,0,1,1
+SYN01323,36,Male,Kigali City,Rural,Primary,Unemployed,0,152367.0,1,1,1,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0.0,0,0,1
+SYN01324,16,Female,Kigali City,Rural,Primary,Farmer,1,185271.0,2,0,1,0,0,0,0,1,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01325,43,Female,Southern Province,Rural,University,Self-employed,1,83860.0,2,1,0,1,1,1,1,1,0,1,0,0,0,0,1,1,1,1.0,0,1,1
+SYN01326,37,Male,Eastern Province,Urban,Secondary,Farmer,1,149768.0,2,1,1,0,0,1,1,1,1,1,0,1,0,1,0,1,1,0.0,1,1,1
+SYN01327,16,Male,Kigali City,Urban,Primary,Farmer,1,172003.0,3,0,1,3,0,0,1,1,1,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01328,29,Female,Northern Province,Rural,Primary,Farmer,1,49225.0,2,1,0,1,1,1,1,1,0,1,1,1,0,1,1,0,1,1.0,0,1,1
+SYN01329,30,Male,Southern Province,Rural,Primary,Farmer,1,256180.0,1,0,1,1,1,1,1,1,1,1,1,0,0,1,0,1,0,0.0,0,0,1
+SYN01330,25,Male,Eastern Province,Rural,Primary,Piece work,0,52010.0,2,1,1,2,1,1,0,1,0,1,0,0,0,1,0,0,0,0.0,0,1,1
+SYN01331,40,Female,Southern Province,Rural,Secondary,Self-employed,1,286197.0,4,1,0,1,0,0,1,1,0,0,0,0,0,0,0,1,0,1.0,1,1,1
+SYN01332,19,Female,Eastern Province,Urban,Secondary,Private/Government employee,0,231406.0,1,1,1,0,0,1,1,1,0,1,0,1,0,0,0,0,1,1.0,0,0,1
+SYN01333,41,Female,Eastern Province,Rural,No formal education,Farmer,1,81565.0,2,1,1,3,1,1,1,1,0,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN01334,25,Male,Southern Province,Rural,Primary,Piece work,0,130468.0,2,1,0,0,0,0,1,1,0,1,0,0,0,1,0,0,1,0.0,0,1,1
+SYN01335,40,Male,Southern Province,Urban,Secondary,Unemployed,0,312130.0,5,0,0,0,1,1,1,1,0,1,0,0,1,0,1,0,1,0.0,0,0,1
+SYN01336,39,Male,Eastern Province,Rural,Primary,Piece work,1,141299.0,4,1,1,0,0,1,1,1,0,1,1,1,0,0,0,0,0,1.0,0,0,1
+SYN01337,16,Male,Western Province,Rural,Primary,Farmer,1,65164.0,1,0,1,2,0,1,1,0,1,1,1,1,0,0,0,0,0,0.0,0,0,1
+SYN01338,29,Female,Eastern Province,Rural,Primary,Piece work,0,,2,0,1,2,0,1,0,1,0,1,1,0,0,0,1,0,1,0.0,0,0,1
+SYN01339,33,Male,Western Province,Rural,University,Piece work,0,73955.0,5,0,0,2,0,0,0,1,0,1,0,0,0,0,1,0,0,1.0,1,1,1
+SYN01340,38,Male,Southern Province,Urban,Primary,Private/Government employee,0,128409.0,3,0,0,0,1,1,1,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN01341,45,Female,Western Province,Rural,Primary,Private/Government employee,0,37876.0,3,0,0,4,1,0,0,0,0,0,1,1,0,0,0,0,1,0.0,1,1,1
+SYN01342,37,Female,Western Province,Urban,Primary,Farmer,1,31125.0,1,0,0,0,1,0,1,0,0,1,0,1,0,0,0,1,0,0.0,1,0,1
+SYN01343,21,Female,Western Province,Urban,Secondary,Self-employed,1,168599.0,2,0,0,0,0,0,0,1,1,0,1,0,0,0,0,0,1,1.0,0,1,1
+SYN01344,27,Male,Eastern Province,Rural,No formal education,Farmer,1,265531.0,2,1,1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01345,37,Female,Kigali City,Rural,Primary,Piece work,0,44006.0,5,1,1,1,1,1,1,1,0,1,0,0,0,1,0,1,0,1.0,1,0,1
+SYN01346,21,Female,Eastern Province,Rural,Primary,Unemployed,0,72265.0,5,1,1,0,1,1,0,1,0,0,0,1,0,0,0,1,1,1.0,0,0,1
+SYN01347,48,Female,Northern Province,Rural,No formal education,Unemployed,0,31269.0,1,0,0,1,1,1,0,1,0,0,0,0,0,0,1,0,0,1.0,0,0,1
+SYN01348,37,Female,Southern Province,Rural,University,Unemployed,0,37988.0,1,0,0,1,1,0,0,0,0,1,0,0,0,1,0,1,0,1.0,0,1,1
+SYN01349,28,Male,Northern Province,Rural,Primary,Other,1,50326.0,1,1,1,0,1,0,1,0,1,1,0,0,1,0,1,1,1,1.0,0,1,1
+SYN01350,45,Female,Kigali City,Urban,University,Farmer,1,248365.0,1,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,1.0,1,0,1
+SYN01351,25,Female,Western Province,Rural,Secondary,Farmer,1,87346.0,1,1,0,1,1,0,0,1,1,1,0,1,0,0,1,0,0,0.0,0,0,0
+SYN01352,27,Male,Southern Province,Urban,Primary,Piece work,0,120181.0,1,1,1,1,1,0,0,1,0,0,0,0,0,1,1,1,1,0.0,0,1,1
+SYN01353,16,Female,Southern Province,Rural,University,Private/Government employee,0,133913.0,1,1,1,2,0,0,0,1,0,1,1,0,0,1,0,0,1,1.0,1,0,1
+SYN01354,23,Female,Western Province,Rural,Secondary,Farmer,1,234021.0,2,0,0,1,1,0,1,1,1,1,1,0,0,1,1,0,0,1.0,1,1,1
+SYN01355,43,Female,Southern Province,Urban,Primary,Farmer,1,65621.0,3,1,1,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01356,47,Male,,Urban,Primary,Self-employed,1,32795.0,2,0,1,2,0,0,1,0,1,1,1,0,0,0,0,0,0,0.0,1,0,1
+SYN01357,31,Female,Eastern Province,Rural,Primary,Other,0,37617.0,2,0,1,1,0,1,1,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN01358,60,Male,Kigali City,Rural,Primary,Piece work,0,349419.0,4,1,0,0,0,1,1,1,0,1,0,0,0,1,0,1,0,1.0,1,0,1
+SYN01359,21,Male,Kigali City,Rural,Primary,Farmer,1,161553.0,3,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01360,35,Female,Western Province,Urban,Secondary,Farmer,1,227693.0,3,1,0,0,1,1,0,1,0,1,0,1,0,0,0,1,1,1.0,1,0,1
+SYN01361,16,Male,Western Province,Rural,Primary,Other,0,689095.0,2,0,0,0,1,0,1,1,0,0,0,1,0,0,0,1,1,1.0,1,0,0
+SYN01362,28,Female,Northern Province,Rural,University,Piece work,0,178921.0,1,0,1,1,1,1,1,1,0,1,0,1,0,0,1,1,0,0.0,1,0,1
+SYN01363,42,Female,Eastern Province,Rural,Primary,Unemployed,0,79871.0,2,0,1,2,0,0,0,1,0,1,0,0,0,0,0,0,1,1.0,0,0,1
+SYN01364,16,Female,Kigali City,Urban,Primary,Unemployed,0,118824.0,4,1,0,0,1,0,0,1,0,1,0,1,0,0,0,0,0,1.0,1,0,1
+SYN01365,42,Female,Kigali City,Rural,Secondary,Self-employed,1,384709.0,5,0,1,0,1,0,1,1,0,1,1,1,0,0,1,1,0,0.0,0,1,1
+SYN01366,27,Male,Southern Province,Rural,Secondary,Other,0,1202967.0,2,0,0,2,0,1,1,1,0,0,1,0,0,1,0,1,0,0.0,0,1,1
+SYN01367,24,Female,Northern Province,Rural,Primary,Piece work,0,66033.0,1,0,1,0,1,0,1,1,0,1,1,0,0,0,0,0,1,0.0,1,0,1
+SYN01368,42,Male,Western Province,Rural,TVET,Self-employed,1,56119.0,2,0,1,0,1,1,1,1,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01369,59,Female,Western Province,Rural,Primary,Piece work,0,39071.0,2,1,0,1,1,0,1,0,0,1,0,0,0,1,1,0,1,0.0,1,0,1
+SYN01370,29,Female,Western Province,Rural,Primary,Piece work,0,31584.0,1,0,0,3,1,1,1,0,0,1,0,0,0,1,1,1,0,1.0,0,1,0
+SYN01371,57,Male,,Urban,Primary,Piece work,0,141172.0,4,0,0,2,1,1,1,1,0,0,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01372,46,Female,Kigali City,Rural,Secondary,Piece work,0,51928.0,2,0,0,0,1,1,1,1,0,1,0,0,0,0,0,1,1,1.0,0,0,1
+SYN01373,50,Female,Western Province,Rural,Primary,Other,1,42366.0,2,0,1,1,1,0,1,1,1,1,1,0,0,0,1,1,1,0.0,1,0,1
+SYN01374,37,Female,Western Province,Rural,Primary,Farmer,1,194139.0,2,1,1,0,1,0,1,1,1,1,0,0,0,1,0,0,0,1.0,1,1,1
+SYN01375,18,Male,Northern Province,Urban,Primary,Unemployed,0,206453.0,2,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01376,30,Male,Northern Province,Rural,Primary,Private/Government employee,0,257208.0,2,0,0,3,1,0,1,1,0,1,0,1,0,1,0,0,0,1.0,0,1,1
+SYN01377,38,Male,Kigali City,Urban,Primary,Other,0,95832.0,2,1,1,0,1,0,0,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN01378,45,Male,Northern Province,Urban,Secondary,Other,0,88914.0,4,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0,1,,1,1,1
+SYN01379,64,Male,Kigali City,Urban,No formal education,Self-employed,1,121579.0,1,0,0,2,1,1,0,1,1,1,0,1,0,0,1,1,0,1.0,0,0,1
+SYN01380,36,Female,Southern Province,Urban,Primary,Piece work,0,73202.0,2,1,1,3,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01381,32,Female,Kigali City,Rural,Secondary,Farmer,1,264663.0,2,1,1,1,0,1,1,1,0,1,1,1,0,0,1,1,0,1.0,1,0,1
+SYN01382,39,Female,Kigali City,Rural,Primary,Private/Government employee,0,199828.0,2,0,0,0,1,1,0,1,0,1,0,0,1,0,0,1,0,0.0,1,1,1
+SYN01383,53,Male,Western Province,Rural,Secondary,Self-employed,1,407509.0,4,0,1,0,0,1,0,1,0,1,1,1,0,0,1,0,0,0.0,0,0,0
+SYN01384,34,Male,Kigali City,Urban,Secondary,Other,0,196505.0,4,0,0,0,1,1,1,1,0,1,1,0,0,0,0,1,1,1.0,1,1,1
+SYN01385,36,Female,Kigali City,Rural,Primary,Unemployed,0,165342.0,3,1,1,1,0,0,1,1,0,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN01386,21,Male,Northern Province,Urban,Secondary,Farmer,1,246115.0,2,1,0,1,1,0,1,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN01387,31,Female,Western Province,Rural,,Piece work,0,36483.0,3,1,0,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01388,24,Female,Southern Province,Urban,No formal education,Private/Government employee,0,90948.0,3,1,1,1,1,0,1,1,1,0,0,0,0,1,1,1,1,1.0,0,0,1
+SYN01389,18,Male,Southern Province,Rural,Secondary,Self-employed,1,141256.0,4,1,1,0,1,0,1,1,0,1,0,1,0,0,0,1,1,1.0,0,0,1
+SYN01390,38,Male,Northern Province,Urban,Primary,Self-employed,1,84498.0,1,1,0,0,1,1,0,1,0,1,0,0,0,0,1,1,1,0.0,0,0,1
+SYN01391,42,Female,Northern Province,Urban,Secondary,Piece work,0,83243.0,1,1,0,3,1,1,0,1,0,1,0,1,0,1,1,1,0,0.0,0,0,1
+SYN01392,56,Female,Eastern Province,Urban,Primary,Other,0,117508.0,2,0,0,2,0,1,0,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN01393,44,Male,Southern Province,Rural,Primary,Piece work,0,125701.0,5,0,0,1,1,0,1,0,0,1,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01394,28,Female,Kigali City,Rural,No formal education,Self-employed,1,193675.0,4,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN01395,22,Male,Northern Province,Rural,Primary,Self-employed,1,60151.0,4,0,0,1,1,0,1,1,1,1,0,0,0,0,1,0,0,0.0,1,0,1
+SYN01396,37,Female,Northern Province,Rural,University,Other,0,37981.0,1,0,0,1,0,0,1,1,0,1,1,0,0,1,0,0,1,1.0,1,0,0
+SYN01397,30,Male,Western Province, urban ,Primary,Piece work,0,642582.0,3,0,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,1.0,1,0,1
+SYN01398,26,Female,Eastern Province,Urban,Primary,Self-employed,1,106346.0,1,0,1,1,1,0,1,1,1,0,0,0,1,1,1,1,0,1.0,0,1,1
+SYN01399,37,Male,Southern Province,Rural,Secondary,Self-employed,1,334397.0,3,1,1,2,1,1,1,1,0,0,0,0,0,1,0,0,1,0.0,0,1,1
+SYN01400,16,Female,,Rural,No formal education,Self-employed,1,90269.0,1,1,1,0,0,0,0,1,0,1,1,0,1,0,1,0,0,0.0,1,0,1
+SYN01401,27,Female,Western Province,Urban,Primary,Unemployed,0,194662.0,3,1,0,0,1,1,1,0,0,1,0,0,0,1,0,1,0,1.0,0,1,1
+SYN01402,36,Female,Northern Province,Rural,Primary,Piece work,0,110360.0,3,0,1,0,1,0,1,1,0,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN01403,37,Female,Eastern Province,Rural,Secondary,Self-employed,1,151462.0,1,0,0,0,1,0,0,1,1,1,0,1,0,0,1,1,1,1.0,0,0,1
+SYN01404,37,Male,Kigali City,Rural,Secondary,Private/Government employee,1,,5,1,0,0,0,0,0,1,0,1,1,1,0,0,1,1,0,0.0,1,1,1
+SYN01405,22,Male,Northern Province,Rural,University,Private/Government employee,0,107557.0,1,0,1,1,0,0,1,1,0,1,0,1,0,0,1,1,1,0.0,1,0,1
+SYN01406,47,Female,Western Province,Rural,Secondary,Self-employed,1,266652.0,4,0,0,2,0,0,0,0,0,1,0,1,0,1,0,0,1,0.0,0,1,1
+SYN01407,27,Male,Eastern Province,Rural,Primary,Other,0,87769.0,1,1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1,0.0,0,0,1
+SYN01408,38,Male,Western Province,Rural,Primary,Piece work,0,34410.0,4,1,1,0,1,0,1,1,0,0,1,0,0,0,1,0,1,0.0,0,0,1
+SYN01409,44,Male,Southern Province,Rural,Secondary,Farmer,1,400584.0,3,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01410,31,Male,Eastern Province,Urban,Primary,Farmer,1,62612.0,1,0,0,0,0,0,0,1,0,1,0,0,0,1,1,0,0,0.0,0,0,0
+SYN01411,47,Female,Eastern Province,Urban,Primary,Unemployed,0,113480.0,1,0,0,2,1,0,1,0,1,1,0,0,0,1,0,0,1,0.0,0,1,0
+SYN01412,21,Female,Eastern Province,Urban,Secondary,Piece work,0,89835.0,4,1,1,1,1,0,1,0,0,1,0,0,0,1,0,1,0,0.0,0,1,1
+SYN01413,40,Female,Kigali City,Rural,No formal education,Unemployed,0,31528.0,4,1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0.0,1,0,1
+SYN01414,31,Female,Western Province,Rural,Primary,Private/Government employee,0,561237.0,3,1,0,2,0,0,0,0,1,1,1,0,0,0,0,0,0,1.0,0,0,1
+SYN01415,20,Male,Eastern Province,Rural,Secondary,Unemployed,0,134038.0,1,1,0,0,1,0,0,1,0,1,0,0,0,0,0,0,0,1.0,1,1,1
+SYN01416,16,Female,Eastern Province,Rural,Secondary,Other,0,26784.0,2,1,1,1,1,1,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01417,18,Male,Western Province,Rural,Primary,Self-employed,1,138296.0,1,1,0,2,1,0,0,1,0,1,0,1,0,0,1,0,0,0.0,0,1,0
+SYN01418,16,Male,Western Province,Rural,Primary,Self-employed,1,87023.0,3,1,1,0,0,0,1,1,1,1,0,0,0,1,0,0,0,1.0,1,1,1
+SYN01419,34,Male,Kigali City,Rural,Primary,Self-employed,1,264606.0,3,0,0,1,1,0,1,1,1,1,0,1,0,0,1,0,1,1.0,0,0,1
+SYN01420,42,Female,Southern Province,Rural,Primary,Self-employed,1,205931.0,1,0,0,1,1,0,1,1,0,1,1,0,0,0,1,0,0,0.0,0,1,1
+SYN01421,16,Female,Southern Province,Urban,Secondary,Unemployed,0,7500000.0,3,0,0,3,1,0,1,0,0,0,0,0,0,0,0,1,0,0.0,0,0,1
+SYN01422,36,Female,Southern Province,Urban,Primary,Piece work,0,104607.0,1,1,0,2,1,1,0,1,0,1,1,1,0,0,0,0,0,0.0,1,0,1
+SYN01423,41,Female,Southern Province,Rural,Secondary,Piece work,0,94417.0,3,1,1,4,1,1,0,1,0,1,0,0,0,1,0,1,0,0.0,1,0,1
+SYN01424,34,Male,Northern Province,Urban,Secondary,Piece work,0,185554.0,5,1,0,1,0,0,0,0,0,0,0,0,0,1,0,1,1,,1,1,1
+SYN01425,29,Male,Eastern Province,Rural,No formal education,Private/Government employee,0,43815.0,2,1,0,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN01426,31,Female,Kigali City,Rural,No formal education,Self-employed,1,194752.0,1,1,0,0,0,1,1,1,0,1,0,0,1,0,0,0,0,0.0,0,0,1
+SYN01427,26,Male,Kigali City,Rural,Primary,Unemployed,0,548713.0,1,1,0,1,1,0,1,1,0,1,0,0,0,0,0,1,1,1.0,1,1,1
+SYN01428,52,Female,Southern Province,Rural,Primary,Other,0,296980.0,2,0,1,1,1,1,0,0,0,1,1,0,0,0,0,0,1,1.0,1,1,1
+SYN01429,29,Male,Kigali City,Rural,Primary,Private/Government employee,0,49263.0,3,0,0,3,0,0,1,1,0,1,0,0,0,0,0,0,1,0.0,0,1,1
+SYN01430,48,Female,Western Province,Rural,Secondary,Farmer,1,115176.0,1,0,0,1,1,1,1,0,0,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN01431,50,Male,Southern Province,Rural,Primary,Unemployed,1,184169.0,2,0,1,1,0,1,0,1,0,1,1,0,0,0,1,1,1,0.0,1,0,1
+SYN01432,46,Female,Southern Province,Rural,Primary,Self-employed,1,103357.0,2,0,0,1,1,0,1,1,1,1,1,0,0,0,1,0,0,1.0,1,1,1
+SYN01433,44,Male,Southern Province,Rural,Primary,Farmer,1,46471.0,1,0,1,1,0,1,0,1,1,1,1,0,0,0,0,1,0,0.0,0,0,0
+SYN01434,37,Male,Kigali City,Rural,University,Piece work,0,82814.0,3,1,1,1,0,0,1,1,0,1,0,0,0,0,1,1,1,1.0,1,1,1
+SYN01435,18,Female,Kigali City,Rural,Primary,Other,0,205622.0,4,0,0,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0.0,0,1,1
+SYN01436,49,Female,Kigali City,Rural,Secondary,Piece work,0,213712.0,3,1,1,0,0,1,1,1,1,0,0,1,0,0,0,1,0,0.0,1,0,1
+SYN01437,24,Male,Eastern Province,Rural,Primary,Unemployed,0,75177.0,2,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,1,0.0,0,0,1
+SYN01438,16,Male,Eastern Province,Rural,Primary,Private/Government employee,0,199247.0,2,1,0,2,1,0,1,1,0,0,0,1,0,1,0,0,1,0.0,0,1,1
+SYN01439,16,Female,Western Province,Urban,No formal education,Farmer,1,42620.0,2,1,0,3,1,0,0,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1
+SYN01440,38,Male,Southern Province,Rural,,Piece work,0,163827.0,3,1,1,1,1,1,1,1,0,0,0,0,0,1,0,0,0,0.0,1,0,1
+SYN01441,21,Female,Southern Province,Urban,Primary,Farmer,1,353945.0,3,0,1,1,0,0,0,1,1,0,0,1,0,0,0,0,1,1.0,0,0,0
+SYN01442,40,Female,Eastern Province,Rural,Primary,Other,0,172211.0,3,1,1,1,0,1,1,0,0,1,1,1,0,1,0,0,0,0.0,1,1,1
+SYN01443,26,Male,Kigali City,Rural,Secondary,Self-employed,1,404492.0,2,0,0,2,0,0,0,1,1,1,0,0,0,0,0,1,1,0.0,1,0,1
+SYN01444,26,Female,Northern Province,Urban,Primary,Unemployed,0,64537.0,2,0,1,1,0,1,0,1,0,1,0,0,0,1,0,0,0,1.0,1,1,1
+SYN01445,44,Female,Eastern Province,Rural,Secondary,Unemployed,0,95186.0,3,0,0,3,1,1,1,1,0,1,0,0,0,0,1,1,0,0.0,1,0,1
+SYN01446,51,Male,Northern Province,Urban,No formal education,Self-employed,1,308776.0,5,0,0,0,1,0,1,1,1,1,0,0,0,1,0,1,1,0.0,0,1,1
+SYN01447,22,Male,Western Province,Rural,Primary,Piece work,0,123407.0,1,0,1,1,1,0,1,1,0,1,1,0,0,0,0,0,0,0.0,0,1,1
+SYN01448,45,Female,Kigali City,Urban,Primary,Private/Government employee,0,111899.0,1,1,0,1,1,1,1,0,0,1,0,0,1,0,0,1,1,0.0,1,0,1
+SYN01449,21,Male,Kigali City,Rural,Primary,Private/Government employee,0,134068.0,2,1,1,2,1,0,1,1,0,0,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01450,17,Female,Kigali City,Urban,Primary,Self-employed,1,196457.0,2,0,1,0,0,0,0,0,0,1,1,0,0,1,1,0,0,0.0,0,1,1
+SYN01451,45,Female,Northern Province,Rural,Primary,Farmer,1,93320.0,2,0,1,1,1,0,0,1,1,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN01452,24,Female,Eastern Province,Urban,Primary,Private/Government employee,0,170486.0,2,1,0,1,1,0,1,1,0,1,0,1,0,0,0,0,0,0.0,1,0,1
+SYN01453,22,Female,Western Province,Rural,Secondary,Other,0,173893.0,1,0,0,2,1,0,1,1,0,1,0,0,0,0,0,0,0,1.0,1,0,1
+SYN01454,56,Male,Eastern Province,Rural,Primary,Farmer,1,83199.0,3,0,0,1,1,0,1,1,1,1,0,0,0,0,1,1,1,0.0,0,0,1
+SYN01455,37,Female,Northern Province,Rural,Primary,Farmer,1,147112.0,5,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,1,0.0,0,0,1
+SYN01456,45,Male,Northern Province,Rural,Primary,Private/Government employee,0,28106.0,4,1,1,1,0,0,1,0,0,0,0,1,0,0,1,0,1,0.0,0,0,1
+SYN01457,56,Male,Eastern Province,Urban,Primary,Piece work,0,62971.0,3,1,0,0,0,0,1,0,0,0,0,0,0,0,1,1,0,1.0,1,0,1
+SYN01458,25,Female,Western Province,Rural,Primary,Private/Government employee,0,72294.0,2,0,0,3,0,0,1,1,0,1,0,1,0,0,0,1,0,0.0,0,1,1
+SYN01459,51,Male,Southern Province,Rural,Primary,Private/Government employee,1,157754.0,2,0,0,2,1,0,1,1,1,1,1,1,0,0,0,0,0,1.0,0,1,1
+SYN01460,25,Female,Southern Province,Rural,Primary,Piece work,0,215099.0,5,0,1,4,0,0,0,1,0,0,0,1,0,1,0,0,1,1.0,1,0,1
+SYN01461,16,Male,Western Province,Urban,Primary,Private/Government employee,0,54778.0,1,1,1,2,0,0,0,1,0,0,0,0,1,0,0,0,0,0.0,0,0,1
+SYN01462,32,Female,Kigali City,Rural,Primary,Private/Government employee,1,22948.0,1,1,1,1,0,0,1,1,0,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01463,57,Male,,Rural,Secondary,Farmer,1,281413.0,2,1,0,0,0,0,0,1,1,0,0,1,0,1,1,1,1,0.0,0,0,0
+SYN01464,23,Male,Eastern Province,Rural,University,Farmer,1,153709.0,4,1,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01465,16,Male,Eastern Province,Rural,Primary,Farmer,1,63770.0,1,1,1,2,0,0,0,1,1,1,1,0,0,0,0,0,0,0.0,0,0,1
+SYN01466,27,Male,Western Province,Urban,Secondary,Farmer,1,71727.0,1,1,1,0,1,0,1,1,1,1,1,0,0,0,0,0,1,0.0,1,0,1
+SYN01467,38,Male,Eastern Province,Rural,Secondary,Unemployed,0,52577.0,2,0,1,1,1,1,0,1,0,1,1,0,0,0,1,1,0,1.0,1,1,1
+SYN01468,46,Female,Southern Province,Rural,Primary,Self-employed,1,91862.0,3,0,0,1,1,1,1,0,1,1,0,1,0,1,0,1,1,0.0,1,0,1
+SYN01469,46,Female,Eastern Province,Rural,No formal education,Other,0,223307.0,3,1,1,1,1,0,0,1,0,1,0,0,0,0,1,1,1,0.0,0,0,1
+SYN01470,38,Female,Western Province,Urban,Primary,Unemployed,0,53777.0,4,1,0,1,1,1,0,1,1,1,0,1,0,0,1,0,0,1.0,0,1,1
+SYN01471,25,Female,Western Province,Rural,Secondary,Self-employed,1,176792.0,3,0,1,0,1,0,1,1,1,1,0,1,0,0,1,0,1,,0,0,1
+SYN01472,34,Male,Eastern Province,Urban,Secondary,Piece work,0,75639.0,1,1,1,2,0,1,1,0,1,1,0,0,1,0,0,0,0,0.0,1,1,1
+SYN01473,44,Female,Southern Province,Rural,No formal education,Piece work,0,306608.0,2,1,0,1,0,1,0,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN01474,61,Male,Southern Province,Urban,Secondary,Piece work,0,52246.0,2,1,0,0,0,1,0,1,0,0,1,0,0,0,1,1,0,0.0,0,1,1
+SYN01475,48,Male,Southern Province,Rural,TVET,Piece work,0,96835.0,5,0,0,2,1,1,1,1,0,0,1,0,0,0,0,1,1,0.0,0,1,1
+SYN01476,33,Male,Western Province,Rural,Primary,Unemployed,0,71293.0,3,0,1,0,0,0,1,1,0,1,0,0,0,0,0,0,1,0.0,1,0,1
+SYN01477,23,Male,Southern Province,Urban,Primary,Other,0,46236.0,4,1,0,1,1,0,0,1,0,1,1,0,1,0,1,1,0,0.0,0,1,1
+SYN01478,21,Female,Southern Province,Rural,No formal education,Farmer,1,126568.0,2,1,1,1,1,0,0,0,1,1,0,1,0,0,1,0,0,0.0,0,0,1
+SYN01479,40,Male,Eastern Province,Rural,TVET,Piece work,0,232663.0,4,0,1,0,1,1,1,1,0,1,0,0,0,0,0,0,1,0.0,1,1,1
+SYN01480,20,Female,Western Province,Rural,Secondary,Farmer,1,33704.0,2,1,0,2,1,1,1,0,0,1,0,0,0,0,0,1,1,1.0,0,1,1
+SYN01481,21,Female,Southern Province,Rural,No formal education,Other,0,171525.0,2,0,0,1,1,0,1,1,0,1,0,0,0,0,0,1,0,1.0,0,0,1
+SYN01482,28,Male,Eastern Province,Rural,TVET,Piece work,0,47968.0,2,1,1,2,1,1,1,1,0,1,0,0,0,1,0,1,0,1.0,1,0,1
+SYN01483,41,Male,Southern Province,Rural,Primary,Farmer,1,89421.0,2,1,0,1,1,0,1,0,0,1,0,0,1,1,0,1,0,0.0,1,1,1
+SYN01484,46,Male,Southern Province,Rural,Primary,Other,0,57148.0,4,0,0,0,1,1,1,1,0,1,1,1,0,0,0,0,1,1.0,1,0,1
+SYN01485,25,Female,Kigali City,Rural,Primary,Self-employed,1,201784.0,1,1,1,2,1,0,0,0,1,0,1,0,0,0,0,1,0,0.0,1,0,1
+SYN01486,44,Female,Southern Province,Rural,Primary,Farmer,1,146268.0,1,1,1,2,0,1,1,1,1,1,0,0,0,0,0,0,0,0.0,0,0,1
+SYN01487,44,Female,Western Province,Urban,Primary,Piece work,1,70220.0,2,0,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,1.0,0,1,0
+SYN01488,19,Female,Eastern Province,Rural,TVET,Piece work,0,302043.0,1,1,1,0,0,0,0,1,0,1,0,1,0,0,0,1,0,0.0,0,0,1
+SYN01489,36,Male,Eastern Province,Urban,Primary,Piece work,0,124322.0,4,1,0,3,1,1,1,1,0,1,0,0,0,0,0,0,0,1.0,0,0,1
+SYN01490,34,Female,Eastern Province,Urban,Primary,Self-employed,1,186704.0,1,0,1,0,0,1,1,1,1,1,0,0,0,0,0,0,0,0.0,0,1,1
+SYN01491,37,Female,Western Province,Urban,Primary,Other,0,54724.0,3,1,1,0,1,1,1,1,0,0,0,0,0,0,0,1,1,1.0,1,1,1
+SYN01492,27,Female,Northern Province,Rural,Primary,Farmer,1,160381.0,2,1,0,2,1,0,0,0,1,1,0,0,0,0,0,1,0,0.0,1,0,1
+SYN01493,68,Female,Northern Province,Rural,Primary,Piece work,0,28847.0,4,0,0,1,0,0,0,1,0,1,0,0,1,0,0,0,0,0.0,1,0,1
+SYN01494,44,Male,Kigali City,Rural,Primary,Unemployed,0,139155.0,2,1,0,0,0,0,0,1,0,1,0,0,0,1,0,1,0,,0,1,1
+SYN01495,51,Male,Eastern Province,Rural,Secondary,Other,0,72606.0,3,0,0,3,0,1,1,0,0,0,0,0,1,1,0,1,0,1.0,0,1,1
+SYN01496,36,Male,Southern Province,Urban,Primary,Farmer,1,634801.0,3,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,,0,0,0
+SYN01497,37,Female,Kigali City,Rural,Primary,Piece work,0,130614.0,3,1,1,2,1,0,1,1,0,1,0,0,1,1,0,0,0,1.0,1,0,1
+SYN01498,47,Male,Western Province,Rural,Secondary,Other,0,81815.0,2,0,0,0,0,0,0,1,0,1,1,0,0,0,1,0,1,0.0,0,0,1
+SYN01499,48,Male,Western Province,Rural,TVET,Private/Government employee,0,188604.0,1,1,1,3,0,0,0,1,0,1,1,0,0,0,0,1,0,0.0,0,0,1
+SYN01500,37,Male,Eastern Province,Rural,Primary,Other,0,236864.0,3,1,0,0,1,1,1,1,0,1,0,0,1,0,0,1,1,1.0,0,0,1
+SYN01117,30,Female,Eastern Province,Rural,Secondary,Unemployed,0,163840.0,2,1,0,0,0,1,1,1,1,1,0,0,0,0,0,1,0,0.0,0,1,1
+SYN01369,59,Female,Western Province,Rural,Primary,Piece work,0,39071.0,2,1,0,1,1,0,1,0,0,1,0,0,0,1,1,0,1,0.0,1,0,1
+SYN00423,23,Male,Northern Province,Urban,No formal education,Piece work,0,192980.0,3,1,0,2,0,1,1,1,0,1,1,0,0,1,0,0,0,0.0,0,0,1
+SYN00414,22,Female,Western Province,Urban,Primary,Piece work,0,,3,0,0,0,1,1,1,1,0,1,0,0,0,1,0,0,0,0.0,0,0,1
+SYN00452,32,Female,Southern Province,Urban,Primary,Piece work,1,421767.0,2,0,0,1,0,1,1,1,0,1,0,0,0,0,0,0,0,0.0,1,0,1

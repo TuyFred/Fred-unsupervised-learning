@@ -1,0 +1,10 @@
+,PC1,PC2
+age,-0.127,-0.442
+log_income,-0.177,-0.29
+income_sources_count,-0.293,-0.133
+savings_channels_count,-0.071,-0.48
+literacy_score,0.67,-0.225
+education_rank,0.637,-0.104
+products_count,0.064,0.091
+planning_score,0.045,0.571
+has_emergency_fund,-0.019,-0.276
