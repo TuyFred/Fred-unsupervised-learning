@@ -29,7 +29,7 @@ if project is None:
     with left:
         st.markdown(
             """
-            <div class="project-card">
+            <div class="project-card project-card-1">
                 <div class="project-kicker">Project 1</div>
                 <h2>Isoko Customer Segmentation</h2>
             </div>
@@ -42,7 +42,7 @@ if project is None:
     with right:
         st.markdown(
             """
-            <div class="project-card">
+            <div class="project-card project-card-2">
                 <div class="project-kicker">Project 2</div>
                 <h2>Financial Inclusion Behaviour in Rwanda</h2>
             </div>
