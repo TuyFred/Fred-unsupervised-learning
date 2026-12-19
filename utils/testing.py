@@ -34,7 +34,7 @@ from utils.loaders import (
     get_isoko_raw,
 )
 from utils.prediction import predict_financial, predict_isoko
-from utils.ui import result_box, test_panel, test_section
+from utils.ui import result_box, test_panel, test_section, trained_banner
 
 
 def _same_number(left: Any, right: Any) -> bool:
@@ -96,7 +96,7 @@ def verify_financial_training() -> dict[str, Any]:
 def _show_model_health_isoko() -> None:
     check = verify_isoko_training()
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("This deployed model", "Loaded")
+    c1.metric("This deployed model", "Trained")
     c2.metric("K-Means", "k = 3")
     c3.metric("Silhouette", f"{ISOKO_REPORT['silhouette']:.2f}")
     c4.metric("Notebook match", f"{check['matched']}/{check['total']}")
@@ -111,7 +111,7 @@ def _show_model_health_isoko() -> None:
 def _show_model_health_financial() -> None:
     check = verify_financial_training()
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("This deployed model", "Loaded")
+    c1.metric("This deployed model", "Trained")
     c2.metric("K-Means", "k = 4")
     c3.metric("Silhouette", f"{FINANCIAL_REPORT['silhouette']:.3f}")
     c4.metric("Notebook match", f"{check['matched']}/{check['total']}")
@@ -127,6 +127,8 @@ def render_isoko_tester() -> None:
     pipeline = get_isoko_pipeline()
     labeled = get_isoko_labeled()
     raw = get_isoko_raw()
+    check = verify_isoko_training()
+    trained_banner(check["matched"], check["total"], check["ok"])
 
     with test_panel("model"):
         test_section("model", "Test 1", "This deployed model", "See if this deployed model matches the notebook.")
@@ -246,6 +248,8 @@ def render_financial_tester() -> None:
     pipeline = get_financial_pipeline()
     labeled = get_financial_labeled()
     raw = get_financial_raw()
+    check = verify_financial_training()
+    trained_banner(check["matched"], check["total"], check["ok"])
 
     with test_panel("model"):
         test_section("model", "Test 1", "This deployed model", "See if this deployed model matches the notebook.")

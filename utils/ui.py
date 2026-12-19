@@ -10,10 +10,41 @@ CUSTOM_CSS = """
     [data-testid="stSidebar"],
     [data-testid="stSidebarCollapsedControl"],
     [data-testid="collapsedControl"] { display: none !important; }
+    [data-testid="stHeader"] {
+        background: #EEF3F8 !important;
+        height: 3.6rem;
+    }
+    [data-testid="stDecoration"] { display: none !important; }
     .block-container {
-        padding-top: 1.4rem;
+        padding-top: 4.8rem !important;
         padding-bottom: 2rem;
         max-width: 1200px;
+    }
+    .trained-banner {
+        background: #DCFCE7;
+        border: 2px solid #15803D;
+        border-radius: 14px;
+        padding: 1rem 1.15rem;
+        margin: 0.4rem 0 1rem 0;
+        color: #14532D;
+    }
+    .trained-banner .trained-kicker {
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 0.2rem;
+    }
+    .trained-banner .trained-title {
+        font-size: clamp(1.2rem, 2.4vw, 1.6rem);
+        font-weight: 800;
+        line-height: 1.25;
+        margin: 0;
+    }
+    .trained-banner .trained-match {
+        font-size: 1.05rem;
+        font-weight: 700;
+        margin: 0.25rem 0 0 0;
     }
     .hero {
         background: linear-gradient(135deg, #0B1F3A 0%, #1D4E89 100%);
@@ -160,7 +191,8 @@ CUSTOM_CSS = """
         color: #FFFFFF !important;
     }
     @media (max-width: 768px) {
-        .block-container { padding-left: 0.8rem; padding-right: 0.8rem; }
+        .block-container { padding-top: 4.5rem !important; padding-left: 0.8rem; padding-right: 0.8rem; }
+        .trained-banner { padding: 0.9rem 0.95rem; }
         .hero { padding: 1.1rem 1rem; border-radius: 12px; }
         .project-card { min-height: auto; padding: 1.1rem 1rem 0.9rem 1rem; }
         div[data-testid="stHorizontalBlock"] { flex-wrap: wrap; }
@@ -202,6 +234,21 @@ def test_section(kind: str, number: str, title: str, comment: str) -> None:
 
 def test_panel(kind: str):
     return st.container(border=True, key=f"panel_{kind}")
+
+
+def trained_banner(matched: int, total: int, ok: bool) -> None:
+    status = "Trained" if ok else "Check failed"
+    match = f"Match: {matched}/{total}" if ok else f"Match failed: {matched}/{total}"
+    st.markdown(
+        f"""
+        <div class="trained-banner">
+            <div class="trained-kicker">This deployed model</div>
+            <div class="trained-title">{status}</div>
+            <div class="trained-match">{match}</div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 
 def result_box(cluster: int | str, segment: str) -> None:
